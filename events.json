@@ -1,11 +1,33 @@
 {
-  "updated_at": "2026-12-05 01:29 UTC",
+  "updated_at": "2026-12-06 01:17 UTC",
   "events": [
+    {
+      "source": "@sgweekend",
+      "category": "General",
+      "title": "Relive the good old days at this free nostalgic exhibition 📺",
+      "image": "https://cdn5.telesco.pe/file/Vd9u3BZvdGKMbfjf8juE4Q1drbNzbtEPuTOkCX1btnvDvjqr1woYa7Pz8eQCEjaBzNaQcOmWt397Wl5hWgnWnAwFMNu9qJC2nOv7mwiKEA9j-t3hFQP4-OQsgH0Vhr8Tvvm31FsQ6oHeYcitfBNZQAqR30RNk2HIVEUAuH-RcqyuGiv0QMrLaiW2U-R6v0SEnPhr741pmQdfWEH7-XqJXf3wZGTNYVBCaQLLrU3WEKOF79I8esH1fLy05_PJmLGkh8m_hPF-K6DdyT_SME_y3wCDsePzUzWUWFDBcDcL06oZhrumDwtQ4wwo0-ACThUMBV7HuEtxUgp0uutAUqEu9w.jpg",
+      "bullets": [
+        "✨ Take a walk down memory lane at A Walk Through Time, an interactive exhibition exploring the evolution of technology",
+        "✨ Relive your childhood with classic games like Giant Five Stones, Giant Eraser, Hopscotch & challenge your friends or family",
+        "✨ Step into a retro living room setup & rediscover familiar gadgets like CRT TVs, radios, Walkmans & pagers",
+        "✨ Journey through decades of innovation, from old-school devices to the AI technology we use today",
+        "📅 7 - 13 Dec",
+        "Find out more: tco.sg/sdadecxsgwp"
+      ],
+      "date": "",
+      "time": "",
+      "location": "Kallang Leisure Mall, Level 1",
+      "is_free": true,
+      "is_weekend": true,
+      "post_url": "https://t.me/sgweekend/3904",
+      "external_link": "",
+      "posted_at": "2026-12-05T04:01:02+00:00"
+    },
     {
       "source": "@confirmgood",
       "category": "General",
       "title": "🐶 One Holiday Village Christmas Market invites you and your pets to discover goodies and fun on 4–6 December & 11–13 December.",
-      "image": "https://cdn5.telesco.pe/file/RjGG9XtvQ5bUBjrPbbLWxDCKozdleoRuvd-lgMe-VVIbCT9egAtce5fkN8Ht5KhWSNLPT33DWS08tbbGLCrDmrosTU6Pbvq7SaVuROmyWiN2m7iWz2Y6MkcocWz-ijbyqIjMoS6PRWBV2LhAfL3V9UzHCqYr9J-6Ie_wkPvruARdtp9EJwtzrloC-67tP9t24g5YGHP3AGCD2uDNScoP4H-IpPoqMux2HK0tfTbPL8TILUnHCVEne76g3mPtOcgDcrL6Dd7X3UhLl17-P0mARA5wiJtfVpnQoe6rXABsqMkhMwT7I6f4l1WTbgrmOREpxJcksELkbECXBkoRLlZSfw.jpg",
+      "image": "https://cdn5.telesco.pe/file/sLP3_6UrNjq4PoEFBCGg6ZGCofYxKQuHw9AGlT2NFx1sFQY_U8XfnzRj3uQ8PzY0CaFRp6vDchb_bFC-g_rYMYFUY6BMfgdP-8Rih0T7pq0jmnEDgSXNXHFJ_89QPw5nXUJelkueZ0NCUrtuVjvff9KpGrITc3nFUiiPIHcEH_2PGT_zcirwKA2Wkt2il5bfIjn7s3mMeDoLyV-JQOgXO0s56VOvrOAOXOqFTUtlGtWIZDXl952qzNYvUIGU0Mjn5THfIsbfVjEB_RV30T1_rFMATSXWfB23BRtGbKESA8j_SPpmJidABUrTzVpX_DY0Je-KMCrjwDnUObxijQ9BRA.jpg",
       "bullets": [
         "☃️ Read more: bit.ly/4CHOekr"
       ],
@@ -22,7 +44,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🐶 One Holiday Village Christmas Market invites you and your pets to discover goodies and fun on 4–6 December & 11–13 December.",
-      "image": "https://cdn5.telesco.pe/file/RjGG9XtvQ5bUBjrPbbLWxDCKozdleoRuvd-lgMe-VVIbCT9egAtce5fkN8Ht5KhWSNLPT33DWS08tbbGLCrDmrosTU6Pbvq7SaVuROmyWiN2m7iWz2Y6MkcocWz-ijbyqIjMoS6PRWBV2LhAfL3V9UzHCqYr9J-6Ie_wkPvruARdtp9EJwtzrloC-67tP9t24g5YGHP3AGCD2uDNScoP4H-IpPoqMux2HK0tfTbPL8TILUnHCVEne76g3mPtOcgDcrL6Dd7X3UhLl17-P0mARA5wiJtfVpnQoe6rXABsqMkhMwT7I6f4l1WTbgrmOREpxJcksELkbECXBkoRLlZSfw.jpg",
+      "image": "https://cdn5.telesco.pe/file/sLP3_6UrNjq4PoEFBCGg6ZGCofYxKQuHw9AGlT2NFx1sFQY_U8XfnzRj3uQ8PzY0CaFRp6vDchb_bFC-g_rYMYFUY6BMfgdP-8Rih0T7pq0jmnEDgSXNXHFJ_89QPw5nXUJelkueZ0NCUrtuVjvff9KpGrITc3nFUiiPIHcEH_2PGT_zcirwKA2Wkt2il5bfIjn7s3mMeDoLyV-JQOgXO0s56VOvrOAOXOqFTUtlGtWIZDXl952qzNYvUIGU0Mjn5THfIsbfVjEB_RV30T1_rFMATSXWfB23BRtGbKESA8j_SPpmJidABUrTzVpX_DY0Je-KMCrjwDnUObxijQ9BRA.jpg",
       "bullets": [
         "☃️ Read more: bit.ly/4CHOekr"
       ],
@@ -39,7 +61,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Things To Do This Weekend (4 - 6 Dec) 📝",
-      "image": "https://cdn5.telesco.pe/file/JoKA6szrPx5rR6WJNCgFQeUJfhzmfACpzLdnDIoS7niFkMeTQ5vFjn_fqnkG5-p0ZvXT_jijiP_2FIcDURUPeTRoL3YLfRG6NQC_CPGujwBnSE2kDE9QPXdHbQ5jex1LhfNhsBElJWW-8YO4heHuT_ZLKWM1mLkA9swx2sBqpf0ypLeX7SaUWFJlO-9rfd_J33tyaWk5hCbhrAFboCdTN7MQFcg_edOLQ_3oEHYbN636H1m8PlFO8RTQH-VRjkthAjjKFgbZYaiFywIxXtI9fA8JjxlUUgz5lu1-7EzRgOwJbLblnxV1VxDI5QvubM86y0LX69qyo5XaKuA2vGHjEw.jpg",
+      "image": "https://cdn5.telesco.pe/file/BfPqIDMYAz1PYo5QV7sv45ekYXwB8tIX2kw6mPqCP9yhtDBqnx-6XF2ZrA6pmNeCCJiU_z1ewiRF3cH2zYvN29wLg3ZfRWp9CWEPLAn1GUk7rR8ayeTctbgVvv9J0LIeF9ZUGnuUSiYketSGzeUITK3IFDvjyGKzepTRBvIsKpIRqgC5o5hAoxiavtgfJHoFZ-oNEODhIRTJIvv0Oo_VzzOt_xkk3UFSYYTn0B3FZ6IOndehSuwLWWuc60ImG8BqNmRkZ_12leoJTYRPlBM5iGhqYf6VmMsD5VGhvcX9_WvJo1Bfys46S5ZHXPQpA7sd1khH7VMLjE_XuEV6K1XSRQ.jpg",
       "bullets": [
         "✨ Free entry to the Hammock Market",
         "✨ Free Tofu G Gelato Cup",
@@ -62,7 +84,7 @@
       "source": "@good2gosg",
       "category": "Places2Go",
       "title": "Free Entry to Doulos Hope Floating Bookfair 🚢",
-      "image": "https://cdn5.telesco.pe/file/K8Vfu0hzQB9HHTwiIq5IbH2s7PeOdSuTC3e_eNPv-v24RvJ_LX6kxZ10edLUldniHqe5JkbNCPfMMC7WtTF2qZYbDFKgtxi8kmS7cLUduOvSK7fetiZm3vX-y2rZ2rLSosAhJbvI_Et1K_EpbWpWNLgaVMNI1B9Dj5N8rttjygN2Rovw_gh2oiqtOKBibAC2YJYCsHzVKKELrHCL1ghnFNxnSeEqPDq-Cw6qPAdcEAb2pctbbQxxynlwHpqA9Wustxvm1QME_jpEBG38wcqs_0GeEvyOgAdnCjD2zShQ7adEwQzPZrAMF6O0RHMtyosyzWSCHuHZRbDxlWes7EF3fw.jpg",
+      "image": "https://cdn5.telesco.pe/file/siltBXq7xikSmejsVGTJwk_bUXmy5gwZvd925czIhuHyv0zb_lxcdxL6pGxN-ZCZ7i193lXoqYfe3msOF_tD0CnmMUp1HpZBwmL4ovP1ZI5f7BdW_d0JE6rh2k4-2FcBbteDBVFKXEw3BU7t_EDotECEeXwk7Uubtbc7Df9tVf5BDKKDrmPcXUSZpltXDQdbtJMaTcyi_0J33SZrx3Ar9UhzFx3Fl4NadWgTBxikOhIA1FUCEhQulrWUOtBM2D77eqKlQjmu5lVLJbBtb5yMKIQwZkfOHF2QkMUgF061YJpw_zXKeW6N6G4b7ifFyCoTJnozB0ESqMOcyQg-nonB1A.jpg",
       "bullets": [
         "➡️ International floating bookfair on a ship returns to SG with 2,000+ affordable titles across fiction, non-fiction, children's books & more",
         "➡️ + onboard café & special cultural fair with performances on selected days"
@@ -80,7 +102,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🫐 An Açaí Affair 🫐",
-      "image": "https://cdn5.telesco.pe/file/cKLCQ8VZgtwPWuehSpsxk9RCPBdV6qzc3RtoNWVtLNQu7Qdd-jxAQ_MMdYEhLvYviiTFrC-ZJomm4vnJatMP-tbwSh4uViLMkLlmE4y7moy4M8EcS_4weQT_YWhRQmgJ5uaqKTSeIkIN3XH_Pnndql09bvLfnKTXq2J6Z6VtrimOTNwXWnTJJQ4kqOiuUuVtFWaR3xYMxvLYT2hNnV4PQdQOfpyJOOfOWIUp0krKw4xnwwG9XM4IZDxhtLiwL-ZExJMBnhEzHbx6XwLaoX4EudaoY4CtgE9pVhYKmk5nf0-bXuphgXSsKqt3eWP3yXcDgUOBWhuUL1cZ3zx6vTbbBQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/ql1z14uvH3cpBry2NWoZXw41fNqr31nA1DqspJY4b6iJMUHkn_1d748waWyfCi7KUQmgtiBKYv3-s4FezX6R10JV8lMoyMCAzc2vL7z6gWWAC1q2_i7wGKYP06nosXwf9HJ0T1TKpn9l7SZS1LTTZ1AdhQxpx_m9Jqlhnhc4O2WeVt1lwD1RN4QwP0lAYMo2xXg0E8FneXlowa5S3n1EGRnkdR6Ys9e91RK35aZVjeVJa4UYgE4dDt-AJ1UaPdfOhaWc9cZpGNbEgMUmPMvXDlWVBbgn9V4F9gOn8TDz0InTdA-PHf2t3pEd14GW98MZs99u-yXC5mNLUVZzYYcecw.jpg",
       "bullets": [
         "➡️ 1-for-1 Nutty Party Açaí bowls",
         "❗️ Limited to 3 redemptions per pax. T&Cs apply."
@@ -98,7 +120,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍝 Casa Vostra’s newest outlet at Wisma Atria recently opened with exclusive menu items. Here are the ones we tried and enjoyed.",
-      "image": "https://cdn5.telesco.pe/file/sb0gF0q4yjXrNLod0ykgxamqRuY4O5Oq_iYGRcNz3QsSeOwAo5ve4jyW7JLBS5U-gZNzLnfOMl7Zb8BrvJQCvqY_vq6_tFNR-8Jp2HmRHIz9c4a3Ig_06xRW6cgFBsZ2JlYPUl2effWwwmYaxzQRrt8W2FdCRUF_ahfYW5GaZfCwzABa7zy8YQqEQamzVZ3JBtQDTx-YnH9QritW-jEJPIUKXyoagJVePYZz3HZoU_lhcjJbDs7IuHVggpgeHfSqzGi7IKl_6KFjOiu12twmRrBVUeVh7mfzwLJAR5R8gpSYgKQ30RxuWH0h_tymfUxAM5U3jyCYWSk9jotjtabyKg.jpg",
+      "image": "https://cdn5.telesco.pe/file/CHmyA2KrUY8fXNAZHScAyaLN3buJlT5D7XLwOJgxZQdFKiAMrp4cjKOguoDA4LqXZVHVkNTJFduXSMsUCa8iwJ1qpQ7XBqD4mbgcq9wxZ0f_jAX_vRqwL5R-Cbneq0kVjbGiIxfIyetpAFhARI44vQLUy9i5FkTzkOuNry2qbkf73zhrh3jVnuYuGDkL5FEXTz_L_VS6QbjaxiqbpsCj6UehEkL8Y0podqtPJXzImuY4L69yk4TXS6pZnfQmxdyi48CgLHbQkKG3E1he3epBqfqrXWhwZ74xvew9QM7pGsiIK6hH8zNwdrjeB5758t4E-i7yCOYPy1lP9in9cMVNVw.jpg",
       "bullets": [
         "🍕 Read more: bit.ly/4CEz2o7"
       ],
@@ -115,7 +137,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍝 Casa Vostra’s newest outlet at Wisma Atria recently opened with exclusive menu items. Here are the ones we tried and enjoyed.",
-      "image": "https://cdn5.telesco.pe/file/sb0gF0q4yjXrNLod0ykgxamqRuY4O5Oq_iYGRcNz3QsSeOwAo5ve4jyW7JLBS5U-gZNzLnfOMl7Zb8BrvJQCvqY_vq6_tFNR-8Jp2HmRHIz9c4a3Ig_06xRW6cgFBsZ2JlYPUl2effWwwmYaxzQRrt8W2FdCRUF_ahfYW5GaZfCwzABa7zy8YQqEQamzVZ3JBtQDTx-YnH9QritW-jEJPIUKXyoagJVePYZz3HZoU_lhcjJbDs7IuHVggpgeHfSqzGi7IKl_6KFjOiu12twmRrBVUeVh7mfzwLJAR5R8gpSYgKQ30RxuWH0h_tymfUxAM5U3jyCYWSk9jotjtabyKg.jpg",
+      "image": "https://cdn5.telesco.pe/file/CHmyA2KrUY8fXNAZHScAyaLN3buJlT5D7XLwOJgxZQdFKiAMrp4cjKOguoDA4LqXZVHVkNTJFduXSMsUCa8iwJ1qpQ7XBqD4mbgcq9wxZ0f_jAX_vRqwL5R-Cbneq0kVjbGiIxfIyetpAFhARI44vQLUy9i5FkTzkOuNry2qbkf73zhrh3jVnuYuGDkL5FEXTz_L_VS6QbjaxiqbpsCj6UehEkL8Y0podqtPJXzImuY4L69yk4TXS6pZnfQmxdyi48CgLHbQkKG3E1he3epBqfqrXWhwZ74xvew9QM7pGsiIK6hH8zNwdrjeB5758t4E-i7yCOYPy1lP9in9cMVNVw.jpg",
       "bullets": [
         "🍕 Read more: bit.ly/4CEz2o7"
       ],
@@ -147,7 +169,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Changi After Dark: Silent Disco 🎧",
-      "image": "https://cdn5.telesco.pe/file/WxnjDZWlUb5HOGSGofwJtBOxxxucDV_Y5kHlr2-nzMcXbRbxmiGwEReG5aKDjPWAGEuU10mncsVFBak9BoqwKK6SgeEs5JcGrhGqy5ejJzrMS8AYe54D8NkMK5FtKD3mhMx3WPz6WJMaGjKyNEzOzgnHN88FFBYEkw3udlLzQQLfN4BuvTmg4O2yKnebjbJECTaIZOsZDINDBZl8RoZ2uqlVjE1t52Cvv-OBGldt8VNnYIciutYvjHC-KQJZea3d8Y5U1RJ_F6P8dVwlt3OU84kJ7k6acxArsqaD5ATDaDN5-Z-77Mj6_l5bTVQNqcR7EZIB8OK8x7rKJJAgIvf3OQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/K_XY381GcJ1aEUr9whP-nW_7DhLDvPBTxK_p26LG9QL6mNuXTdOGQuLYzTn7Sv_qSf7YLUezMPZwMUK1mFSnihgW8GjMsqAJ1Tuy4lSj6JhEM3yWg_Cxt9RUi1G6pcLtWjKoqM9JpWhI5FIS1yE0TOC3_5YJ4YhBLxoNRSxJM2icUK_vkaVSDROYQC3kxrLwfjU-HR3_fuOdSbU8whZfb5o3PxGQ1tZnikiN4QlZvftVELxueI1oGSg6osj1mZGLE0k3EF6Fxn_0t273qfT6UCmpTmxBjiM08uaWsz-3FK1hUGo8-18Q2Z5Wsly7VvepNpbWZ87weay8KysC9A65vw.jpg",
       "bullets": [
         "➡️ Dance after hours with wireless headphones across 3 live DJ channels & immersive lighting",
         "➡️ Tickets from $38 incl. drink voucher & entry to Mastercard® Canopy Bridge",
@@ -166,7 +188,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍣 We tasted Sushi Tachi’s award-winning sushi before its opening on 7 December; here are what we will return to the sushi counter for.",
-      "image": "https://cdn5.telesco.pe/file/etoKf1suzIelo2Pfo9ai282cxTc1pAzy4k0ZqGMvj19wduvtlVjNgo8SEE0PfN39KPWMXQ_-Fvdvo-_3QxJB27_SszgfGIlpQ6XipFggvTu_c4Y4AWBJc3iDfSgAaKMMclVpqE4zJNsT0aLY1XAUxvvnpVVYtNvLJE8FAUcbq8YUWN4wD0GJQwzpc2Oh53BslwA8HJihlz62lh3KU4DCb88NHqvUNWVR3fAhQHCXBx8dIPYDtwpRTdJSuTMg2zUzcjEVVI9He3OLBPF5o1RHEzxThAaXiNq_PUvikNand7EbtfUSSJ3-StWoNYHHzESxLKPrYYwtnC9ydvJt2-hGyw.jpg",
+      "image": "https://cdn5.telesco.pe/file/lkyZ2JW_0FeMNTtf0ziysgV2_ZZvfsW84hck5ykAS4I1VYXag33IeIpTBMD_RLW0MYKE8qPgHngzJdJ2GYh5gZMcqOjkTv0JKM9eiHOnCKe0VPG3pBujnVnLLaRDZITQiNzp4FsGLuyzSev5RTtelZfCRuLLaLUGDpwwuGUEGbvZm1drIMhsLP_L9trIhR59M3f3dLYDDkF0lRQ7qooGctLEgsB8f0TU0LnPWYoMy7AhO8XLsIzWtAiinz49csQrd86BP-CXYNJ09Qhz2HXnOVUzM7T1hFSwAr5b5gDlMuBRX-no_a_nwmwl1mbl95fkabi0o0yioWEOyqDJK_O3bg.jpg",
       "bullets": [
         "🍥 Read more: bit.ly/4Asd4n1"
       ],
@@ -183,7 +205,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍣 We tasted Sushi Tachi’s award-winning sushi before its opening on 7 December; here are what we will return to the sushi counter for.",
-      "image": "https://cdn5.telesco.pe/file/etoKf1suzIelo2Pfo9ai282cxTc1pAzy4k0ZqGMvj19wduvtlVjNgo8SEE0PfN39KPWMXQ_-Fvdvo-_3QxJB27_SszgfGIlpQ6XipFggvTu_c4Y4AWBJc3iDfSgAaKMMclVpqE4zJNsT0aLY1XAUxvvnpVVYtNvLJE8FAUcbq8YUWN4wD0GJQwzpc2Oh53BslwA8HJihlz62lh3KU4DCb88NHqvUNWVR3fAhQHCXBx8dIPYDtwpRTdJSuTMg2zUzcjEVVI9He3OLBPF5o1RHEzxThAaXiNq_PUvikNand7EbtfUSSJ3-StWoNYHHzESxLKPrYYwtnC9ydvJt2-hGyw.jpg",
+      "image": "https://cdn5.telesco.pe/file/lkyZ2JW_0FeMNTtf0ziysgV2_ZZvfsW84hck5ykAS4I1VYXag33IeIpTBMD_RLW0MYKE8qPgHngzJdJ2GYh5gZMcqOjkTv0JKM9eiHOnCKe0VPG3pBujnVnLLaRDZITQiNzp4FsGLuyzSev5RTtelZfCRuLLaLUGDpwwuGUEGbvZm1drIMhsLP_L9trIhR59M3f3dLYDDkF0lRQ7qooGctLEgsB8f0TU0LnPWYoMy7AhO8XLsIzWtAiinz49csQrd86BP-CXYNJ09Qhz2HXnOVUzM7T1hFSwAr5b5gDlMuBRX-no_a_nwmwl1mbl95fkabi0o0yioWEOyqDJK_O3bg.jpg",
       "bullets": [
         "🍥 Read more: bit.ly/4Asd4n1"
       ],
@@ -200,7 +222,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🎄 Yun Nam Hair Care 🎄",
-      "image": "https://cdn5.telesco.pe/file/AlW8v2OQX4uEpSM-zbpbaT_aVUnQPzZcb41u2ID8ERB2-elrLHtgHgNk0JGZ_Vd6tQGEIRqXoY-qKghJDGwr2XRUx-A3DfIYbKadJuwd0rCv0Vnxw78DMwZSSoiOcXbMdkCQ8-8_IZ0zBP6EsxFGj0quq6flHU7_SgMxv0dQL15fsyOh1YeWkB3LohZSSX-lu2xX6CJ1SdTnimj2TYSTW5l8JRW4C8in3LW_Ofo0Dz1BVXXeaRHg08o2vIO2miRWWLZqduqlIDUlW5-Xpmu9MFR4SsNnisnUEmRQms28c1BYhdIvUwLphFLlI14SCconVEbF2Qj8CclfS2F--SSdsw.jpg",
+      "image": "https://cdn5.telesco.pe/file/El4cMK5qKICF5gSTfE2K_whAkOSIfLK7Aw6GF-BqMr0qpIxbnSXhCBIPHBh_T20zNcpVniU4AdpRa1iwvPK0uuembI5hLKS-ZzjcT1X5Ui3fWb98nkEtTWYpG5fLxZDoxmMyIIhIWz7Q2QiQsLlbj58N24hcPTyJWlg_cLysNfOkmXHksUXKvYgH0ejqeqVIriOU1nbvcZKXwx2dHTALdI9PcxFO4nUczfyIz0fZo3TSb1ozcqU0IkrpZfAtd97basniqOOE-1ysvGnWuNhc-_qkHAde3ApZZesU_1Tihj09GXgQ_fa_vlblZM9E7V-9XHgFpOe_6JuVekjY4pPlug.jpg",
       "bullets": [
         "🎁 Xmas Exclusive: Your Gift for Fuller Hair!",
         "➡️ 3 DAYS ONLY: FREE FASTGro™ Hair Treatment + 3pc Hair Care Kit (worth $643)",
@@ -221,7 +243,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🪄 We stepped into the Wizarding World at the newly opened Harry Potter – Mahou Dokoro Pop-up Store at Jewel! Here’s a first look.",
-      "image": "https://cdn5.telesco.pe/file/PTtefoTiGRZMrmvub2bZwstelWkXKYT74kY4DGqD9KaeYrW35I4ZlNHth7LxurZoWDpHOzqB15gR5VojMC3wASOlmu57ZLo3GjRoNGP8vhpXxSJd6SueeXP5wXRgPztu6ngGv7rznN8c7PVJc5xIOjinVtmYpPWy2w3J_5CZMLU20nT50sP8R69ndL2PuzexJVPYRBJf6rR4rNvLg8waWZ15TPswwH7N4RNAkD1DcXS3pYTOUSaNEgkVVnBSVXkVZKXunpNjrMyq831RYiYJY9Xz1gI2DYFo22lMoJMWmbHCibm4LLsVdQvJ33NF-lN60PMsKHESlW50o6TPUO0_VQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/ZAgphpPTQ72m9Lx-23yPwWtRAH5ONlsUJZOfai3xGnxVqCFgXgMCC19EHZmk1AUcq_sTeEMUu8PE1YZRMIEHaXH8J0Adl5jnFtU9v7T4MPiCUubJAxnXvC6Gu6ApCU3Khfg7LljlBYshgvbzCX19gSm6H7Kenm8ZOhLvcN_qfgnP8K7siyora0ZuXEl26e5ZmJDkvkRLZXX6BlS1R0DE5hVyTdZ8rIyt1p-EMq5FC3ErneiY3Xq5gd_A36WP06q4n7glujoH-nP7d7II9K5Rwu0VBY5b9IEUHpeQ8vvzInIx-sQ35Z4sZt7Ii06B9RGnel63L6B2igP_PNSw4jkfKw.jpg",
       "bullets": [
         "🏰 Read more: bit.ly/4jhGX3h"
       ],
@@ -238,7 +260,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🪄 We stepped into the Wizarding World at the newly opened Harry Potter – Mahou Dokoro Pop-up Store at Jewel! Here’s a first look.",
-      "image": "https://cdn5.telesco.pe/file/PTtefoTiGRZMrmvub2bZwstelWkXKYT74kY4DGqD9KaeYrW35I4ZlNHth7LxurZoWDpHOzqB15gR5VojMC3wASOlmu57ZLo3GjRoNGP8vhpXxSJd6SueeXP5wXRgPztu6ngGv7rznN8c7PVJc5xIOjinVtmYpPWy2w3J_5CZMLU20nT50sP8R69ndL2PuzexJVPYRBJf6rR4rNvLg8waWZ15TPswwH7N4RNAkD1DcXS3pYTOUSaNEgkVVnBSVXkVZKXunpNjrMyq831RYiYJY9Xz1gI2DYFo22lMoJMWmbHCibm4LLsVdQvJ33NF-lN60PMsKHESlW50o6TPUO0_VQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/ZAgphpPTQ72m9Lx-23yPwWtRAH5ONlsUJZOfai3xGnxVqCFgXgMCC19EHZmk1AUcq_sTeEMUu8PE1YZRMIEHaXH8J0Adl5jnFtU9v7T4MPiCUubJAxnXvC6Gu6ApCU3Khfg7LljlBYshgvbzCX19gSm6H7Kenm8ZOhLvcN_qfgnP8K7siyora0ZuXEl26e5ZmJDkvkRLZXX6BlS1R0DE5hVyTdZ8rIyt1p-EMq5FC3ErneiY3Xq5gd_A36WP06q4n7glujoH-nP7d7II9K5Rwu0VBY5b9IEUHpeQ8vvzInIx-sQ35Z4sZt7Ii06B9RGnel63L6B2igP_PNSw4jkfKw.jpg",
       "bullets": [
         "🏰 Read more: bit.ly/4jhGX3h"
       ],
@@ -255,7 +277,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "20% OFF Common Man Coffee Roasters Academy Classes ☕",
-      "image": "https://cdn5.telesco.pe/file/B3rIj_9vtrRsjC5BGY5XWwy96XuyFDFyBl3WFc-IQ4GknEqgFcNNuQ5-xyDTTS6l_QuZaBoeIh58uge3NjDLqKxsXgOfKHoAbVuriFebJG_fGSATs60MoMJ3q1d100pwNZdNOL02j0EdgZfu0-Q6vhT2vc3CvIbVvpjW6yORE35ZMshfFItyIZ7eub_GQhQ_RZeutxNiFdZv_2gQ74sKCRpho2TQztwDbfL4NCOJALoaf4cTTAolmnCEL7BmlSA3-Eu21zl8ZveQcfBDxVXlICYbbp6fIAZ7uy3EGsUA_Imc0Ur6_yg06oMjx9NCzGITaM_6IpJXRjmqxuIV0qzspg.jpg",
+      "image": "https://cdn5.telesco.pe/file/jhD-aYtDvSOeG7Ky_DBfCHYai4STjnosqfb2wwUX4_WxfPTFQKj8qYusabrOsLDP2swTVgbUv6roeMgXJr-NNE2WSbm13AKgm_ka8GwC-GX_k19F_NPxONu6AQZ1WViTIrZXIHZ6Oo4CL15PehyXaXzZPbI_fJT8hB_x9rg-xCDuvsWJQDaw6eTEIIbeGLjhLA13UnQiY9j3VFpxCx0tVUBMTg1L1c95wJ11uFNw37jxuEqeR4U_8Z3OwhyxnRLGuHC6O86aBk4nfEsp7fEkBPOoMHwLrbG6U8bwut5VBWOMv7fJvniLNsNq1b_Af_W-VEWI0lfUIWzObLlyXh1Q9w.jpg",
       "bullets": [
         "➡️ Learn coffee craft from championship baristas, coffee judges & industry pros",
         "➡️ Applicable to Fundamentals of Latte Art, Manual Brewing, Barista Skills, Sensory Analysis & Academy Gift Cards",
@@ -275,7 +297,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🇰🇷 Raise your glass; it’s time to say JJAN! Here, you’ll find over 30 types of traditional liquors and a contemporary menu for convivial dining.",
-      "image": "https://cdn5.telesco.pe/file/G-PzCyU-2VTbjO53dupTqDxJl7diwzP38JO98-SgdQB2m8a2U4Vu48YuQQFfvK7oSqjphm2MHR5-tqYCU0eFKf4y8CLqLI14kvYCFb2XjzAMMfJqkPsBDvs9S45OBetpepLDx0JBWIHFtSc7JiZ9k_MFk_Na2N5o62e3DXzReEMpnZyhqSlHFwCAs4Nzs1qee71XZS-tnKH-FctRkRZh_9efWcRuNkngX-LpayyZRBl0gg6gn53MW5K1hJshivQSZ0u86S62ycS73lSBjMFb02vgBwasV-D7tI6sDiG3rKg-uREiBwTA2WF2e_sW2s2IOxI2ympXNlqy5E_yBkyYzw.jpg",
+      "image": "https://cdn5.telesco.pe/file/m2SnqgEc0fhR8P7PvaPThhr3bQTrq-FCWwqONfWoZ8bhcKlLLX23rZ0Hy2eANxHPZ_KG04SuXOYdBxkVbtJiXTwyQVlxZdK5JYOMdaZfrddCLfogTfydhupkBpTiSpYduTWy51UkdF2GWoyWU00nmbbDOm1WWHQ8ASB0Btaje5knOGOGrLZ9dN2D1qZfFft6XhaPsj5Rq4roZxb2PjPWoW7Vcpv3h99SUDvRiYSxCHZfU0fNQFd-6UhcMQ8wHxVYM4T2DwJUP4P0_lbNqt6CKcJGt6RS5N2-wmi4TD7B--n2Q8WhhBPXYB1j29OSc0pkDAs3oOnnxzAQiOx_K2Udxg.jpg",
       "bullets": [
         "🦑 Read more: bit.ly/4jiASn3"
       ],
@@ -292,7 +314,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🇰🇷 Raise your glass; it’s time to say JJAN! Here, you’ll find over 30 types of traditional liquors and a contemporary menu for convivial dining.",
-      "image": "https://cdn5.telesco.pe/file/G-PzCyU-2VTbjO53dupTqDxJl7diwzP38JO98-SgdQB2m8a2U4Vu48YuQQFfvK7oSqjphm2MHR5-tqYCU0eFKf4y8CLqLI14kvYCFb2XjzAMMfJqkPsBDvs9S45OBetpepLDx0JBWIHFtSc7JiZ9k_MFk_Na2N5o62e3DXzReEMpnZyhqSlHFwCAs4Nzs1qee71XZS-tnKH-FctRkRZh_9efWcRuNkngX-LpayyZRBl0gg6gn53MW5K1hJshivQSZ0u86S62ycS73lSBjMFb02vgBwasV-D7tI6sDiG3rKg-uREiBwTA2WF2e_sW2s2IOxI2ympXNlqy5E_yBkyYzw.jpg",
+      "image": "https://cdn5.telesco.pe/file/m2SnqgEc0fhR8P7PvaPThhr3bQTrq-FCWwqONfWoZ8bhcKlLLX23rZ0Hy2eANxHPZ_KG04SuXOYdBxkVbtJiXTwyQVlxZdK5JYOMdaZfrddCLfogTfydhupkBpTiSpYduTWy51UkdF2GWoyWU00nmbbDOm1WWHQ8ASB0Btaje5knOGOGrLZ9dN2D1qZfFft6XhaPsj5Rq4roZxb2PjPWoW7Vcpv3h99SUDvRiYSxCHZfU0fNQFd-6UhcMQ8wHxVYM4T2DwJUP4P0_lbNqt6CKcJGt6RS5N2-wmi4TD7B--n2Q8WhhBPXYB1j29OSc0pkDAs3oOnnxzAQiOx_K2Udxg.jpg",
       "bullets": [
         "🦑 Read more: bit.ly/4jiASn3"
       ],
@@ -309,7 +331,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍣 Sushi Express 🍣",
-      "image": "https://cdn5.telesco.pe/file/fCLu9pqmWjPyboeh1iX0U_a4GA_adDpUSUWEOGFovIQqtEBEy1KUW4gUff5XRUxNGu1ElNGFfCtP7F6LLSPwNN2tp54pFSbjet6pi4WQMjABEDAS_rvoC-9tgEDrS86XTzNmLH7igys3VUdPxlhY1lTXEDFRszegsmEqNcszLMNqVJK-Eq6tCYErR2azhdMzKStimyEUUHqYJJC4rr8Cco2ntVq5xTHhSSRCKrvDiQgSRKixyNNgvbdBBtmn3-Vdm7tz_XmWzn-GhAk0fujmhG-8lFs2s_CKXUscZ0zGS2nwTa6KSr0N81IM6wWAZLzbMrtUdZ1TMeQ1RB3wVho7UA.jpg",
+      "image": "https://cdn5.telesco.pe/file/vpH1baD4j4-fWkNBZ0NCLVh0nxZrSpTwTN1qpkYRuSSdcy4mIaMR37YrJDBY-6PwmGNuZt_gOZot06rseArmPR6iTBKwYjKzf9bZdi9Q_m2lPtzCfjaVOKQh_vFf4UbGZtxs7xUma3NUo59PVU4mEdES5jA5ZzfHIWesyi2luVjzE0ua--rntWikC9VXlTwl7PPGMbHGdfEd-UrHs_874WvdBmMzygYrRtTfa60WIl1UCXyafMo3Q060CuXKFbAX-3oLpMYJnzSBPEx6TkFkyqA_0OjUqUFvTBCS55samex4YCNHwl2N9WSVfugyE7YzQsuplV_-ty8sRWuBmRE6Ng.jpg",
       "bullets": [
         "➡️ $1.50++ ALL plates",
         "➡️ Incl. 80+ varieties",
@@ -328,7 +350,7 @@
       "source": "@good2gosg",
       "category": "Pop-Ups",
       "title": "Free Entry to Harry Potter - Mahou Dokoro Pop-Up ⚡",
-      "image": "https://cdn5.telesco.pe/file/Gmv3-aX-gfKP9YrfA1EWstpwZdpjdYM-ojdgRe_p6c4PaaPvHou7BULikj8WLoCxyCC_dWA4oDJOWU5-ny7l3JJhjkm7mjOMo_U3pOpOlO6fnAnscWlyrZlqvn65QQ3Wa3Y_iSPULeWDAVattwLwMO63uctCHNuPViXx0CwqnfdEq45HaU9_7kvxm3ZJJqHPu2sXqJ5iT9hR1jf-mWcQ0BZfTOr_sn9GdJ3PYTlD7EvjalxSYIXCkZdj8dlm-6KJYRsVjwRNgLojs9cJqgLVnP9ng36MClElHEwfAPOdMc_msQgHeJ8EQnr_S-72P4JQbyKoJXrkdf1dFf38_2ZCcg.jpg",
+      "image": "https://cdn5.telesco.pe/file/ts4aCTXSkV4ODK-0cyf0CgT37CzMdo03gXI4EA-P_kRc3L68htVwcYT0y0ZTMtRHsk3YGuCQXM5BSdj9p3UnaMN3PKIqR07RU7XvhTOML6SZ5-eOB-vhSSx08BvvmHcaOLctdf_iS4tq592U39Rn3CaIWvLmuKm79l9FoWLjhLD-y_2q7DpnJskrYSGTC9nNidayoaDEU1K3SKqxgOn6B3lr19EaEf4vXtzUN6s5s59kQJ8C78_GFK7hWYAHK7oV2aKJiethWad0QJPPZ9W9TLxKA66PMYTe4DNqNBNq1WzcpSzDxZIw_5CWlpeJvKgnJoMxJ9kcSGh5mxf3nnyJdQ.jpg",
       "bullets": [
         "➡️ Official Japanese Wizarding World store lands in Singapore with exclusive merchandise, apparel, blind boxes & collectibles",
         "➡️ Ft. photo spots & themed items from Harry Potter & Fantastic Beasts"
@@ -346,7 +368,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍅 Pasta made by hand, pizza made to share. Discover Gotti Italiano’s newest house-made creations at Amoy Street.",
-      "image": "https://cdn5.telesco.pe/file/UBdQGaUed8o0SyuJu6ePWCxMdJQxnqBa16r9pkB7lNoT5k8bbvhY2Cyh9pNI6NmQiPyEsIHFBgmn8HDdF3OvRZW-BZL1PfEn1U_pSZThxgSgb4U8yAiyNk1cjSixwfOExQPucFt2S4eA8470sX8GraiDKdeWp3Bzv6C_2kyuVI2tC0Owr-KcIYTLMl9Sc-JbLk1PEOFRCATAR_NOi6DnT3iUkPk_ajUF4AYF3kBXUFjhcWhz42eyuT31yuopuDZcqGlvET5pBy5LS7NSNj4zXBVxD9hdkqcKGY-nUJij6uotnFLVrpD7Uci9P-Rz2u2jSO4-tMauWuAOaWP8NETkkQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/YrjqQnzorROfdYmgk6S3fnoeinFJFXaOYl7xKnNK_wv-jypT8_mjy6FqyY5zOl9hF9zCEeBp34RhXuLLyDiC9DfO31qfPw9bOVVntc5Ljs4RnWUYCOmcKhZgzjNUe2zKXLhpywm0gBdk19thXzq2cZ5mE1tI28iihFS81lKJAINFfplrEh3Ur2QcrcPqDcJmwMIRgnC8fAQa9KrNw2yK-fIZ_BFe50WHgdzFvUUnmS1GXpsgwvo2LMjjRjzpmO9ohgdKg2HM6vIbzVfWMGYyLlITaNi5erNkSWPCrS1F0_DG2o5UOF6ow0gIAZ0L0Y5voFmRKkKawSws1BnOxJkP4A.jpg",
       "bullets": [
         "🍹 Read more: bit.ly/4AlZeCj"
       ],
@@ -363,7 +385,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍅 Pasta made by hand, pizza made to share. Discover Gotti Italiano’s newest house-made creations at Amoy Street.",
-      "image": "https://cdn5.telesco.pe/file/UBdQGaUed8o0SyuJu6ePWCxMdJQxnqBa16r9pkB7lNoT5k8bbvhY2Cyh9pNI6NmQiPyEsIHFBgmn8HDdF3OvRZW-BZL1PfEn1U_pSZThxgSgb4U8yAiyNk1cjSixwfOExQPucFt2S4eA8470sX8GraiDKdeWp3Bzv6C_2kyuVI2tC0Owr-KcIYTLMl9Sc-JbLk1PEOFRCATAR_NOi6DnT3iUkPk_ajUF4AYF3kBXUFjhcWhz42eyuT31yuopuDZcqGlvET5pBy5LS7NSNj4zXBVxD9hdkqcKGY-nUJij6uotnFLVrpD7Uci9P-Rz2u2jSO4-tMauWuAOaWP8NETkkQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/YrjqQnzorROfdYmgk6S3fnoeinFJFXaOYl7xKnNK_wv-jypT8_mjy6FqyY5zOl9hF9zCEeBp34RhXuLLyDiC9DfO31qfPw9bOVVntc5Ljs4RnWUYCOmcKhZgzjNUe2zKXLhpywm0gBdk19thXzq2cZ5mE1tI28iihFS81lKJAINFfplrEh3Ur2QcrcPqDcJmwMIRgnC8fAQa9KrNw2yK-fIZ_BFe50WHgdzFvUUnmS1GXpsgwvo2LMjjRjzpmO9ohgdKg2HM6vIbzVfWMGYyLlITaNi5erNkSWPCrS1F0_DG2o5UOF6ow0gIAZ0L0Y5voFmRKkKawSws1BnOxJkP4A.jpg",
       "bullets": [
         "🍹 Read more: bit.ly/4AlZeCj"
       ],
@@ -380,7 +402,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🔥 [CHEAPEST IN SG] 5G FOR JUST $4/MONTH! 🔥",
-      "image": "https://cdn5.telesco.pe/file/i71zk4rem-edNO169-AQa0X6Izq9hU9Q4dSy9F4Ec6earTAMbIcD2GhIW37vK1XnRpHo8V45E4kFbhrM9ijFqwR9EaCzzjEUPJeWlVUiqNFXyB7TUyUj8xRwoOEtSGFtujy7WZjp2zdOXB_05i2QdOaCCRkABrC0dndPZkoGre6U0lPeZRHRB1YzlUW7aebaAxiGDLeeT9yeYuOg0cWZMAXA09NxibTGLA6zJgb-dVd_KDlcPOUEsFVECh2h8WY1fs0SXoL2Hph2xf7hUx3MvWhjkFcm5Oj5Z26s3mgE4ewx1GxKF4ChTIV4MNyXhosWAOcTKfEU0veoc67YvdFpow.jpg",
+      "image": "https://cdn5.telesco.pe/file/IY72kA5pf-yurOP_nhjl8FCtWTOrPwKYb-3Ao1C_qeNNo6OxViFRPoyrKtAWSdyGyHiW-MFMXSwKYVWBgN3lrfZ6bcypyG_wx5EdT3R_C30PtrYYbqUbg6N2wM3P1EUWAgniFLvHxtS_pkvsnh-7RMsgz-TezjMSlYWbllkr46ch6Qk_qs_Kzj6JzvxZaP-TUkyJG6RMLC2U4bG1avo5U-sv1Bwx0k3WCRvlPozDRNBvgoBn-xzLYc5POMAuKW3DydQII6-yoQlpYsl3KcmjkAmI4W0UnJdLuiaNPs4QQ5ZgSvaWZmWEEFHH5MmLlLoi_1KN5LpP8uDk5SlvR31Geg.jpg",
       "bullets": [
         "🚀 DEC EXCLUSIVE: Singapore's CHEAPEST 5G plan. Get 600GB 5G + Unlimited Talktime for only $4/month, with the price locked in FOREVER!",
         "➡️ 600GB blazing-fast 5G data for just $4/month",
@@ -403,7 +425,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "💦 The best workout motivation? Aesthetically pleasing yet functional gear & equipment you can’t wait to use. Here are some recommendations.",
-      "image": "https://cdn5.telesco.pe/file/iQoHvsuSqwkgmG9bapMEpROGSjL9NYLfTBw-N5mmalCSnzw69lPoCdgPTYFGyChYzV2PaqQUCFLyaF6PxK8UI0D4IrFvjFb5r8Wn8tXD5hR12RNo_NAcTNM3itmp-oHSDPnzx-ZCQiH7AulDhFmXAjaLQ1N4NapLjLz3Y_nOEGw5nfmSjB9DjF4bzKAxfucopUI6BpPXI8Ayh8H13KhRkExbD4RlULuiR9Y0VSCAnlnaZA0HCv64NiQNZAWs2rnAIlUwBTWmxB7SqhXZ02i973nydhVfQYjQZ_to5noZ7YBd0SQWatRmu3YLGRNH-S7Y5pwFa2jpR1rwyi5kKX0uZQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/W01XQfdOoRKp2LxqKvWaktDq353FR1IY7swEA4je1T1kPHVKT6G3Ewcxf_cz9bY_7vIwADZCpw8c5ZEl5zAbCXWM-SOUjiQkzUElGPhR48vrPLVI3J7L1NOVd_8wP-RwMKURYYlqYLC4XA2t8VBILAKj-MmCk3AKK2M9776MwW9llwI95lqo4LT6VhEjaq_ehBvzrqSwAofbtRIpxcgoPGAod_GQC5gFUUVjarX9JeAqNr85Ie3dVo8qWpxhK__4alJV9eGY1WjJ8GlwOLcsWS0iQir-ftHmI3oOyFw37scL2ESBqOpCO-nv4kKwnOWaR9SFW4k2LN-oR8yGD83ZEg.jpg",
       "bullets": [
         "🤸 Read more: bit.ly/4Cxoqrf"
       ],
@@ -420,7 +442,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "💦 The best workout motivation? Aesthetically pleasing yet functional gear & equipment you can’t wait to use. Here are some recommendations.",
-      "image": "https://cdn5.telesco.pe/file/iQoHvsuSqwkgmG9bapMEpROGSjL9NYLfTBw-N5mmalCSnzw69lPoCdgPTYFGyChYzV2PaqQUCFLyaF6PxK8UI0D4IrFvjFb5r8Wn8tXD5hR12RNo_NAcTNM3itmp-oHSDPnzx-ZCQiH7AulDhFmXAjaLQ1N4NapLjLz3Y_nOEGw5nfmSjB9DjF4bzKAxfucopUI6BpPXI8Ayh8H13KhRkExbD4RlULuiR9Y0VSCAnlnaZA0HCv64NiQNZAWs2rnAIlUwBTWmxB7SqhXZ02i973nydhVfQYjQZ_to5noZ7YBd0SQWatRmu3YLGRNH-S7Y5pwFa2jpR1rwyi5kKX0uZQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/W01XQfdOoRKp2LxqKvWaktDq353FR1IY7swEA4je1T1kPHVKT6G3Ewcxf_cz9bY_7vIwADZCpw8c5ZEl5zAbCXWM-SOUjiQkzUElGPhR48vrPLVI3J7L1NOVd_8wP-RwMKURYYlqYLC4XA2t8VBILAKj-MmCk3AKK2M9776MwW9llwI95lqo4LT6VhEjaq_ehBvzrqSwAofbtRIpxcgoPGAod_GQC5gFUUVjarX9JeAqNr85Ie3dVo8qWpxhK__4alJV9eGY1WjJ8GlwOLcsWS0iQir-ftHmI3oOyFw37scL2ESBqOpCO-nv4kKwnOWaR9SFW4k2LN-oR8yGD83ZEg.jpg",
       "bullets": [
         "🤸 Read more: bit.ly/4Cxoqrf"
       ],
@@ -437,7 +459,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free entry to Sgcarmart CARnival 🚘",
-      "image": "https://cdn5.telesco.pe/file/kqgLyffW12kbXFmkEjG324y-oFEpUlXNLKcKyJW-wnh3TL-EW8O-_EneITU8qXo5wJVsZ7xQq1KjngBHrxAuck6RkwsebVL0alLuyFc4nKHB9Uv5fQwbg4RvnIGFGQfHFRk8Z-49w6py5J2RPvmt2NaME3DPUdFPCwyPZ-KftF1ARp8cKV4oST1A9JbuOxKqF1xQh9tsSBeKTOH4bSXwVF3MuVweV0JtGZUVR_AR0AmNPmAdh6-NqD_BPwxxt6L4Y-5TT0SYN1eRR4ZSB8g6vgH1NxPeOs2v8EHNi9vsTf5loV2onmm-RwT5Jvvr23gSjM8KN5OR01Hy16Jqmi0kFw.jpg",
+      "image": "https://cdn5.telesco.pe/file/EKWidykerHuJ-nX-jO4vmnYD-2aaJj7kfwfpcYWPpA7ZELIHBqI4XsU8EHe2o1uNxTTiVUQpEERuKGp9zT2d63n72iDOx3JVr5andjF5n2z8VQN7--BvhgL_txzZp3wQlnrmj9-bHxyejCX6emCXL2JeTNoHoMNBhXAWkIiDRwfruhHP_Sr3hUDFkIB4_hbvQD5oTIli6N2ZauYwCdlv6Z1TZgmW_kDeuQAt2xdrDuufdRKXDQQXnDEPNBGgPoLlgV2erOSwEYnrVqWeaBSH4eW0gxNrpuxckjiY-2Oetw9imBz3T-9hK_Y6TRHUFTrStQ2CVwWhrIgyVQdkM6Rzrg.jpg",
       "bullets": [
         "➡️ Ft. multiple dealers & brands, kids play zones, event-exclusive deals & more",
         "➡️ + FREE tote bag when you preregister by 4 Dec"
@@ -455,7 +477,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍗 BHC Chicken 🍗",
-      "image": "https://cdn5.telesco.pe/file/QcIrohAc_IjSqlGOEoQ0Zf67TtZP36xANWLI0badgQU0OnfKD2cZ57ebVT1IJAPrpklWRX7CrdIlKu2ox0QlpxfjRI3L3hUekTEHuuu_BWS1SyaLGooW0Hxswp27wTGD20ayfuUO_y2L51fyTA7hEQ1WFpi5je2L4Fe8rcoGNlBMe5XkspQd46boQ0meYx_2B-sUoF8iSLS1jw3i7u_Nq-i3wft7pCa7rgVAx19Vryqpz8XauE9pNpvXLziYtb_8ZgjQhaA15anla4xJ-XTmgXJvb9Zt8pAyKx5eNDo32MqReR5KxKI4H3my2GhTpByp4DRv0ejrIinwFwhOafBX0g.jpg",
+      "image": "https://cdn5.telesco.pe/file/ZeOooMFOtDhVIfRI0x27c5BZLOFfpy0V4GTLBU_j5D6vvHkaTHYxOrjUZHMXJyB0EQaA_NEhB1yyyIFNTIDzADh5ycZLi-hceZVokfuMeomNFoCXrpg6-0XERWlRbq1oVsrVg3dY0GBaCcLa6er0NztJcLTipHS5zN5EwvH_bjBSAqAu-OKeUBBvzOEKyqfaoFrkGkjkqEC0G8wB_lDBkYViu-Iz3k0c3KxucmvkK3VS_4xtaeSha6WWo2lx6tcZLlXh2V4Y6UdB-7xdfO1p9G26JtkwDFdiXdzcasXjlr3zWC2g2IuND7D7qCXT8NmdQxV7dLK1wUV2YGarvm9W_g.jpg",
       "bullets": [
         "➡️ 1-for-1 Retro / Hot Retro Boneless Chicken",
         "❗️ T&Cs apply."
@@ -473,7 +495,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "♨️ JING Halal Hotpot & Grill Buffet has a delicious local-themed menu and a Lucky Roll for diners to win a free meal. Here are our highlights.",
-      "image": "https://cdn5.telesco.pe/file/HqqKFgNmqjXTXCzryTvMC2DLxSW-6sTBxy6LeOlGmUF_Sn1ZRTy_k410WuSi4SY-jOQBZ5QskptvREFe2atqKI4LRir0LW932wXeBUx6K-FdGctVqrgeWXaQZL3-tkqiESLHuK7FONXtKXWPYccuDQ0jUVja4kxO1x3L-MemT0D20OP7oB8pNSNBsAkEegcyzdVOh6GycqMdaij-QPmjodokE1F0Omk5stDgtVkCcHOuTE1Lv2qq8DEaUajIVZOuWd9JdHBzrNJHQjQTSzgEqw_R30Qw10qqhI1arYodcJMMfgLHMOpLX6sidyl1_nQqsVb2JLg38XkHuEvIyz7D8g.jpg",
+      "image": "https://cdn5.telesco.pe/file/YSAxH9hd5T3GXE3Qe6jf_63CcBJ56gTa3vX-28_4pDDPA4HFe1NskxkTKuxNhFeGVdAzkhN88Q5qsZjRjHyMUbMmayn1o9NS7741vvAsybjv1WwD6GGNHLwILuIcBIL5rVXt1mgp-R-nH19uNOcjwoGdQp0_Ztd076ir2LUim70ZB8b4nGJYTma4JBf_gkLWAZr6je-ypImZVj5vDRoVn7SA2hKEaFkXV4laXaF6CBIJNtktst6nolA22ad3dXBErVi77tIjlRslpuqE8yMwt8fsPbm0zSIM0kn88Dff8EixZ88Ub0A7hSf2SOqd8l1z0MYKwHW-Nj7ENt7bTTK6MQ.jpg",
       "bullets": [
         "🍲 Read more: bit.ly/4tvyRY2"
       ],
@@ -490,7 +512,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "♨️ JING Halal Hotpot & Grill Buffet has a delicious local-themed menu and a Lucky Roll for diners to win a free meal. Here are our highlights.",
-      "image": "https://cdn5.telesco.pe/file/HqqKFgNmqjXTXCzryTvMC2DLxSW-6sTBxy6LeOlGmUF_Sn1ZRTy_k410WuSi4SY-jOQBZ5QskptvREFe2atqKI4LRir0LW932wXeBUx6K-FdGctVqrgeWXaQZL3-tkqiESLHuK7FONXtKXWPYccuDQ0jUVja4kxO1x3L-MemT0D20OP7oB8pNSNBsAkEegcyzdVOh6GycqMdaij-QPmjodokE1F0Omk5stDgtVkCcHOuTE1Lv2qq8DEaUajIVZOuWd9JdHBzrNJHQjQTSzgEqw_R30Qw10qqhI1arYodcJMMfgLHMOpLX6sidyl1_nQqsVb2JLg38XkHuEvIyz7D8g.jpg",
+      "image": "https://cdn5.telesco.pe/file/YSAxH9hd5T3GXE3Qe6jf_63CcBJ56gTa3vX-28_4pDDPA4HFe1NskxkTKuxNhFeGVdAzkhN88Q5qsZjRjHyMUbMmayn1o9NS7741vvAsybjv1WwD6GGNHLwILuIcBIL5rVXt1mgp-R-nH19uNOcjwoGdQp0_Ztd076ir2LUim70ZB8b4nGJYTma4JBf_gkLWAZr6je-ypImZVj5vDRoVn7SA2hKEaFkXV4laXaF6CBIJNtktst6nolA22ad3dXBErVi77tIjlRslpuqE8yMwt8fsPbm0zSIM0kn88Dff8EixZ88Ub0A7hSf2SOqd8l1z0MYKwHW-Nj7ENt7bTTK6MQ.jpg",
       "bullets": [
         "🍲 Read more: bit.ly/4tvyRY2"
       ],
@@ -507,7 +529,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free entry to Good Pet Fair 😼",
-      "image": "https://cdn5.telesco.pe/file/Hh-Cw4JKynptA7E358hFKeoSQ8QEiYdvd8EuojDaiBbPAGHf4tTuV7tBlCGtyfQZH2j6hTPQr4uln_gD1-iysQB7Eb_qBl9WmcN1UfMOs_xnhe--WbF9n_3-7268GHLYorDx1SdfyDq4s1tMRZq7oO69Waj3DA8tWb7xdPDzGLmjXWJsoR9UADbTWHbXVDKukggTsmXiw-b_pj_UmpVx8hCuAYmoUubrPPFhM9x5iRTTmWBE6oowGubn6l_Sn7RQ_sNPtoMSwgYmU9WvvtEIox-Fc-jALff3YVFiGcigvry5_Jag9yeUxGV1BCv-Pz_AARNYbeotFK_D11PMElPiYA.jpg",
+      "image": "https://cdn5.telesco.pe/file/AOY3cB8xNCJYOvtKPUedG4nsmLUWYzo9GJSOrJbYVls--a8VcaCsw3yvnk_xsqKouGJiaB9kTv0WvMAjCtp6JGKTt1pjvZK84ukCsWK0Z5Si2W1gVXR_oLNSjz4e0d_0-k331sJQc7dcMDvf58hf7LphVTrMfkI3yGddVQHcewsmmLsST9Pj8Za5HiCw5cMvAIppfg7g5DwWTQuFcWHJzTfFDg6SKzz0eGWOOnftEuLgI-vUR7Ga-rWwLxXteFIEBpfIOJ-j-hOE5MUGW_G1tt4nfzyzKmYJ1GOZtWJZYt_54mG66ZNrqGb_HayqMXqfD1SdCzoSF0lF4n4jdQ9UCg.jpg",
       "bullets": [
         "➡️ 150+ vendors incl. pet retail, pet supplies, F&B & more",
         "➡️ + FREE goodie bags daily (first 100 only)"
@@ -525,7 +547,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Join Our New Neighbourhood Groups 🏘",
-      "image": "https://cdn5.telesco.pe/file/jU8KYbEznVEchuvE0LgTHBtNzNG9y7Jz886ASQcQFa1tW-pDR7nQ0xIHW9WnEr7_Ci31FwIr6B99TPUNDVacxPxQycjduUuieMfdvSWncgu_ZjjlBJJF5C7-bkQ-STWxfcEkx281lGc-zhyHIt3EcIZD95auuKzabFdcM_c-lGWMbLMg-YKIr0Y97v8WtjUQi4cnxioQuvcrNxNyt3v6o07d6mASrXN3i71EUEFvrIQgonb2NFWADduJ6iBEj7LZHu5QcHwTfIef1kzKKt-s7E-rx6B8wZ6RUdAlxivBItPDKe34DqYWxizjkhyC8s8K1YEWk09wABwVLm9CJZv9vg.jpg",
+      "image": "https://cdn5.telesco.pe/file/DMGoPd59bu_I_KnPFlV7p3kTCsZz_TH6pe3rh-QtZ35OowFgc79hupkMdcXod3L6cP503tPBw9n_kLN4GSoXkGsFvUQxr398gkP2M4X6ydJ67IkvRyLDgTD5XAi2O9zXk92LgrNsF68V_fEbvxCZ2hnR3G-EoeDNa25awFbdt5MHkEBemiImqdFxa48YPaTFFKif9clFpOZB8TyQuPUt5uG7n8eWhXs3PW_Ndca0oWmxSIUkkeQvnbjeCcCd-6QZfExseyVaBVFBgXJTX2UlLTDOHKH8fvysOJBVenGW38p9iEHyozN3N5SmaeSp81uK24SCXVDWMNZIxktpU-Kl6g.jpg",
       "bullets": [
         "✨ Get ready for the festive season with pop-ups, supper spots & lobangs near you:",
         "1️⃣ Holland Village - Bukit Panjang",
@@ -553,7 +575,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🇪🇸 Skip the usual lunch routine at Casa Lola, with their set lunch starting from $34++, available from Monday to Friday.",
-      "image": "https://cdn5.telesco.pe/file/iV_SG27ihDVuluJrCs6JQo2LoI4LsjvQ9CNWVilyifnijH5uZzE2SpofRxdNlufT0SYI7wZMrdwKqQtJxF3BhuMcauGMnYupieNPJ3bm9XAddppv518KtjeI-NpsOgPZAIfs66MpmkhXLteUOnkKxUnm34O213Z4sBFZ9y0q_52BW4roQIvrGyIV3hQN95QLmX4MfPNSeuR9hINOoUQlpE5NR8mkeXUmDp5ywldbmQWSosJOmvBwCIlRT-IlvB0xYaN34Pnc3ebrgD2NE1aoN5lN70FKMWWl1dyHBA1kT24LVbJhmAmh4LWHK7VcUGLR-FbCKDph7vznof0AOIH5LQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/aujS5Rv8A-_oKyxWn9Vf8WWWJnoWslUf5Shg6Z5DiNNjwcZk-_T9dKTBvf_dnzfIKhVSGeGIiYULw3PUEHHRZ_N51sOEij5HmAOovCqOsBDL9kTq5_T2cycYqlZ42d5g9har_MhwrvUh4KLqwx7RreA319o1C6-_WDIlrHtYUm8vMfE2v-CuZU3UNhhVcqqdZHJ1-ivIFg-K3aQEZ73DUn41j3JIitpfjdvCf4F1nJbWJ67CPNoXB_qVK69BY9IpT6lyD7KXdfOSY7OY0_Qn6RbUinQZxPM0mpJfE2dD79O1iaQb4aHVklN36S6bS3VBT8hZsu7bCTBKttyMNOisAQ.jpg",
       "bullets": [
         "🧀 Read more: bit.ly/4jol68R"
       ],
@@ -570,7 +592,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🇪🇸 Skip the usual lunch routine at Casa Lola, with their set lunch starting from $34++, available from Monday to Friday.",
-      "image": "https://cdn5.telesco.pe/file/iV_SG27ihDVuluJrCs6JQo2LoI4LsjvQ9CNWVilyifnijH5uZzE2SpofRxdNlufT0SYI7wZMrdwKqQtJxF3BhuMcauGMnYupieNPJ3bm9XAddppv518KtjeI-NpsOgPZAIfs66MpmkhXLteUOnkKxUnm34O213Z4sBFZ9y0q_52BW4roQIvrGyIV3hQN95QLmX4MfPNSeuR9hINOoUQlpE5NR8mkeXUmDp5ywldbmQWSosJOmvBwCIlRT-IlvB0xYaN34Pnc3ebrgD2NE1aoN5lN70FKMWWl1dyHBA1kT24LVbJhmAmh4LWHK7VcUGLR-FbCKDph7vznof0AOIH5LQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/aujS5Rv8A-_oKyxWn9Vf8WWWJnoWslUf5Shg6Z5DiNNjwcZk-_T9dKTBvf_dnzfIKhVSGeGIiYULw3PUEHHRZ_N51sOEij5HmAOovCqOsBDL9kTq5_T2cycYqlZ42d5g9har_MhwrvUh4KLqwx7RreA319o1C6-_WDIlrHtYUm8vMfE2v-CuZU3UNhhVcqqdZHJ1-ivIFg-K3aQEZ73DUn41j3JIitpfjdvCf4F1nJbWJ67CPNoXB_qVK69BY9IpT6lyD7KXdfOSY7OY0_Qn6RbUinQZxPM0mpJfE2dD79O1iaQb4aHVklN36S6bS3VBT8hZsu7bCTBKttyMNOisAQ.jpg",
       "bullets": [
         "🧀 Read more: bit.ly/4jol68R"
       ],
@@ -587,7 +609,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🧈 FLIPPER'S 🧈",
-      "image": "https://cdn5.telesco.pe/file/p-RWkJ7ziR6ug5jqD0WnUToXoL_1OF4h2z5fXHeYruG8JVc9gKrcGqWXIngtP-JHTEj12Yb7R1TLhle8ibj6XOYMHk43CqIt4sFL6So5DFd1Sr7gaz1VStT1UG2a2rABz1J3yiepkeR23-jOaTO-6Lwfg0HqWyBy51Nv6nntnCGowfWCpjRRSS1F6CWxaIQ13vriMHVBevCpWwe1-BIkxYt_ffEMxugIYI__nXIwUMiLmwFxACyga836Y_I6a5MpCQPUYrMO-BoKOr2lQPTUHQEAS1lIhStTUy5CuNq0zjUxczZeYzDSpCoOJx0qUMRs2X8h8WA5esS8ukmdngYM7A.jpg",
+      "image": "https://cdn5.telesco.pe/file/ZWCSXlP2uO5VC5mcGkpmbBV9eEHxjSFgi9GIul3LOrgRCAJFLRoaegRPzeS5nVoveX0P8fkB7WD_R2l8trEEToqckFPZUvTpYgbGqZi40DHNszXxCTc4ucC9yyiatjtUEVAn3jpSskWmQnUhql6f1CR8Rll1B0bfVwWcoIyrJzbMIt68aV3YYdYSdXUvUHEdVXYlWwD7f_4HO6A67XrrO1bT9sroGlIhx-dWTva-Nw0pCiAaAHW8aRjkk8bU2UjUAQrQQX19LrIk-iIwC-n2cXDm0DS52htI91OPPqHupXD7_bZComEBCJoPlPo91c9EF8fo-gptHU3x5u61fMZlAQ.jpg",
       "bullets": [
         "➡️ $1 Maple Butter Cream Pancake (first 50 daily)",
         "➡️ + 25% OFF all mains",
@@ -606,7 +628,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🙈 If you love creative, carefully crafted drinks but prefer to skip the alcohol, these 5 spots have you covered.",
-      "image": "https://cdn5.telesco.pe/file/om-IiIPuxCefb_sauZaXRFcuj5VkwAw2q5rmS6gAB57TjlTHUsvD5v5zG0zjedBuy3k2X0p1pRn1p7-lxfWuwggfrLw4-F8Zyw7YxoYxfGinISSkfDLWK3Ku6H5UHPS6yHiwtgbb9fNqGccZFAlVIEybm0E2T60P4QQYiUDrhbLvgO31DABYPdgv1zk5Z-E1UvC4qh-rL9urI5i-KnBGpQ_ddSMddKqaAD5d3MHGa7tHvQwFzTm6QsdS_mN1PbR5J1u0CWbURoloSa9H8LLTPH30uuFsUq7lS84yBi_m46fIzkqocyLeNozQBXU-ksJ0pLmNom-aAfKc36Bn_n93HA.jpg",
+      "image": "https://cdn5.telesco.pe/file/u-sqMpwMkYFxlPGKyQHsIsW96JE0kw7dy9QnZJOIEuWRVti_HcNNmwbjQTnNgHwn3kr0mi1OsiUhmmtmN9-LlHwqMzMJ_fhShdR6duBkeCy4QDuaGNObikXc6qfZ18WTQaNAUB1zOefaHVSgK4x4gwYDtHQUp51h9WHUBKCxU_ZnPnyYUfbobMzEmzjI4bqdfc2kTukCLy00HzvK0fiegmrvP5KoOFJKYmW_Abwkv3FbKY-xZtEuSJmU2cXP8Q768o4RKI_Rwg07nP6mAhYqVsG1UaaOt0YnDuaM4Z3BP9SKU4FC3JrNCkjz3GlPHfAi-vohF0xE3qxHYp90wJ1a-Q.jpg",
       "bullets": [
         "🥂 Read more: bit.ly/4ks8jER"
       ],
@@ -623,7 +645,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🙈 If you love creative, carefully crafted drinks but prefer to skip the alcohol, these 5 spots have you covered.",
-      "image": "https://cdn5.telesco.pe/file/om-IiIPuxCefb_sauZaXRFcuj5VkwAw2q5rmS6gAB57TjlTHUsvD5v5zG0zjedBuy3k2X0p1pRn1p7-lxfWuwggfrLw4-F8Zyw7YxoYxfGinISSkfDLWK3Ku6H5UHPS6yHiwtgbb9fNqGccZFAlVIEybm0E2T60P4QQYiUDrhbLvgO31DABYPdgv1zk5Z-E1UvC4qh-rL9urI5i-KnBGpQ_ddSMddKqaAD5d3MHGa7tHvQwFzTm6QsdS_mN1PbR5J1u0CWbURoloSa9H8LLTPH30uuFsUq7lS84yBi_m46fIzkqocyLeNozQBXU-ksJ0pLmNom-aAfKc36Bn_n93HA.jpg",
+      "image": "https://cdn5.telesco.pe/file/u-sqMpwMkYFxlPGKyQHsIsW96JE0kw7dy9QnZJOIEuWRVti_HcNNmwbjQTnNgHwn3kr0mi1OsiUhmmtmN9-LlHwqMzMJ_fhShdR6duBkeCy4QDuaGNObikXc6qfZ18WTQaNAUB1zOefaHVSgK4x4gwYDtHQUp51h9WHUBKCxU_ZnPnyYUfbobMzEmzjI4bqdfc2kTukCLy00HzvK0fiegmrvP5KoOFJKYmW_Abwkv3FbKY-xZtEuSJmU2cXP8Q768o4RKI_Rwg07nP6mAhYqVsG1UaaOt0YnDuaM4Z3BP9SKU4FC3JrNCkjz3GlPHfAi-vohF0xE3qxHYp90wJ1a-Q.jpg",
       "bullets": [
         "🥂 Read more: bit.ly/4ks8jER"
       ],
@@ -640,7 +662,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🔥 Haidilao Novena 🔥",
-      "image": "https://cdn5.telesco.pe/file/uS_uvBivltK3RROArlW4-isfqsD_3IXx3tBooomV8lwpE9RlX-81GCP-zk0QkwG_66JyipkakhnUoSD7ofz9bA5E4c1bgpK-eB0gHUaPKkAlzhRCLaG7EsJH2mITq41dCxo-3esRJUQeA4wVll2AF_xhZj8zJBEL8RQEGkwYEGaLMfMOYkPQYuqZCZRCDBukCs42eb22srKbzYskKVS8_lpI_yll1O-IHnfOIyHVSrlzIFIVG7_A7XWwbcyefemGE3g17TDEnswwA43JOHY4ZFtEZzArFUGaOQcr8SrVsFCY7hz905txZHa1LRV0Zp4r_232U1FEgNdCU8Mt5Nz6YQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/oaP4gHVbabFnfGW3mzzZu3ZVkHJpDjyXfj-e7XI0qUjbFYB3BP2bu16VpQlC6z3tdY4uvWJ3qzTq8PCUQlXq3Q0AT5aACMamWkTF3elpf2BC4oh6mGJVCCMRgxrlI_tEilX8j0F4IZ5VmDMyqvOZk7xOqN6qEjn2PT_9MQxLpyO6s2r6lpcQDWI7p8Wad7sYx_P0Jct4hvgosOhGUiD5773tQocpchKzxueOWfQkYGUI0fSRRKeqSJ24ZRIfamL96ZlEWq9ki94_bE7NJ9Y2OiLdr0XI-2wSwU_R1Aj1sESIGy8aVGcx5U_Q0aBNvuhpFMAaP4LN27zzmgfZnzX7Sw.jpg",
       "bullets": [
         "➡️ $29.90++ Value Duo Set Plus",
         "➡️ Incl. 2 soup bases, 2 meat dishes, 3 classic hotpot dishes, 1 vegetable, 1 side dish, 2 beverages & 2 staples",
@@ -659,7 +681,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "MARQUEE: December DJ Lineup 🎵",
-      "image": "https://cdn5.telesco.pe/file/FaY3OPuKGGY0NqFVO_-bf8r7dhbsNJcgaWe31TYjLZ5TLRHN3sSYX3PBONd0p7ve8nvug4oxn7zXA24mqDslVanAjN7yI3-dLCc3621Us0OMvc1LcxEj921Sz4Zc7VrIK_v0KA4h58eIJGLGiMG6aAX1WDN3iqm91-4pf2okysoPNDHL1Hr6QCIeMn6_GcJiwCPoa75nM15Ivtv0sXcmUGoFoemGvZ0WkGFrC72JPtQOHZdp_AEhkocmiVq5juAXKT8uKZj-NRk3YFEGd8pkLBX6YKUcsCdfBcy8CihgLvzYdBvfMuIPNqgyBwK6-i0VWkqNHKu35F0GxMNMGV0QRQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/Kd4K4BpUtVEgS7BJxbe-q9TJOnXLjUt5fh1YR2ONsvpGAm0Y6s6CIe782GUaTMIJqVYuNOjLxlL-Pe8HFzEu5I1zCb-L3X8zZnw5at2Zo0z77_-rrEX-eREafgb1bY_mJVL2XdmZif2t5X3MYT5MnPKhuxwix0kEdTXr04PeLrp2Lw99qZLluxKfmvPmy58CWAyRLlCqH9qm7EDL9n6PiVPgZ50LhW9ipCi8SkXuFeCyUb9YbXOQJS_ciO1iGIXuOWiG5O0c_2AL7UsQOpvPlicVTgqGby7GBcrvJXJf2Cq_ZUKHSlYgtNXC7RjKpzXgDoJSNpx5O9quhjEwo2_ZGQ.jpg",
       "bullets": [
         "✨ December at MARQUEE is packed with huge party nights, world-class DJs & nonstop dancefloor energy",
         "✨ Get ready for hard dance, house, trance, EDM, pop & hip-hop sounds throughout the month",
@@ -682,7 +704,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🎂 Happy Birthday, December babies! Here’s a list of deals you can enjoy during your birthday month to make it extra special.",
-      "image": "https://cdn5.telesco.pe/file/uG5gnccVkwvwqtja3lfMdWxbb_ZN1QC5hOolGFVOIbQkkWlp6DDDcjOG7kXkVtJPGKWALXicZLIH5FR05C03fANrgRQ6laBoEHyCTSt0VhQOXaD-g1MVyZlsvlzvdrkC5rLANyIeTURjVSRoA1jUQFyyWck_44yxM6rz-p3i4nUpw8jXduFt8iemMOUSEe-rkrwoe6nCVujNcRxPC0cbABln2yESyeUTu7WiBUaZEfK2oCsOZ2oP_9JdV0VyLIKS0TcG49aJRgW1aakCDZStJ_QT1W4qXwgQH822dRnGJEV1C-cWGilfVMroaJT2PhoRJLBGYXM1FPFlXfVqDznC_w.jpg",
+      "image": "https://cdn5.telesco.pe/file/CQRsJrgORnNedDy19MGl_fy4-pclkT8cVwu8LeityXpWgUCjzyu4XEq7nGH7BJtLj3yTt-VCBVTSzXoDeLE9yVbgqzVPU8PqfJ5qeZPHpIFy8mpZB1c4gVsv4pzjPqU8cn3RUgoO9236Wq8VuSQtvAT-ajAWHTUDNu1PeqarVcxkmiYerzf-koTz3REsVjl6szesmqP-FfHuDV5slgWxzsx_V4dvIvTnBc3cn37wtyqn0ihngz0xJ065_6W7rRLM29cr3ix5V_OC2578iGLPvQkvKiYpck-6ohTl-zBZKbti2zQlXMBvBNmt-H3HPSsNM9smUfwBdy9DQyJuKvY4lw.jpg",
       "bullets": [
         "🎁 Read more: bit.ly/3VSAoet"
       ],
@@ -699,7 +721,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🎂 Happy Birthday, December babies! Here’s a list of deals you can enjoy during your birthday month to make it extra special.",
-      "image": "https://cdn5.telesco.pe/file/uG5gnccVkwvwqtja3lfMdWxbb_ZN1QC5hOolGFVOIbQkkWlp6DDDcjOG7kXkVtJPGKWALXicZLIH5FR05C03fANrgRQ6laBoEHyCTSt0VhQOXaD-g1MVyZlsvlzvdrkC5rLANyIeTURjVSRoA1jUQFyyWck_44yxM6rz-p3i4nUpw8jXduFt8iemMOUSEe-rkrwoe6nCVujNcRxPC0cbABln2yESyeUTu7WiBUaZEfK2oCsOZ2oP_9JdV0VyLIKS0TcG49aJRgW1aakCDZStJ_QT1W4qXwgQH822dRnGJEV1C-cWGilfVMroaJT2PhoRJLBGYXM1FPFlXfVqDznC_w.jpg",
+      "image": "https://cdn5.telesco.pe/file/CQRsJrgORnNedDy19MGl_fy4-pclkT8cVwu8LeityXpWgUCjzyu4XEq7nGH7BJtLj3yTt-VCBVTSzXoDeLE9yVbgqzVPU8PqfJ5qeZPHpIFy8mpZB1c4gVsv4pzjPqU8cn3RUgoO9236Wq8VuSQtvAT-ajAWHTUDNu1PeqarVcxkmiYerzf-koTz3REsVjl6szesmqP-FfHuDV5slgWxzsx_V4dvIvTnBc3cn37wtyqn0ihngz0xJ065_6W7rRLM29cr3ix5V_OC2578iGLPvQkvKiYpck-6ohTl-zBZKbti2zQlXMBvBNmt-H3HPSsNM9smUfwBdy9DQyJuKvY4lw.jpg",
       "bullets": [
         "🎁 Read more: bit.ly/3VSAoet"
       ],
@@ -746,7 +768,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "IKEA Christmas Vinterland 🎄",
-      "image": "https://cdn5.telesco.pe/file/t_l6wFvazdUOP234QTswYj-OS1TQ0qFnfLTR1VsA4YiCQxxt0TCO90yZrnW1EDuVMIdydcENDCPMNlaPUN66zY2CxRb_iGfeZiBbHp-MyAcIQfj00-fP_n1i34oOMO57Mw2EFQtOShkvWPo79OCXaHzs0JK3-tfqNNpU34zo-uHQ0Wrl7lgFqfa6AekpXZ3BJHDcnpHgcMEqPkbTyvCsp9TH0i7Zc1FP6t0yjfYqZ2aiOQoIe02UN_HJ39axADhbnAFbxgz-9R4c21lE8LhbT_YEZpnaqYSFgbvtcLcpVfsJ75vPql_p9O-HPNy2Ol2l8VeO0jyGK0M-3huo_ZxsFA.jpg",
+      "image": "https://cdn5.telesco.pe/file/APKGo2lei1f_5-cVkwVWnUmT0abahRZ2z8OdQmS8RBMH6QuZOxHNxhaHM99M6Nh-DtNHli7DHgV9sm0ybdLi15GzclMqa01I13llu4J0K4taaGRKiRIRZ3258jqjsqJ0d8-FNJvhVgMyvHmPKiX5G_4VEfhkWX8Rc6eDMJKIqtvQQ3iVFmeStiGNEQv3ZzHlcOiHIJo7zQU2a3ZhjaNDlWdkvZKAdeq-BNRNBqaR6sgV5XPoVRz6SzeRHcFtZoNJt9HM2BGsNwF3Nael5BkFrl6hl2a5NzQOtD-Zfu6W2zOKGLdMdf84oxNvNVB9Yt-RQCg5q0vSCApkPXlEs0NmPg.jpg",
       "bullets": [
         "➡️ Festive celebrations ft. snowfall sessions, Santa meet-and-greets,  BLÅHAJ appearances & more",
         "➡️ + hands-on kids' craft workshops, gingerbread cookie decorating & Swedish festive treat tastings",
@@ -765,7 +787,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍔 We tried the new Teriyaki series at the recently Halal-certified Lotteria, alongside its classic menu items. Here are our favourites.",
-      "image": "https://cdn5.telesco.pe/file/G8YQdjglOsKjLGw2NXPvDDOH-btXiEJ94G5T_4-rN0P-X4pYdMqAKU7z6srvEWYrfE1dU0ZTyWU7lUzpYfQCy7ugrEztNtpHnHnGdmurKpW6YVf1El6SlY6yTfTfMZe8yAFIMdEhVAt6UF2bfVeIGalMHp5r0ZlB6pcgMSuqARHXUdiZ1RSh4QlXr--88yizp4BvKwSlQqUpSrRl_Awso3T55exeS4VRDjtCA2hlmsCuqdnemK8e96VAXcxjLC8AlU8p2zjtXhJd44C6Sse5AR1F_t9b5Q83QLfA40QwM34jywSZ0vjGMTutDcRhWkG9-P2rWNQG21O4u0hHRhkOUQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/fd_23621GHzX0PINMVDZS9b-GF6ZWrC83k6-5V6yB5O5y1BUEmsZnqvFysg22ngMnmtIf_XnT7HJsfEN5GksE1UuHcnTapFa9BGKxrrH-vNAawAb6-2FU3P9mkQQZMn1zPU7ZmvK8eYDHhMMRVCBxl0Raos1Clhr-T4PDZ2ReVozUGtEfZn_ueOpndW01fP9HNwCPMGsJuhXGjmUc2sQhRni-9dGf7OO6aKTEySYBkXfW6Ef404hHr_rIHnjuHBEemH-LXB56efUEN3qwUiWGcyweLPfmANlq3leIBtfvDmRctmvAXqKJJzs39ePua6wQDALm6nJu8UYO5MoZQ9X9Q.jpg",
       "bullets": [
         "🍗 Read more: bit.ly/48WHTE6"
       ],
@@ -782,7 +804,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍔 We tried the new Teriyaki series at the recently Halal-certified Lotteria, alongside its classic menu items. Here are our favourites.",
-      "image": "https://cdn5.telesco.pe/file/G8YQdjglOsKjLGw2NXPvDDOH-btXiEJ94G5T_4-rN0P-X4pYdMqAKU7z6srvEWYrfE1dU0ZTyWU7lUzpYfQCy7ugrEztNtpHnHnGdmurKpW6YVf1El6SlY6yTfTfMZe8yAFIMdEhVAt6UF2bfVeIGalMHp5r0ZlB6pcgMSuqARHXUdiZ1RSh4QlXr--88yizp4BvKwSlQqUpSrRl_Awso3T55exeS4VRDjtCA2hlmsCuqdnemK8e96VAXcxjLC8AlU8p2zjtXhJd44C6Sse5AR1F_t9b5Q83QLfA40QwM34jywSZ0vjGMTutDcRhWkG9-P2rWNQG21O4u0hHRhkOUQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/fd_23621GHzX0PINMVDZS9b-GF6ZWrC83k6-5V6yB5O5y1BUEmsZnqvFysg22ngMnmtIf_XnT7HJsfEN5GksE1UuHcnTapFa9BGKxrrH-vNAawAb6-2FU3P9mkQQZMn1zPU7ZmvK8eYDHhMMRVCBxl0Raos1Clhr-T4PDZ2ReVozUGtEfZn_ueOpndW01fP9HNwCPMGsJuhXGjmUc2sQhRni-9dGf7OO6aKTEySYBkXfW6Ef404hHr_rIHnjuHBEemH-LXB56efUEN3qwUiWGcyweLPfmANlq3leIBtfvDmRctmvAXqKJJzs39ePua6wQDALm6nJu8UYO5MoZQ9X9Q.jpg",
       "bullets": [
         "🍗 Read more: bit.ly/48WHTE6"
       ],
@@ -799,7 +821,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍣 Sushiro 🍣",
-      "image": "https://cdn5.telesco.pe/file/VqCGdd_mll-iL1SKFZKOo8R8uIRQIJX1x6BUh2iNBIBdhLcytMAiPWKRvodDLU0uap_VTxITk-3BME-tNFo8Q1tFfbeXnndSXLOv8BmqCDuWS4D5QGOpllG6VgjFWufvNIWYeV9xTSYk664Jlv1IbNjSOpyUTTTGecY8qXjosgUrHDIdaixZbBcKCjqBR0PfpyyX_4XnYbDGelWw5FwOI7yePXHTv0P93wYD6dvaj93P_1GxXWDvilob7RkkaMCTid4-MPqGLbgSpxh0DqSGyMAQOcvTiYSu2jdAO5yjkeJ55DscWLT9EiGRZ-jydPmvwFK4YqcFl-zTKsTlCDWavQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/nFMmmAXKvrgNqGz0pHnpp4AgCXHfLzP6AKjGZ_sni3_GiY4jGUkIGcPI8fm11mBAed_ohdEx8WxFm3Hr56BL7s5W7if9ZKwz-5QRR85x6ig4l2wcEy8ev0HaXe1RkUITaqZplvdtZmG-ZKK1eENx9P1FCkmkQmCU7rW990doiuM9NzbS9tm-wqPI_Y2CWKhNLI3MsFB6g37Q2QtDJ_tRjUxzCUiX0ulZtAqO3aU8n8A_ofxGzTN8ymhd9SeaRcyqoMdMTuEuD6R2OXO7GtQZB5zlMO7vUxRIJkjcH08kQ25cK8_xHk31rRYB9o0QY4sEg33rapTXzNVupMBkQdL1TA.jpg",
       "bullets": [
         "➡️ 1-for-1 selected sushi",
         "➡️ Incl. Bluefin Fatty Tuna, Big Red Shrimp, Big Cut Fresh Salmon & more",
@@ -818,7 +840,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Experience Skyline Luge’s First-Ever Christmas Wonderland 🎄",
-      "image": "https://cdn5.telesco.pe/file/UZmHvQK5ubCBdB0uzGBUQ0GCA8k9ShZdw7nwJbWtfvFwf2zRXjIKiW3QLpTbzN9vpbbhEN7laNHwSzxWanFzbKFCFW-pfw9bP5dihx-UpyHj6c3GEaff_PpAokb8728smvpvV6JXF_IHeu3P3doAvuGHsDfhIwLh_vzLYbJbkbaOjz9qdcdrUFRZ5MdTRc1vRhw8FRtDy25rtLD94BOzk1ZySMJJVtfNFpgj0gK6eUV5oGQIVRC_L5W9lqg770-QILIEyi35fWw56HJysSeZtnZ8OiXzKZHl2pCIjXfm0uFk5BFgL-mUd_CHTvdWbtIgphwdhfCTg4wP4OPANC65Vg.jpg",
+      "image": "https://cdn5.telesco.pe/file/KhqPfxBXa3rKQ1N3EqKk6jKRo5Y5qP1elbFioHc6VsijVoVzB86SgusJCvOdGiKfe-i741XeSxGk-Uy0gend3uhclriow01bsMvBiOvd71ATXC0iOA0d3Tdnm5NATMr5SIBxy3sjzXfO48sQ-w6W_0u33G6b9z0A87ME2v-Wn2spGGTIZwSI11_EKpvR8URaTe-HGXAuT-JING4LuwQZgqY_iKophfT3294hYsi0h1DidAexW-E9BvF8nsEJ6jIZVZYI5FmmTLMIVd5ZE_t3jRaXBpcsKeAP29GM-5ghTgjrW_J0hBjkIxzPwOnObjiYgQSM50oOp_SnawJBQ79e4A.jpg",
       "bullets": [
         "✨ This festive season, Skyline Luge is getting a merry makeover with festive surprise offers & more",
         "✨ Ride down Reindeer Run & Candy Cane Lane, two Luge tracks transformed for Christmas",
@@ -841,7 +863,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍙 7-Eleven 🍙",
-      "image": "https://cdn5.telesco.pe/file/lSh5UTAXdQRFvFkLqLApK6cSyn1uJ-gKAGbuUHlT63QPbykvDjakp9W1313yt9jeRj6mv0rL2TRxMPaC4NAOlzHRNekw-f3lditMfYWWcn9zEubd_vmeGwM9lkgH5xGGr4tK5ocPlk_4O3D4JLVfeaAXIW-ChLfIIya9otQkRhrPzqMiaZ5a0Y9UAHqhUn7ai8GPeHm8Fz-4mM2TrivP5DaulZzfuP1z66LNdTLImmtGPmkfK1IhQaolkaPaXLURxFkGKY4TzKgAJ9XKcOp_Z8wHi6eicZbJG-B9vxRSvXHV6ODVfHtIxfTWpybeyPLhqvrW4zH_bPQB-KD5H1GRwA.jpg",
+      "image": "https://cdn5.telesco.pe/file/Fq_Bqgcc1RGVqH5HAxR_wx6CCwf04CzRjgWmIEX6RsSL1gxAq9yCxmh1ZSWwANwnp860RmIa7A5_Qv8-CL3WAmdCLlHlJ7BxgWHKUiaod4LjiJU6pI82gaqg4vpZsKntg6ilVdqWn6PD0EHUiks1AZMui2DbU2kCQ6k4vuTg4sqib9pbmm978s00LeYdmi8l3J71VX5lbcWaDJ4V-Tqkq0IlueH3Uo1yNuX6tPFj4Hsec8nHGiPUNCBQcTqROFB2GRHjtWDBqdWVmEPX1piVFs02xjnrvSUnKn1jh_eZN4N1BRM-VZ-X2cKlRS4mQI8O6nP3ha9hwERPZ16kKuGAag.jpg",
       "bullets": [
         "➡️ FREE Made with Hitomebore Rice Onigiri",
         "❗️️️️️️️ 50pcs per store. T&Cs apply."
@@ -859,7 +881,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍗 The BAO Fast Foods pop-up at New Bahru is the perfect spot for a convenience store date with tasty fried chicken. Here’s what we liked.",
-      "image": "https://cdn5.telesco.pe/file/YEVPrNNtioPBNjYQvwpFSDwBCK22u1xe-A_RakGe6z-4a6jEem6oO79ulvunB97lPRopCqBXPVKCsiXqUtlNWBq8-1NO8Nii5qsb61TkkjOb_SIR5fsvAuQOAG0NU6RSAUfeuRB741X2Wqy45CxUDgyUeGh89sOsGpEL4r9ts3O0jyR7-zRwjFpR35Bk4IqBHguzUtftSLRWWUanQy9HFek67sQTIAJtsQjsNg5LBnKG6SHzJgNZxMndmGm7FHh_DKcfCryTgphCjRrlesa_k1_HmBmgxLHjByGCvjRdIzGu5WP07AckMyyjJ8xAD79bnCYOyTYLGhlKAsoeCODCrQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/inUqRg0ekhiAx1w2hTDoQWmtjOVQIlH9MDWUtYU33bCb7DielckpOaoW0pwzWo3hH3L1RvEV0_OKsWduvcT4PE_Sb7laHcl9WLeGdYUU_UmUmWvOd8_cAlFK_dRw1JSVsaEy0L5Z5cWdq0Gbq_-T61X1P9mgj5XrC_yCnVxwtid0Fr6YhorTqfRYCSPTRpf91ic8rPOYeto3umOZ_pnEuGsD50_FixpGnCP9tDJTAeWGm0_K_bbAxQe5VepMlrHzwCWlIIspDQnO2O9WeS2ftupIH8Eh9Zz0jIG0HKYv4iatQQ11_swHhiTT3rbq9az2vxDNexJ56iz3JZQB0WNZqw.jpg",
       "bullets": [
         "🛒 Read more: bit.ly/4jgQC8L"
       ],
@@ -876,7 +898,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍗 The BAO Fast Foods pop-up at New Bahru is the perfect spot for a convenience store date with tasty fried chicken. Here’s what we liked.",
-      "image": "https://cdn5.telesco.pe/file/YEVPrNNtioPBNjYQvwpFSDwBCK22u1xe-A_RakGe6z-4a6jEem6oO79ulvunB97lPRopCqBXPVKCsiXqUtlNWBq8-1NO8Nii5qsb61TkkjOb_SIR5fsvAuQOAG0NU6RSAUfeuRB741X2Wqy45CxUDgyUeGh89sOsGpEL4r9ts3O0jyR7-zRwjFpR35Bk4IqBHguzUtftSLRWWUanQy9HFek67sQTIAJtsQjsNg5LBnKG6SHzJgNZxMndmGm7FHh_DKcfCryTgphCjRrlesa_k1_HmBmgxLHjByGCvjRdIzGu5WP07AckMyyjJ8xAD79bnCYOyTYLGhlKAsoeCODCrQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/inUqRg0ekhiAx1w2hTDoQWmtjOVQIlH9MDWUtYU33bCb7DielckpOaoW0pwzWo3hH3L1RvEV0_OKsWduvcT4PE_Sb7laHcl9WLeGdYUU_UmUmWvOd8_cAlFK_dRw1JSVsaEy0L5Z5cWdq0Gbq_-T61X1P9mgj5XrC_yCnVxwtid0Fr6YhorTqfRYCSPTRpf91ic8rPOYeto3umOZ_pnEuGsD50_FixpGnCP9tDJTAeWGm0_K_bbAxQe5VepMlrHzwCWlIIspDQnO2O9WeS2ftupIH8Eh9Zz0jIG0HKYv4iatQQ11_swHhiTT3rbq9az2vxDNexJ56iz3JZQB0WNZqw.jpg",
       "bullets": [
         "🛒 Read more: bit.ly/4jgQC8L"
       ],
@@ -893,7 +915,7 @@
       "source": "@good2gosg",
       "category": "New",
       "title": "AirAsia 25th Birthday Sale ✈️",
-      "image": "https://cdn5.telesco.pe/file/hypo_i7ji703-KeJ8n-KQwz7a-5bCamqUQclOZTdSgQeIHWUUcDdJqscq0MkKYzOpGWiNDXqHJZEprn9fPV-hsVm_GbTL2kfcWRZh3DeJuSVxbWyEEpB3yvs16RVxqL6HUg2OGccLU4psVv6VGIfn_yLKZFLHty-vBxzsvYXI5yXkZTUtYVqZ2TIE9dEw1mPxBmWmQLDBc30pigQZQlyi_Ebxg9WRHUB6hyWMr7ufcpwflE3_C98u9PnNohhKq5IHCULPVvapC-KiH1xQTTTnrEacxT5WO6M3C_dRHB4B0ypuWc2tSvE3LfdoPL8IwyzEe5QhVkSVs_wbzd5gyFF4w.jpg",
+      "image": "https://cdn5.telesco.pe/file/pHgLImslRvlbh_F6icNJmsNd28RoPz5EmAb4H5pc5VMJnNgcNuJC7J_yf2O8vbHywSrysjPUGUhUeISPwRbgAwnXYpzmFAwnFwVG-94A8nF1UkqBirmEXUsKDyD-fFHGjn6AY1YfrqahBglthBkZpvJfE3qk1jLpIrcQ9V2OOolYP7g6JBRizGzVnKSD8p1jDeT3KxEDwnl6f6JqupCI5Tuk-mEFOSP6NzeMssZ8b6PZgi9Gtv6eBClFcMz0vPPgUTzOh9oCWWBIIFT2F9Ju_Am2ZXbY-nrHrGQQngZDRIGGhV8-kwKpBYu0tWo5w1RMmfoRW3f61Uz_wtx4fmFVFw.jpg",
       "bullets": [
         "➡️ 25% OFF* All Seats All Flights",
         "➡️ Fly from Singapore -> Penang, Kota Kinabalu, Bangkok, Cebu**, Shanghai**, Colombo**, Almaty** & more",
@@ -916,7 +938,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Experience carnival fun & snowfall at The Greatest Christmas Spectacular ❄️",
-      "image": "https://cdn5.telesco.pe/file/WyH3yARIAgnVyq0pwRSkGaBpRgVbfWPTNOD3EOLq7vPlbrieJZI4yd1zAQdiyiEYDYiPgwcRlWdgH9LKhM4tv7cpCtCiDXFRJbc1snVivlcEiwI5505JoxmbXRwxiWP6pr_tr-0n-vZ9V2FDwiblrh4QScgF0E2UUT6y4Tbic72I2l9Biv6o4ofXSPCK0v6251TRrsdNDO2aROi2zqhcdSup3LpMszviR4I90VryUsKvKzzxh7A6cqUwnAttR_ROjsTIE4fWVGlX6c-noMAu9J_PrmxD8VC_fT7VEBUoPeZ_5mp8d2zbFZWVs-u3CI8MFF0m6wSGEvo97elpx6ee0g.jpg",
+      "image": "https://cdn5.telesco.pe/file/jpZntoCI-mKsWjW3KncLUk4Yx18N0yWiLtYLC6J1xtgFTCYnFE_X58C1lgOEC144E9fKMqT2KdWVqC0RLfAkSCu-EomuNKJbYt0YIVgAJZ_mL6PKXH8i4VhoZjpkd59mspS7Kars2C56EvN554_BQLALac4mufowAXgFkNxf_uiZY7L_E0Kq1uqrc_1xevJo_A-vI4rham44kAAdunbShjoKqgIOungvjs2aYFP3dQldJ9rOIczmPO8v_dtfXM4HnZ3YYwAvCs4pOASQ_T94VWJIzVSAiFH63j9ti2ZVWBz4rm9fDlSvyA3SXl6ilvofvWSc9lLQk3Q4wKJ22-cdKg.jpg",
       "bullets": [
         "✨ Marvel at a 23-metre-tall Christmas tree with festive animal figures, hot air balloons & a moving carousel",
         "✨ Step into Festive Playland for carnival & arcade games plus a free photo print keepsake from 4 Dec",
@@ -939,7 +961,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍲 Beauty in the Pot has just launched its all-you-can-eat concept at The Star, with an opening promo until 1 December.",
-      "image": "https://cdn5.telesco.pe/file/cxQs_Kn-ZIj5J0bSij52_bd0KRaiUEUJ19ULgspDO7WUcv7xOTjxz1roVZAlmu5WanG4lHU4l1g-1fMkCnEDf9AZxa0a_2XFcbjkrKGl_0vN4uj0p_bGPGt4f8u0mSl2Y_wEwrKc0oq3O2l23rl03dPIiPN1Ke_VFxw7m8OTnwYLoU9S2OMQIkIsqEJHArh-PfBAYCxeg7oqI5VL4U9ybxHfhSHCenLI2oiVHXmiayUYS9ygaugY6xIdeb8LOWJDrJbWHveM0hFcnupIb3gsCAs6dIhlEzitEHhEwJUqrkpYXVetumNcuzAs0lqIfV9q3VdwVTMwjEaUAhLwVuka1w.jpg",
+      "image": "https://cdn5.telesco.pe/file/GmLwm6FvYpt7r5sNVDFGy0idyaB1Ox8-iVjIx590wSwpAalRzQjD6F6M52qJoSJ9AO-gjXE7uZNoFYfnY_wPvQGoo-tK9QvJY6NASxhHnrOemWO4kDzjD4VuhSIo6X5qSdPxft2jHzBZJzxGyukjQxrObq3oFs2Z36tF9AZkO-xoZDs6dlolhBpC_sKjR9x0AZUCzPQ7OKuNjvWxhafzotHfv5jP85b0bne6zx-afgypgcJzkTomlknDSfGCKMISajav1O8N1_hBX2CfDaPQsmpL7nUaqKWuY_7yIxc0hvGY9hErOgbGqlQnzfXpVGS3kSdDISu_WrWW4fY2_beJlA.jpg",
       "bullets": [
         "♨️ Read more: bit.ly/4AyyNd3"
       ],
@@ -956,7 +978,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🍲 Beauty in the Pot has just launched its all-you-can-eat concept at The Star, with an opening promo until 1 December.",
-      "image": "https://cdn5.telesco.pe/file/cxQs_Kn-ZIj5J0bSij52_bd0KRaiUEUJ19ULgspDO7WUcv7xOTjxz1roVZAlmu5WanG4lHU4l1g-1fMkCnEDf9AZxa0a_2XFcbjkrKGl_0vN4uj0p_bGPGt4f8u0mSl2Y_wEwrKc0oq3O2l23rl03dPIiPN1Ke_VFxw7m8OTnwYLoU9S2OMQIkIsqEJHArh-PfBAYCxeg7oqI5VL4U9ybxHfhSHCenLI2oiVHXmiayUYS9ygaugY6xIdeb8LOWJDrJbWHveM0hFcnupIb3gsCAs6dIhlEzitEHhEwJUqrkpYXVetumNcuzAs0lqIfV9q3VdwVTMwjEaUAhLwVuka1w.jpg",
+      "image": "https://cdn5.telesco.pe/file/GmLwm6FvYpt7r5sNVDFGy0idyaB1Ox8-iVjIx590wSwpAalRzQjD6F6M52qJoSJ9AO-gjXE7uZNoFYfnY_wPvQGoo-tK9QvJY6NASxhHnrOemWO4kDzjD4VuhSIo6X5qSdPxft2jHzBZJzxGyukjQxrObq3oFs2Z36tF9AZkO-xoZDs6dlolhBpC_sKjR9x0AZUCzPQ7OKuNjvWxhafzotHfv5jP85b0bne6zx-afgypgcJzkTomlknDSfGCKMISajav1O8N1_hBX2CfDaPQsmpL7nUaqKWuY_7yIxc0hvGY9hErOgbGqlQnzfXpVGS3kSdDISu_WrWW4fY2_beJlA.jpg",
       "bullets": [
         "♨️ Read more: bit.ly/4AyyNd3"
       ],
@@ -973,7 +995,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🌃 December is almost here! Check out last week’s top reads for date-night ideas, fast food drops, and Black Friday deals you can still snag today!",
-      "image": "https://cdn5.telesco.pe/file/lHoAEKMtlRGSGh0ej2iBBgmCqWLxz0RvOK48qBAaW4C1K-mlqIwPVC6HDAVAKVuop0q6SGRG52agMIfyoEMJEZNGPyjBT_LGc2sRFOywI1KaqZ7xx-vkOFm8tw72AfiS2Fhtd838NXPB8rhnhwsdBJ06hqIVlQfdcs0so9eYOt0eTCIpHUvCZFUWrQC0IfJjwJRCG2gNW97zfu7ov0rdR6nh5EhkIjCuG_R7C797cFcnHtweDp-Qf_R1l9StMH5xny-5vPBxDWx6NPXtR45_fSQ1PZ-qbzCML7otfsVqILV6-s1kUlfVwuERhs3Dh9ZfmlhUrJG13Ntp_C0IehMFIQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/FxNsbhVMsmuX2UtHkCocdf7j3_ZQS59gtSBzaMNSPuzW3-KHnKutgccdvTSRGjuaiSV0Ul2uNNp1tBQGLhsxV5-GYy1iUd0HvOrWLSMsDn4W7D1mZigLFe4pNKopC-_TxYaZnYUs9a0vsL8NArs_8UbA2AuioiUMqnOYzhmgPyXUmRp6jK_hMB7TTn64ySjgu-a9sd-p6fAsgO9w-QWvhKltFAt0z5b6XDjDabL4PQ6b2fifkHCnpH2d9djD7vqV8ybmfbJ0NEXJSuT3QhXFk7724KYT8OkCyEbj_SVBk5Q1fKPgoc7soIjesD-WnJz1IXPHwb_Y0n3cLLCTw7cLKw.jpg",
       "bullets": [
         "✨ Last call for Black Friday deals ending today (30 November)",
         "✨ Fresh date ideas to explore with your favourite person",
@@ -994,7 +1016,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🌃 December is almost here! Check out last week’s top reads for date-night ideas, fast food drops, and Black Friday deals you can still snag today!",
-      "image": "https://cdn5.telesco.pe/file/lHoAEKMtlRGSGh0ej2iBBgmCqWLxz0RvOK48qBAaW4C1K-mlqIwPVC6HDAVAKVuop0q6SGRG52agMIfyoEMJEZNGPyjBT_LGc2sRFOywI1KaqZ7xx-vkOFm8tw72AfiS2Fhtd838NXPB8rhnhwsdBJ06hqIVlQfdcs0so9eYOt0eTCIpHUvCZFUWrQC0IfJjwJRCG2gNW97zfu7ov0rdR6nh5EhkIjCuG_R7C797cFcnHtweDp-Qf_R1l9StMH5xny-5vPBxDWx6NPXtR45_fSQ1PZ-qbzCML7otfsVqILV6-s1kUlfVwuERhs3Dh9ZfmlhUrJG13Ntp_C0IehMFIQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/FxNsbhVMsmuX2UtHkCocdf7j3_ZQS59gtSBzaMNSPuzW3-KHnKutgccdvTSRGjuaiSV0Ul2uNNp1tBQGLhsxV5-GYy1iUd0HvOrWLSMsDn4W7D1mZigLFe4pNKopC-_TxYaZnYUs9a0vsL8NArs_8UbA2AuioiUMqnOYzhmgPyXUmRp6jK_hMB7TTn64ySjgu-a9sd-p6fAsgO9w-QWvhKltFAt0z5b6XDjDabL4PQ6b2fifkHCnpH2d9djD7vqV8ybmfbJ0NEXJSuT3QhXFk7724KYT8OkCyEbj_SVBk5Q1fKPgoc7soIjesD-WnJz1IXPHwb_Y0n3cLLCTw7cLKw.jpg",
       "bullets": [
         "✨ Last call for Black Friday deals ending today (30 November)",
         "✨ Fresh date ideas to explore with your favourite person",
@@ -1015,7 +1037,7 @@
       "source": "@good2gosg",
       "category": "Places2Go",
       "title": "Free entry to Heartware World Expo 🎨",
-      "image": "https://cdn5.telesco.pe/file/hFz4v1xp0Ka8CcAOD6SPJc9lBFcnC64jxWT5d4PQD7vw0swIpBUyXj7DdUyQHZEFZcvTLjxCip3nl-UPMKpY9_B1zrK7tr8oHcqbeVdtK3G3YQuwDD-i2CvWcJ0AaDMA0OXSQHm2Id_2Zwy9JoBJozEepb1BKpEEZfdP9hL9EEUVKl3m5SunUzlc_b9hc4eMjg4wwpV6AWCF71dDR9hw35CmfQXPCOWVMRKnaJUV3nL9_noRIUgg_HoyOsG63Ryi8vZp37BRASaV7czTlp_AmTnTERsoFNZm6KyVQywpQUHkly96BLli7vnpxdvnU1MqmSorvwzIi6ukB60oV1f_cw.jpg",
+      "image": "https://cdn5.telesco.pe/file/MDO8l5rmG4Pq5AHKZk7B3HgZ85mxza-sWgmshQY3AtWfuAhwTx5PLiuCOr-Q_40WSdRWWVtVzA7C16kVJol0LtD1mUqi5Z-rhvvD8LEKH8wS6mnrd2r5fXUaU2RiPOlLP03ks_mCnhQPCDWjn5H0WsQZOQsy9Sg1S4uxqGSM2m0CMYgjs3KXCAzq7uZjdnq6zwf7zzksnz0adp9d8XhfFyuGl6S_Ew5p54Tc6n_QTv_6zt9E-0hM-2NUD-CKkbcyLXibUfr9fS_HfORLd_MCHFJCjMhxZ9ByWaQ2taI-vZ3NnXwHTy4LthSG0X3J_BJ2H9cCI-FjVcJuzavIb6R0RA.jpg",
       "bullets": [
         "➡️ Art market ft. 16 rotating local & international artists",
         "➡️ Shop art books, exclusive merch, blind boxes & more"
@@ -1033,7 +1055,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🥩 Yakiniku Like 🥩",
-      "image": "https://cdn5.telesco.pe/file/rFdbW7p8GQ0HRunWC6grqqDNyNH4iho8QXw6b3GGo9oIJroIWl5u2pfY9Lip07RVRUy-rfPg-juxL1ju76MWL9JpYV_kHq6BnyMO28PLOVHykBkjY4TxRTUHJ2K7LIpQCqr4A6K3LjlGZqSC-EYUhxyjd93dQUhdMPZ1lrD6GyXBV6PYuQlOQeyL7uu-_7f4qEKEhnpF3gegZrYKDZVJCIr95EgNbyfUbTwu6oziq8CgoTxDwuEZxWSzA-ReaTvXodYi4vx6spbmvJl4NvNt1d0pANJQjUJvHsYCK3sEF5GkEbppJMhpglguUP-It5oup9Bz9XmqONeIz7vGBK5N9Q.jpg",
+      "image": "https://cdn5.telesco.pe/file/sgeman7haZshRK213tVyohc_xv5769wBnS_iXXgqkwc2Qh4pjQiiaUR04e1X-gdPqyxLOsnbZjhJtPZHJ5q-Ovnl6SgLekzp8iIlD_jDquoCTVTVr_Xx_6s_GHOMHGbhz65s4rt6VxfoRvF6CTcfg7RomMtRqBSro7NyN7E6YSClDbtzUS-uX3ZqdC2rm0ttzEaYry1w0s2FC2hNR2OSRF2_aJQqFBSM64H-BsNHybRfH0-lYTqMoXRKc9004XZm9iFfwlYOq3f__NT0sf2CKNWdyoBiw1xk00kfqMivMQIleG6km4RG1WGPX5vtqshBNih3At7-_287Lg8_8bDj_A.jpg",
       "bullets": [
         "➡️ $2.90 Karubi & Harami Set with purchase of any set meal",
         "❗️ For members only. T&Cs apply."
@@ -1051,7 +1073,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Explore decades of technology for free 🤖",
-      "image": "https://cdn5.telesco.pe/file/jDiy7CeiAV1O70f0t8KIrvI1_InKAOe6InAfp4sp_cT0nP3RjJlxH0Z0bIxNG06Hdua4S-89nxqrfwMQrJxcgW_VtiQeVsQFiPccUQ_-EFVOBy3S7lW6DqFdY_UY6vSOp0iAw6qPBF6JH2gmbDIx11qAoR7PIDVaWHQwWgPY1lyXbHFG-vYZIuPvUneIwSC2DSZXdDJ-P7kd_xEogyywBGi-rEaf1spcgsDq-9N7kyDDXqqfWRTnPd4vP2f0vhfcpFwJWe5jI8QVG5gpNhfL1cY23xS-sO0fJUOvyBVHIvb95cX4Pofv8NwY5TB_i80cu-j9kWcjTCKnxbpfBCK7kA.jpg",
+      "image": "https://cdn5.telesco.pe/file/AIRZ6d212YcrDAfmGGnQLqaO1iadE3KT3FQDUYaBdn_7ztoYDHWDQsCEJs0eJqUWnHxP79YCCiBhbOYXaFxUgI1Kk4Sjl5ubH2RU0Mak0AuYwN6n6AoI9UcfljcV2p45RZeZu7wr0xdHt7hDsGdNJ1kRg-xt4L-kuSnCVEFfA4n76H6in92BGgs2ozB6cxzjHgd2qEnokAq6QeT7TcyBrHs23hPj_AGRnXS0OZqqUY2KROUZTGQk0QhuOBAjQyZlmdoY7Wh0F5BQwtca0KNvrcDAjF3Kq0xonn8BAgUF9Jrm5BgWoDLPIO3H5nRNZJ9fyhLSuDo3UOdcf8PoblHpeg.jpg",
       "bullets": [
         "✨ Step into A Walk Through Time, an interactive exhibition tracing the evolution of technology",
         "✨ Rediscover iconic gadgets from the past, including Walkmans, typewriters, CRT TVs & early mobile phones",
@@ -1072,7 +1094,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🥶 Things to do in December 2026: The last month of the year brings new openings, events, food deals & more to look forward to.",
-      "image": "https://cdn5.telesco.pe/file/saL4C3Hp2Cg_EOOGeWGjC8PZgB3kvpkBut5cyj-HkEGEdYZAa8hOFrHD2oHt0EwgOGgddXEx0Pw0YzcjNKXTKPpveCKDNoQKSWafH5IFxs0xjuclj39f0AP0_SDj9AyYCXXox7jmJHgCki0IsLOF8_q1ABz_qzZ7Epf5-E2FcEj_3nZcYfDQeYQ80-30IUJc5aeJrDEvx9O2lOih-P-lTYPk8qSmlEPnwulYyBlXUMAmXxnHGcK9WtP9YssFqy14TvnJwNusK23uAx-8flNb-PBrkSpThzOtDogUw2TqEMuf7IxQJCNzKdVZeef6SRdOMhQhkUyDq048JR3AMbo-Yg.jpg",
+      "image": "https://cdn5.telesco.pe/file/tyvBLWbrzmQLzxBAjPyEra1AdXN9smtZG-vyBiuiae04ObUU-KA8x2A-v8GJE12k4wMJI4YIFOq5otnAi4XckjeyYi7a0rdQGuQ1-9EVuKWo3jc4wLE8lWzG_QPBRDTH44APZorMj0YdYu0nIJGzC6W7nSy5CGxwjDab7AFPwIaxfmkb91Y5kVWsTRMF0Dkz0Eu2E-YsZafooNrb4OK1xIKH4nN-g1xYlp4ZUiA-51RqKB_RC9MHpmjYEUHWgMY0vg5KI1cB7lXsgo4_FfmDeCOlBTHm4EUly3JoKEv0qJD48y-gztqPL0shHHN-dygQnUkQbc4Ihgwgmgwe-SaNHg.jpg",
       "bullets": [
         "🚀 Read more: bit.ly/4jFLWe1"
       ],
@@ -1089,7 +1111,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🥶 Things to do in December 2026: The last month of the year brings new openings, events, food deals & more to look forward to.",
-      "image": "https://cdn5.telesco.pe/file/saL4C3Hp2Cg_EOOGeWGjC8PZgB3kvpkBut5cyj-HkEGEdYZAa8hOFrHD2oHt0EwgOGgddXEx0Pw0YzcjNKXTKPpveCKDNoQKSWafH5IFxs0xjuclj39f0AP0_SDj9AyYCXXox7jmJHgCki0IsLOF8_q1ABz_qzZ7Epf5-E2FcEj_3nZcYfDQeYQ80-30IUJc5aeJrDEvx9O2lOih-P-lTYPk8qSmlEPnwulYyBlXUMAmXxnHGcK9WtP9YssFqy14TvnJwNusK23uAx-8flNb-PBrkSpThzOtDogUw2TqEMuf7IxQJCNzKdVZeef6SRdOMhQhkUyDq048JR3AMbo-Yg.jpg",
+      "image": "https://cdn5.telesco.pe/file/tyvBLWbrzmQLzxBAjPyEra1AdXN9smtZG-vyBiuiae04ObUU-KA8x2A-v8GJE12k4wMJI4YIFOq5otnAi4XckjeyYi7a0rdQGuQ1-9EVuKWo3jc4wLE8lWzG_QPBRDTH44APZorMj0YdYu0nIJGzC6W7nSy5CGxwjDab7AFPwIaxfmkb91Y5kVWsTRMF0Dkz0Eu2E-YsZafooNrb4OK1xIKH4nN-g1xYlp4ZUiA-51RqKB_RC9MHpmjYEUHWgMY0vg5KI1cB7lXsgo4_FfmDeCOlBTHm4EUly3JoKEv0qJD48y-gztqPL0shHHN-dygQnUkQbc4Ihgwgmgwe-SaNHg.jpg",
       "bullets": [
         "🚀 Read more: bit.ly/4jFLWe1"
       ],
@@ -1106,7 +1128,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🚕 TADA: BOOKING AHEAD? 🚕",
-      "image": "https://cdn5.telesco.pe/file/EQBhkuOBcG_43bJl89uQLQ8mbN-vqZPO_WJgL_wwpM5ea8_X6laeHyjV4zcRNMp5f2wSoC583hgVSYf5fz1vUaGQ44XIea_T0W41iAZWU9tQAYgwozhwuZl8d5gGeWI4GiqhHyK9d-St10LpOawOxXqogjaWApSujdRbtskXh0BpnAeExUnV0A-97lgEDFoi0JRBJ8uh_IbaHLwWFrnbxpnTQlCj5H3HDzYLLVUD1sI_uNbyB314RUHAJMaqfCOBG5zY5Da_pbuBkOFQG8Kl_V5iseZ8JA8rwFZYlJQTwT-oRBpa55Eml0bmmAgoakgKZdifrOVoJoBwWML5Kony7A.jpg",
+      "image": "https://cdn5.telesco.pe/file/fVHU3EPBKYKKympwb9epFN5b122Wlw5B_1wv8KRfLDasmm5sw28fPqcSvMzGAmept8tHh27POoqaGsOxgSkyBYyBd6AZoBY-xytZ-mJWDmyusIQfWghAGfEOR0al9Ao2u_z9KMjWRsZyz7j3_x4Pfuw2LCvcK3q8xpht0iTfgD6bx-1V_yDNxlXegIGVzvH5EG0RnnmxTvMdSKKJczviArYQziOnGGtTnweTm-WiwK33DYo1XlmHy-YWqiyQiP0NmOkxU-mLRo37CXuBI58ADId_G6rnxx7_H4EhNbo7_ZHZrYkBgSGgtVlKqDHJuKr_yOE6ysI-5nw-xGXik51cAQ.jpg",
       "bullets": [
         "➡️ 3 x $3 OFF advance booking rides",
         "💃 Use promo code <PLANNER> to redeem",
@@ -1125,7 +1147,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Things To Do This Weekend (27 - 29 Nov) 📝",
-      "image": "https://cdn5.telesco.pe/file/KcZvHjZfI6RPea9aVBTIZjO4PapwTc0OJG00ADtOuTc-BBWNlodKHVi-JWdkZlPs60VbuvPSsRSSaEBusKg4lbUsHhGVHxKT_k67pAnpxuFoToo8lTh9fsH7fW7ppfiYwheI7pzIkbkHP9kcU5ZoOF4DtoQ1iX3Vs0W0lIHlbp1d2gRyCZflFeIru0gH4-Ba7z9y1iKmKpDwtacDvOa-9XgsSwYYS8f7t4wSNAFTsJplWV55N74hDoymPayfFlCVFwo8H1taa6vkiJm_mtnK6vpolhYYzzDC9Dd_oIYqWvC-lUf-j-CsCR9U-y8xp2uJiQLFSX9ZSj_XM5l_ILcZJw.jpg",
+      "image": "https://cdn5.telesco.pe/file/LMd2omTlQZcnH0VJPPchpDNhyWy5xjf1vZhRft_p4zKbM0YfOosnbt8y24bNcHQUbtKcvfQzhNxffiFSpYn-3tzPXjVHpzYpgG7SX83aXbn6fIq4Si6c4iQg9DGzb7Ago3-p3Rje07LFkANjsP5GFCWp6kux32W4c31eIFsjz_XPdzFLNi3gZMAY29_q1EedSPRbcVuRHadWWm4-chDAChRTztLoVgMOleFonWAuLhyaXrO1yoxhP5DEuE5Pe-RW4MfjiIIWWlPk7Iz5svvi_JEm3D2b-FVQu_q5FISvK24nOZWsSjapJ3Aw35Mc8-Gs9gKr5F5IcJ-A6DaD0jztEw.jpg",
       "bullets": [
         "✨ Free entry to ECA: Merry Market",
         "✨ Visit Anime Festival Asia SG 2026",
@@ -1148,7 +1170,7 @@
       "source": "@good2gosg",
       "category": "Places2Go",
       "title": "Christmas Wonderland at Gardens by the Bay 🎄",
-      "image": "https://cdn5.telesco.pe/file/oIFzhbi6ObLIXkyM1R0wsiS0JdqYjnazhxFksEeIzH-NETOWNitJuBf_nlxTzOEe8zaECf__mSU5USX-YsFT18fTfS18Ej8FXGHpXFrtYdfaqNcvHJ9vTv8oSFLJAF7ram82G6jP7Q3r_pfJkWwNteBOgN5P0I8HwgEtLTVMyEDgv3hz54OqCMct5LJeW0K70lhIhHQSWqeLS0tpLAbuVo5uMfeA92s63L1BveCR4UwkKNiOxVAHbe2Y21zB9CT2vsFEdyN3XxtGzboUE-T6F7NCd4mZtk11Zf49siJBmD7hakNJRuduYbhrre4DKrvbBTGXz06pxHfbVy5f3pdPig.jpg",
+      "image": "https://cdn5.telesco.pe/file/Twaiu13-N-dV99Yq8NEglZ3kngiwxLL2VvjuqRyiJm9plbeimYn5dKS17eZePiP94ETOWlcZvfB-4uzi45mU27pfpBx-vil5g4YbOPQVHrDUJGunaEfMOwpW9tDaFedUqCfvYAA5hlHr7Ji9Jk9HOiuAgzKhcqKLvHY9jEpjCspF8qmLSdZQba6cJJcOs8DRimCqW5ZL3t5tZjmu22wI2tI24NdqQcI-W1zao98QyPuPp-rl5Jea_TzH27R_TddgNVoqE5Ys3gPIxMatlaYJK1dCz6elOUCtp7JLDanKTcvDhkDknZoOoldMLUebmSdiMeYZbjmMHsPZdqpWZnmdFw.jpg",
       "bullets": [
         "➡️ 30,000sqm playground ft. Flying Santa, 20m Elf Treehouse, Santa Mission Control & more",
         "➡️ + festive holiday village, photobooths, festive performances & more"
@@ -1166,7 +1188,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "☕️ Nespresso ☕️",
-      "image": "https://cdn5.telesco.pe/file/CruYl-3CMLAsVLVk5J838HmFjThxQ_U-2NtuYHrqnfODaotXJuttbnpja9o_w6xAJXucF1vs3mWHDdeu3CvY3YZvRrbCfPj_FOgauOyC_Gvi-tT5cq274OE9Trvy3fRma-JoKEfRWyXRMx2not6VCd85nQti7a-vRaPkDKIcOH81MYqDKtlRvOAnw_zA1-QN3xCLNfRBcArkSHf8vCubBtmWgZR4f5fXHPnrNSK0ucP1ERcCLzXy4_PVT6bY9QbRGtG6DItRayNsp4J7zhBg1mpoAklabDBr8VFqaN38P9TBWK2fMXbqSLtrISNj3u5DOX-06x2pnrQtlQnniNxoXQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/XykgHhnsCvUxHPPwQKZmqNYr2Yu87mKOkSe5MwVBGFRh--x3A-9_j6WD9Fi0T6XmHTegB_GsX1CZLXCfY4vs64pJ83gVLBbTba8-2D5YodxITXvBx7fFTV0HHQLLmEAeywQnDLxnaJR4rYz3CZ85Cx1k5-yjXEtS2rfaA8PZ9lGKVN9NQzqsyDN69TGaivjnxlKFMRJnSRYkNAmUFvbV_mXuEYaEMnajAOtp6QKaeamv6vLaGLQGmgai81abX6hzwlcPf75Ljifnnu2lIrsSHqj2f3sBo_VBIsfiOafyEzVZG6iZejzxrB9G-IYdcVr3os0dSgEth89u3mJ8dr6i1w.jpg",
       "bullets": [
         "➡️ Up to 40% OFF coffee machines, selected machines at $199",
         "➡️ Up to 50% OFF selected accessories",
@@ -1185,7 +1207,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "💧 Designed to impress and built to perform: CLEAK offers purified water at 6 temperature settings in a sleek design made for modern homes.",
-      "image": "https://cdn5.telesco.pe/file/G2QA0eCex3YBEk1bjz51kM6DfVNWZcgW7rs4NX9Gv-NkivPFtkkhhBG4nbuprYLHpcKedz3vtuKDgW95gNBlH0oR9jiH67ESfLVa1pitFPh23lUfqH_NuraiL0zLVs5IJU_syC8SNFbJePFwb45sfkGOmXlzuRfgGSqfElaBzylbjmg1qcBcFJ9bKcSNDe-GrNsj87TvBen0rzfrC17L1A8swlDhtzveHhe9Vbh8CUYIq31HxzTyqabUYOpNr_Ume7CO1pyg_tsE4N9NLKS8dqRj_a2D_n_T3kHsTE1RQQjS3Rx3pc6huabVYbGLVDgQDJLE8ZOVIzYZymqvbbF6nw.jpg",
+      "image": "https://cdn5.telesco.pe/file/fdm_kV7-M7Ad-3ron5A3xY6F3URCyYBUSl5WuLE1XBNJ2_7tLVBpt3Kz-jnWtznqvWYqYUHsExEb5lH-DxeL5r2aLIeXUqa2nuRQ9KqF-kxOKlPy8dqOa7syMqxbVnXuB2gRlIpPJbbOj6xBqWP_Hu-AcrFWyZpcCSjOkpyEhVhjio57tZQ7f9oz8xFrl6WN9Qr204hZXHKm19F_RTEaj8BK_4XgCo9fB6SACSld_2Bu2fy7RnKyFaSkbJhu5V-bcKhNTm8krSVsmNPPVCw4IkE-8FgmNiAlv_FG_BiCMN0_VFrRTN_hsuL0uLR9ux340bwUoYiuun5kall6q_aDag.jpg",
       "bullets": [
         "🚰 Read more: bit.ly/4A9hsqx"
       ],
@@ -1202,7 +1224,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "💧 Designed to impress and built to perform: CLEAK offers purified water at 6 temperature settings in a sleek design made for modern homes.",
-      "image": "https://cdn5.telesco.pe/file/G2QA0eCex3YBEk1bjz51kM6DfVNWZcgW7rs4NX9Gv-NkivPFtkkhhBG4nbuprYLHpcKedz3vtuKDgW95gNBlH0oR9jiH67ESfLVa1pitFPh23lUfqH_NuraiL0zLVs5IJU_syC8SNFbJePFwb45sfkGOmXlzuRfgGSqfElaBzylbjmg1qcBcFJ9bKcSNDe-GrNsj87TvBen0rzfrC17L1A8swlDhtzveHhe9Vbh8CUYIq31HxzTyqabUYOpNr_Ume7CO1pyg_tsE4N9NLKS8dqRj_a2D_n_T3kHsTE1RQQjS3Rx3pc6huabVYbGLVDgQDJLE8ZOVIzYZymqvbbF6nw.jpg",
+      "image": "https://cdn5.telesco.pe/file/fdm_kV7-M7Ad-3ron5A3xY6F3URCyYBUSl5WuLE1XBNJ2_7tLVBpt3Kz-jnWtznqvWYqYUHsExEb5lH-DxeL5r2aLIeXUqa2nuRQ9KqF-kxOKlPy8dqOa7syMqxbVnXuB2gRlIpPJbbOj6xBqWP_Hu-AcrFWyZpcCSjOkpyEhVhjio57tZQ7f9oz8xFrl6WN9Qr204hZXHKm19F_RTEaj8BK_4XgCo9fB6SACSld_2Bu2fy7RnKyFaSkbJhu5V-bcKhNTm8krSVsmNPPVCw4IkE-8FgmNiAlv_FG_BiCMN0_VFrRTN_hsuL0uLR9ux340bwUoYiuun5kall6q_aDag.jpg",
       "bullets": [
         "🚰 Read more: bit.ly/4A9hsqx"
       ],
@@ -1219,7 +1241,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🥩 Yakiniku Like 🥩",
-      "image": "https://cdn5.telesco.pe/file/jBYPTkOhhBj9bU-mj8X7Gt7VaX5LGxpFeVdtuuFigWLb_sOmha9yv2iFKSIuE7qWlBx5YOPrX5K8kV6ApwSdnWtF6ktV9W-yTFicWQK1bVpfdEA8qafDgVH2964LSQ3-SfnCOIl-Wp-cDdwDF2TbstMcY8BQdf3szXZnxCFYjcN7BhnoC5GAYnozBrwbwoVqDER9a-HjPq5u5YapH9Muh5eYlA3fPTAcZRCDnM6qJgV_ms-fsrwcOXKCUOIL2-Kg6IP1qvVEGTGmmcspf49w1rZKVs-LjC68GFyD-9p6X3kjd4rNbD6pbcc4GlFZpk9DA8qUlzDfOHNxsJUibEPz8g.jpg",
+      "image": "https://cdn5.telesco.pe/file/EXz1xiTnNZoBJylpM7PslxVrVOjWj347G528MU_tlXoU4tDyIQbBvuN5E2QaaesyKYxhGjZIBcww3iCGqdkW2ljB0Wxk6hOV27QBdeWcK7WaSiEdtUS4FFuneSg5IwruM-Ikfn4LMUzjUQhcnpU-fpK3GtwmXwZZBjHGF_MuAchALyyw-teMEA-a2BaUOMs84C30OD2-Drz_Nb_liXv_uKsqsyehwVT-yqiP72FUlOyPqqsD-BGVOVsuZroNUCQ2HUctiOHO14foli0P0xQ9jKt4GdzF6ZLBjy7tUMFOWJxmlklMqBHb5Mz3Z1FzW1qzitEwZ9-4AjYDOfiiMb-X0Q.jpg",
       "bullets": [
         "➡️ Tea Time sets from $5.90",
         "➡️ Incl. Chicken, Karubi & Pork Belly, Karubi & 3pcs Tiger Prawn &",
@@ -1239,7 +1261,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "McDonald's: Meet Hamburglar & New Global Flavours 🍔",
-      "image": "https://cdn5.telesco.pe/file/sy0jLmlud2IDrhUicXAvtZ-QU-QahkhBu0ntXUZscHTICjygQ2xSKKx2g1Ehxgpf9ftcNnhhHpoQqrVqd4fAUX4vTCEW4lF4mEnv7kqedNc89UpUBuL7ulhFC6533gsUhysv_LI8EiksRhAoaa7C8P4z_Aa8Am4fX2jjS9H9eHu5LlKPiS-s4vCR_R08K-rcZ_rWZMLUagW-8ihVtc_e1fqihEAY1P6MCUz7PtR78XkL-NmmJdkKrtuC-opBecgtD40_rIZ9Lnn_nbXqFsneoVZNQ5wOWQAxEQoTXrjLJiN8He_jvEAXDO-DxwIVNbFq6XEF7qNjIzywKMRKbx9f6w.jpg",
+      "image": "https://cdn5.telesco.pe/file/PREZqZsI_OnOCgBw2vi8_cuvU79ajCfXmJGrFMK-vqsv48E7Y1t8hHFE3NYDKbUMgA13Ln_XN8aS6yQUIRUUc6CzUwRape6gXqfw30QUclbuyYAs8Q87LDLKwcbfI7tPgvfq1ftXzECJRcm6G4OCgSrMUoqOiBMOEjkvx0f60mZMM7QxnNu8IrwM1eEuD-OfsSMOH-EDZdL2hbU0kKTtdPIcy7KnjghqscIxKx11ZWxNqVBB8Fs0RPSb8cd90tqLC9x3aYw-IXYzIbI1Ijto5imS2M2PsQh5DrvQQSscbpnRpWygZPGUKommN3fSsn5swBaeRDrNyz5SzUmC9p1HlA.jpg",
       "bullets": [
         "✨ Catch Hamburglar in person at Meet & Greet sessions at over 60 selected restaurants.",
         "✨ His buddies, Grimace & Birdie will also be making guest appearances at surprise locations",
@@ -1261,7 +1283,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🛍️ Here’s another Black Friday Edit to check out. Whether you’re a goer or a homebody, there’s a deal with your name on it.",
-      "image": "https://cdn5.telesco.pe/file/Chc9zg6FgU_yVpwDu4PtEmvtu99WMHajgO398wSLRpQ9nGULzvBqm9D5VUbzkOmjhwnUZmC67qOKtvH5itziYPAYZ5jfXCU0UOfEUwQ-E1N43bG_5G6a6fAi-eUTAOs0H2a4gNNHSrfNDpnAJHM0O8zkEjBuFxg0fxMkgMIelCKO6wEVttYviL7_jVQ9C5St5oR0ae7COz8jNdOGpSIv6XVeuelGYi57SH2fAnjXhau4XuH47p7oQAaku2eT4scDSxce0ho84YdzrxeZtpKSvXkNRxUt-ypnZuxLfZo0HCb2gAR5xhShUDQpgphvcR6hU-uoxQsY2pqoJ3iC57bYBw.jpg",
+      "image": "https://cdn5.telesco.pe/file/Pr2GuaXGAiheFz5104VFTm9pblyoQSFcrxfTDRMHP7qtAlcv1CjU2ZLURM-i91bezyr-SplnBkA0itDiJuB-BWq9CN35z5MzrU9e8FCe93heeYRR3BDgEpd_2Q4aSz7TkhXYD0je4RmMOg6tFEKdCrww924gjKEOSDJdvfpUXzOkcJBqAsi8nQrhAKEUA9O15EL1BC_dURH_cgvTeLM-vjwH42vFm8MYsnCI7C_oXCEnUwOigwKzHKaun_84KxVGWT6wIBKrVrnGG6bPkSAbWMuXCvBXcE4qnIO9fBHDtAnniAfNB7bSB_gIX0diwp8KPzAwQMxsEJ5QbhgWyud01A.jpg",
       "bullets": [
         "🛒 Read more: bit.ly/3VcRbbV"
       ],
@@ -1278,7 +1300,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🛍️ Here’s another Black Friday Edit to check out. Whether you’re a goer or a homebody, there’s a deal with your name on it.",
-      "image": "https://cdn5.telesco.pe/file/Chc9zg6FgU_yVpwDu4PtEmvtu99WMHajgO398wSLRpQ9nGULzvBqm9D5VUbzkOmjhwnUZmC67qOKtvH5itziYPAYZ5jfXCU0UOfEUwQ-E1N43bG_5G6a6fAi-eUTAOs0H2a4gNNHSrfNDpnAJHM0O8zkEjBuFxg0fxMkgMIelCKO6wEVttYviL7_jVQ9C5St5oR0ae7COz8jNdOGpSIv6XVeuelGYi57SH2fAnjXhau4XuH47p7oQAaku2eT4scDSxce0ho84YdzrxeZtpKSvXkNRxUt-ypnZuxLfZo0HCb2gAR5xhShUDQpgphvcR6hU-uoxQsY2pqoJ3iC57bYBw.jpg",
+      "image": "https://cdn5.telesco.pe/file/Pr2GuaXGAiheFz5104VFTm9pblyoQSFcrxfTDRMHP7qtAlcv1CjU2ZLURM-i91bezyr-SplnBkA0itDiJuB-BWq9CN35z5MzrU9e8FCe93heeYRR3BDgEpd_2Q4aSz7TkhXYD0je4RmMOg6tFEKdCrww924gjKEOSDJdvfpUXzOkcJBqAsi8nQrhAKEUA9O15EL1BC_dURH_cgvTeLM-vjwH42vFm8MYsnCI7C_oXCEnUwOigwKzHKaun_84KxVGWT6wIBKrVrnGG6bPkSAbWMuXCvBXcE4qnIO9fBHDtAnniAfNB7bSB_gIX0diwp8KPzAwQMxsEJ5QbhgWyud01A.jpg",
       "bullets": [
         "🛒 Read more: bit.ly/3VcRbbV"
       ],
@@ -1295,7 +1317,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🌿 iHerb Black Friday Sale 2026: Get up to 30% off health & wellness brands and make sure you’re ready for the festive season!",
-      "image": "https://cdn5.telesco.pe/file/n8fBvNQpGo4HxfAiIO_Cxk2UKdhCHvuPn03XtKi5dIQcQUHodz8XJoDdrmt5wJxGj8lquX6HGUaIZ7kTv2BI8JnjPu0kuD_GYJKrlfKMC-aGw6QacaeBlXaESaC1KDE4TuqLRSBpdnPSgUOs6-TORI1EWGs6J0FwY1Y1pThSCv8jVYPePTlcsWUl-lAEmJiSG8W4R6ojxuJ8FUwmvmTI6vZpDji1gdDFNop4k_yDl-0eCKyfXH_1B76DidjxBMHuDXcQCTBBg1OFkx4G4Faszallj2bKnDPzd3ertIStfubQpyXwxUNLQxT4dT2OEF-veSucj9u7e8or7dLub6lYFg.jpg",
+      "image": "https://cdn5.telesco.pe/file/c5a4ZJeehC39ypA5fqvjC4MoLCIjxpVE4gKyjWTPkFVg5exwBsuDOkg53xgi1NyuptzTU-8ukq9fZb-HYCAAb6cm_oQJZ1mBFW2CQKx0IOqQA-hBDbNUivwfGyNoF1Za8C35IArRtu2tl7B-kknN_1q62Mp0SJP7vs8jVwmiuMlkextK0W_XkQbFUiioKEoXAqlZj7IsWi_WlkOAHG7sqoxAlkynbXcyP8_NceMz18JE7t-V2WIyI2hIcAo8Rr7xSAER0Ha31mybiAsAvRVNB2-DoJc1saMS4QfikinsrmYPvh7DiDzbRZw9Krqi_re4FQO2YPltC-r5CCPFLK2Pzg.jpg",
       "bullets": [
         "📦 Read more: bit.ly/49hwgYs"
       ],
@@ -1312,7 +1334,7 @@
       "source": "@confirmgood",
       "category": "General",
       "title": "🌿 iHerb Black Friday Sale 2026: Get up to 30% off health & wellness brands and make sure you’re ready for the festive season!",
-      "image": "https://cdn5.telesco.pe/file/n8fBvNQpGo4HxfAiIO_Cxk2UKdhCHvuPn03XtKi5dIQcQUHodz8XJoDdrmt5wJxGj8lquX6HGUaIZ7kTv2BI8JnjPu0kuD_GYJKrlfKMC-aGw6QacaeBlXaESaC1KDE4TuqLRSBpdnPSgUOs6-TORI1EWGs6J0FwY1Y1pThSCv8jVYPePTlcsWUl-lAEmJiSG8W4R6ojxuJ8FUwmvmTI6vZpDji1gdDFNop4k_yDl-0eCKyfXH_1B76DidjxBMHuDXcQCTBBg1OFkx4G4Faszallj2bKnDPzd3ertIStfubQpyXwxUNLQxT4dT2OEF-veSucj9u7e8or7dLub6lYFg.jpg",
+      "image": "https://cdn5.telesco.pe/file/c5a4ZJeehC39ypA5fqvjC4MoLCIjxpVE4gKyjWTPkFVg5exwBsuDOkg53xgi1NyuptzTU-8ukq9fZb-HYCAAb6cm_oQJZ1mBFW2CQKx0IOqQA-hBDbNUivwfGyNoF1Za8C35IArRtu2tl7B-kknN_1q62Mp0SJP7vs8jVwmiuMlkextK0W_XkQbFUiioKEoXAqlZj7IsWi_WlkOAHG7sqoxAlkynbXcyP8_NceMz18JE7t-V2WIyI2hIcAo8Rr7xSAER0Ha31mybiAsAvRVNB2-DoJc1saMS4QfikinsrmYPvh7DiDzbRZw9Krqi_re4FQO2YPltC-r5CCPFLK2Pzg.jpg",
       "bullets": [
         "📦 Read more: bit.ly/49hwgYs"
       ],
@@ -1329,7 +1351,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Asian Board Games Festival Is Back 🎲",
-      "image": "https://cdn5.telesco.pe/file/qETiy6J3mWqAAwAbzJcS5MKnUNZ17aUX4vf2pi3KbcadGVgyjreBMSAO6TKqb4F5itb9tw-NMdE6Pt1tSzgFRzoE2TB-kRk-0zFkFTqmtICJCn63Dz-q9niajkx40WRuFpEOA0CGnejirL3V0SjXk4Ynxc5kLEvf1ZfMdIaDx79qEakoiBH-C9qZ8fdQXfsPTw1aHwA8B_2OslpdBcMsbYg--JwB0wbplyuqslgfY0y29YpGk8V64quaoXw5D8P3idMwJEu1e9cdOsMuecYGv7cCbCyoU7zsoZ0h4lkPdImCEuykiyJUVgzm0j5YOn0K5EbW7tuHmpCYW6VgSox4wQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/L5uiMpw_5xwEFeRSdPdqTYPz6QTmau8v6A-iAcV0PN0rFswdh2eU3TL5UBApj1gxwqJDvCzRp7RwoZX5m5jzexiuYh1ysAgb7CyfAvbJ8slIPkVjpfBwzmAnmeuAqW53G7hGTlScSoeO1FwBasJye0M5KnsMzEi2B-IlhEeNhh7W1cSM9Iv0jFkPJZlsymRPftU77SJgoBLqjIXLkyRzXoCwCnxk_TXO8wxn5HrqSHG_AR0crnmCzUayJvov595t169M5o5_IMa_fdpJhSBHoz7EBPjBcnYKO1HNljYbvN-CHSkoLrCFXJp5BSLIvM6_7WqLeHfMqsLO0l1B-h9i0w.jpg",
       "bullets": [
         "➡️ Ft. 250+ titles from 12 countries incl. indie local games, popular Japanese games & more",
         "➡️ + FREE passport & game for first 200 guests daily (for 1-day ticket holders)"
@@ -1347,7 +1369,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍔 Shake Shack 🍔",
-      "image": "https://cdn5.telesco.pe/file/GxSAzS_gQzAiSBg7ye73ebB5mGbeeY2FJtLUKMVXmHHdr_EbyHGvEIDzGI41tcsjhsga7LvBZuLCK8JWYjnhLWbpRM3vJsCHt5mrnlQkPSjFFKZdpKfp5qFMJVoDN-mHV90K4UhaUiwyTqokLi5WpWkw3lDzniLt1ca5S9MPlCIc6qEFs1pDiW2u1JIg9fzt-NVyQszhuBFKY-MtodxsVPT5rA6m5XL-W93N6OXIHlHqam5TolQU3_7SA686oX8odzvgMSjNLBiz4EmeVy1XYXGXYTVkMkWwQgV8MzMv5uCpWnMX1JwqwK8nGjA_RCO1XmvAZP9j6u4xGGYg3mliNA.jpg",
+      "image": "https://cdn5.telesco.pe/file/UXAtdHLCED7iz1mPQF1Q1KlEF4fOMzM7L_V2S1D_efdM0lbmC9SgljaUOC8l2Sf6QADoMg-TEsDqmFXi5W_TnT1md_GpK4WrPobeqAvtjIqWvHpL38AgSXUhNmqvNvzSleGqBFSHBYPxW4BCe0-6dxR3vpURmfeFfTkOki3BustH4zZ89PODzHFDeeLASZC2_JpvXul4Jse6puds10vVcFnbPhKp6p62FqhNYLXxQ5GwPpxfyKN60KDRnMbHS-joDGQ-co-oFRwh4Zfsa5mWU3x1DPGHQWZe8Y0t2D552cm67UZ0AzOzVGpUSfWitBX4YY2Ye14BgnkwCLA2yJ67ng.jpg",
       "bullets": [
         "➡️ 1-for-1 White Truffle Chicken Burger",
         "💃 Order via Happy Point app using promo code <TRUFFLECHICKENONUS>",
@@ -1366,7 +1388,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Free Sentosa Line Singapore Cable Car Rides 🚡",
-      "image": "https://cdn5.telesco.pe/file/tYE2ATJALxqwBiG61pkTuMOWRHT0fgT3Mi-nuWrIoOUKDae0Bj_PhYWCt0nK06loAclW1z9xCptCkq54H4PteG9gl_9yQXHN_xoxzu7gnrJPHkf9cKvTBSGAnZ43r6oJIY3XgQgAKi4QbdIzPdS5KCZ4L3qv5ParFJTFXeEcHW2vY1CkycjNCBhVmgfY18_ZhkVSRac9rjHJK2s6kyGalJOkpHTnW2pRDYh1_wPrN7Gb1fNeftqBdZc0I7ZYW0vlzd32aP2BsAkqKfK4iCNHnFO_0AiKSUCtDc5AMNcQ19Qh3OZAwc6DaogMVG7ubxu4xUY6lO6_RFZZb1Yv8Itm6g.jpg",
+      "image": "https://cdn5.telesco.pe/file/OLIFveSeFUihsVdWUMa0xrJ7ut1UA1kq6SonIUZpylDDa3_YxSxcYaTnDOGNpd1ojsV0eK17vLZWUBKSWKu-aj7Bu5ee2nPAjWlQ_9n33FlLb7jKrly5EhVm3uWoKrNkbg0b7_V7POwpjFMZjtbEwaj_lMbJarQvQpLs5-RWo851Eez7ufFfPhRtmyOP1skxR4AzYdpNtEd6TQR0CHP9XeMUsgjM6-z0gyR7SxxW5Y6Fnh8QDkqd88zaHkHLB_-v_ZqV-uWh6GsxJWD_UyDu7PKMWrLbTvXuhu0f70M0JcMHHlWSJasp3iE9ixfaqPrwuqUB4TRvtyPRiqi2nsTg1Q.jpg",
       "bullets": [
         "✨ Enjoy free rides on the Sentosa Line with scenic views across the island",
         "✨ Access island attractions including SkyHelix Sentosa, Siloso Beach, SkyLine Luge & more",
@@ -1387,7 +1409,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "☕️ luckin coffee ☕️",
-      "image": "https://cdn5.telesco.pe/file/ALbLsBqs75yde2jbDAduXDSPok_h3lyUqUJX2G2_1vvbC5QycCc62abc4gWFhTnRJi1og1ldQofUhkqjvUglUt8FbdQrCIKbWSJT0at-8tKZOArOnm_R2gvULxaOEbCnmE_QxSRc1fklEV9vL-rR_cLWsd3qyzWkpmE27B6hU6BsupYDUyQYTeTygvulXjg7kDjKsC3J9IQyiBuIKTVDiXQ1rlj_TMbsrt-2YZRlN1WisHGyPYkzblGOI2sTEDKVgyywm69nhV7AWZrTrhXKTDjGCSJS3-qhZbv8RkSkB8ocyGXFfM88RoV2koY86OPKmNdzBF6IViYjqNzuIy_TiA.jpg",
+      "image": "https://cdn5.telesco.pe/file/upRdinteoffy8_QkiDCPPN1inDEugo-TtNs7kMEGh3OJd6euvIeOyeCX9IXaGMNgtTXp_NMnxr67VS5gKHGNe_hFL1yvEJZJOJIbdNwK9AxbdFOYtQV7sCUgEcyMc23z30gWCdnuAAFT1UZCix_2whbnOjw4hEKoTysMoRsQ_vRETBEu9POctgBRDx8vCof_VUR6n95RdOkXGQ-NJYlAyYKW1fu9ETIeA7EUuF67H7Fd5zmtcIAjOwHKT0pbjXZIuIIqJhg_6PLGPZ_gTbfqwfnWePkALCt9-qiB1dUWjVBMachpXsAopyS6C3wOGqfFD1I3mTyAQZ8Yyn18qvq1sQ.jpg",
       "bullets": [
         "➡️ 1-for-1 all coffee",
         "➡️ Incl. Little Butter Oat Latte, Tiramisu Latte, Oat Shakerato & more",
@@ -1407,7 +1429,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free entry to Matsuri Vintage Market 🕰",
-      "image": "https://cdn5.telesco.pe/file/lQ4ehg3FDkIH6u9EMHihFZIY_qyYs0EJdgC7P7c5CUygB2naxm3HPb_QfzodlQVjZREik2PMXeFcrRNkn60dg-FzVCn8Tj_IBrawRk4jQYjO-DB_BQzs36jOSbO3BdOkt5GJ5_nIQ4MZnl5qQlApnA7wPFaN6Ku_n0ojw8ZOgncs-Ly78SmmAgMvJbEnZ44C_n58x37-4kRS9OnuwrIoa_HmVlvOpTcA5SxrMXrU83k0mLbY0Faq1BJcyJjREhHrzVYBlKAnKiv17YiODsW7rUWeW-7DeyQ_2ydaSv17ITHu7DjgA8VacPipBHFZn8bHInz--y8T8CGHvkKZ0-J1Wg.jpg",
+      "image": "https://cdn5.telesco.pe/file/kDiTVmZprS88QjiEdCur9Jvuv4sEe65pebpf4nq1oQbAbO0ITQacoqHdp0viv2lA0r7bLxg42iSoyjPMRBu7CHGtT_IXj-jU6DLDmai1_lvAAGci2A-XMZmybDrINX_aW2v9G9-w8nEscm_AgTsmbSPjMm0p3J0Rd_5bWOOxBWRecV8W06JrULV3nznsb8o_CWZxCKd3rqJ7bT6jOANt3YCzyhpvSJhhYuSl4-nKodjL0aTw3U3ZiNT728zY6gnwgFqrHFaCm-WMwjw6OhmnFqbBYRE234WLTRBv1XGJCbgtKpgmzDNFeQt1RqujksJKtzaf87LIJ8YZWtiMAgakfg.jpg",
       "bullets": [
         "➡️ Pop-up vintage market in partnership with The Retro Factory",
         "➡️ Ft. vintage jewellery, vinyls, hanmade crafts & more from local & regional exhibitors"
@@ -1425,7 +1447,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍝 PastaMania 🍝",
-      "image": "https://cdn5.telesco.pe/file/DgNWGPObOUsntgCJzrlnBx6xwGUboaeGFXfEiSp66YdN5FqBAOAWKGioK0paJSqqfehFuZP54k2zuvFRm87q12iSf04W2HpUJrPcGC2moN9KQA-gHs61R8stn8vovTmsKMgMXZ8aH5aCbKiBdqsy04j4iR_hFMkUf02v7w7l15hckZpDQcAPnlUEbInegZ57aAwGYTslmhE3vg37m7TDfa6YzzJcwsVMCh9x49AGg2GZFKkMnYdi67sUD2NuRxLcVEFhZqTSa_viVjsuz2jhfr7WqzMu5Km-w8WvAj5164wn4Slc_fE1FY720lz6Khm4fdY8PckJKgDIz_j_onM3nw.jpg",
+      "image": "https://cdn5.telesco.pe/file/hn7zZVYykhE3CBd12gak-ZzrBgJhgHn97-qOc9iqYvinaYDJepDXb3Og7-bTROLQ1tDR1qrMUGazDaI8L2GeebtntW_5ngArE52mEKEss02s3cJUo5-bTAe5dUCztyF7EwcYWbjb8oxtRttZSgEGIMQhtRVyR5NOEbssp6sb5tvCIIZbfbmYLd8_TJznbe4iKznahUdVe2lND9JpiuQyzkBE4pxDDgKUe-_Jk9gYeKQCWnFuzy10szrEwpbRp9Re0xC3FjJHMxL8jJyblmeIUg2L3_9fJ6-DHZufoDRHOUFKI0yqRj-8wJGNu_mIkYGZUIqmQ1u5sQo1WZk-NRFgfw.jpg",
       "bullets": [
         "➡️ $9.90 Combo Deal",
         "➡️ Incl. 1 pasta & 1 drink",
@@ -1444,7 +1466,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Free entry to Joo Chiat Street Party 🛣",
-      "image": "https://cdn5.telesco.pe/file/ZFuF3l3bgV6oDf9jpfVz2KX1nrZr_bzY8beM4uERfm89UPOKthveod5Vx2puhbOd0HkKxDW93GQWDHZX0S2qOTn9_TrM7bxtIP-MeZxM-V9Rdbx6y5YscdI1K8U9xf2taR_8L4iVcADYl3VpiBh1PnatUcHXVH2c6S5fm9zrlscFJcq5xXzYsY8qiqjpXAUBSr1eFQ7YcRo_tNavoqDr19nvwLPqOUiUcYegnczSawPLdCegHpkRH10_Fx3ZXXBRttjdIQTpbXMP7zP752kxXGRtMTeIIX7LZJuIjH560UdicJ9DyFh09V1cSC9IArTmEEfeQWPC60FCkGPVfhnaPA.jpg",
+      "image": "https://cdn5.telesco.pe/file/O8S3x4mQ5bLlf9bCuVZ3L-BV5k69sNnIJMRZMxenNHAbVIuwLp_3JPO0_JCNHKaS0oka0aUZIC7P98uODRe1bdHYjhfsDJGSniVY0z07eq7j5hG4C_7IU3JFSRd6NqxWOVnLtFwE-W4fgujs7tgCNHsZ9bmBHEPVWod7tUfrH8od5jAh3INFO8f_whwRJFW6gxUYc4geOnjqGCg_ddEllLUmMy430qQGOmaB6W25UcaQf3HhLvJrxE-xA4gyTIJkzXlQqvt-pvI5ICEY-vgvHjUunJHiSQJ9KbRv3DpWSZhLkSImg_uHCH9RhQS47ix8N3fkvnhIi5-D276dr2qu1w.jpg",
       "bullets": [
         "✨ Join a neighbourhood street party for a morning of food, fun & community bonding",
         "✨ Expect live food stations serving Belgian waffles & Nonya Mee Siam, exciting games & more",
@@ -1485,7 +1507,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "50% off MegaZip at Mega Adventure Singapore 🪂",
-      "image": "https://cdn5.telesco.pe/file/nM0SkB0NMp-_zBeiwRhb0-UB19gltpTvb_AjrM5ivKkJhWTJfLRhVD0pb9pPFtUWXCQ1mRXSIOIGPyS1zgai8u0zqAMHvb7QpwSUF_tYJh0rAjmBSTBl9a7ExhUzi0r0IGMagiUWVv69XP0G0tFvJogO0DpNwDG5BkZ7utuMqPzC2Z_Yhl5xGDyjjANHHIUo68ljrWBlDmKiBzVgxQmpei14iVhECX1DEW56Q-iMg2D14gcKiaCDgyMpUyFiBtxDlMIOqL0LYr_QTtM-sSZuGX8zEnKodsjfWEcGU5-jkAXckmEOxF8YZXqGLCim9kzdNUT8wxv7I8vzKXsc9S32oA.jpg",
+      "image": "https://cdn5.telesco.pe/file/laTyNeAue-nE7jy9duwNz0i26uEucxaQqFIXDViDco8tCsxQajrEHDTgyXMACHVVIdNSYL8BAErUir9LZi56TYyA1LwlduDkOv41ZVeLCB0vOkNiCA2ltQyD3RmC_-Pmik4Ov7ksCFD40bVtc0GVMN4pdGeuvGUgmVKCxjXdj0RuqB2Yj2NbrjXBJuldezYfw4M5kSZ6u2nV7kntu37RDQ0I7UfRnR4_NtQXgxcw5o3MASgYfqdMzkvGeCMBWjci9iViutoeQ2osg5hS3iKoOTkDKawcEDbaNQi5WXdEIK2yBvzoMHuXc8poWAL4lCHzMf9hoS_vWdJOIMF-c0oO2Q.jpg",
       "bullets": [
         "✨ Plan an epic day out with 50% off MegaZip, plus MegaJump or MegaBounce",
         "📅 Now till 17 Dec (Mon - Thur)",
@@ -1504,7 +1526,7 @@
       "source": "@good2gosg",
       "category": "Places2Go",
       "title": "Affordable Art Fair 🖼",
-      "image": "https://cdn5.telesco.pe/file/a-ptSU9v2Yl5ETwD2ZGjc5jR51vGuOz93zefEA5WR5LWbEX0P0e6ytbi6nZFBp32lgkgkIHZo4kiqJXQievkPo_xkVR07ob_9JwBl_gNJ4-OnnaRnDEUl5u7qfbtZvOUkT79IOhjcD2XZzt7B0khdxXOelIF0v5Kz99bDDF-JRx8xVFaEATTieOLMAYmI2HjQGzMivDbnAtOCqNVwlTquFzxeJsRnbRCT_iwGcif3u0mYNQ0fDbfwCO8hmeTdDpM5ELXeRFA3AJqLn1iiGeRc5Al5EXjOPfz1OaJ1b5mbPUR2sqIk4TzixTat0gJHcm1U7w5ELa_VNfoVJjN4fzIyw.jpg",
+      "image": "https://cdn5.telesco.pe/file/rsk1GjqjmzhOFMebXnu7pfNJC6N49rUPvxg5NIKd8DKR1ampB1QsX6sZ7_ZUaUWo2dfCtZnJ_-u7eNuC173fD4K-_ahLAtXfhugbafJXQ946Ale6aoq4AqDve7BsZbs8auas_Rk-tyxHJonqqwMZJHpjzln89p4uMO7GlYH__dsGAJE-s6_EbubORCUavW3x4W_Ln4PNdXFhpsSx64K2dA9fcezuxRi6CUQfMCkYRnaPP_dwaJtXOzDf5g04Vf-WL-0-eqxz_7V-nlx7QeMQNb--3ZKPmTIA2Crmt9lmZCJOU6c8tgohCCsBEWCL84Syqvzez2-9pTf09Okb65UdZQ.jpg",
       "bullets": [
         "➡️ Browse contemporary art from 95+ local & international galleries",
         "➡️ Tickets from $28"
@@ -1522,7 +1544,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🍗 4Fingers 🍗",
-      "image": "https://cdn5.telesco.pe/file/Ro06IgN3Mb3E0bG0qfCBd8ZhrDhQNz5E1j_hmvITmW06IMOMCCpHvDfv_wag7FCx4qcrBEoOsxpn9c-G7IiF4RY1IHJ5b7y61_0_qI50cItwZ7FaWSGpR05fYdDsuhT5plLfoGt0HcchUuUNNfgUp0Gf8GaWYoMYQiy1JcPQiVNZ3MrgDV9y8aR3pr4cd0EuMk-X85ZYG9uIFSdzIWGCm5McNp0fydYT3wROaQ8nX6CFNmoCrqeb_gJaBc0ZtYasSRAsu34Dectq64SDN41Yf22Yip7pRWncSbEZiBZEFZOy6EzriqAQXD1W82h6UqOdRWxFIS1q5dAB3Tz6lyySEg.jpg",
+      "image": "https://cdn5.telesco.pe/file/gvTCZiLKMysxRcEEY01P79g1IXIBZ5fIdmfh-5-8N5tA4pJxfi_oS_BF-aNLP8U0gfGIgByaTK01VtmvuR0zBNKt4XiUz_M0aBdCG6lnxFupFmgvmCvLZAoJThUyU4172dvpoA754itLaJb0CYdOk-IrWhQx6APD6iP2DXiW-_YYOhZkqqqn6jKsDgZz9LabNl4GZ3PaI3aTpaIsZu5yGHw1m_G-EkaUauV3my3mKfk765Q2DfAKeSJ2RfTEw63vNHqjQQ7y_137SlSohZ9k90-HQuGhh6RIXMP66JBwaGwQyykQp231p-9gVB_tZj51HwRr1Ka7K21vdtj_5sEN1g.jpg",
       "bullets": [
         "➡️ $10 Combos",
         "➡️ Incl. 3pcs Chicken Tenders Combo, Boneless Chicken Bites Rice Box Combo & BFF Burger Combo",
@@ -1541,7 +1563,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free Entry to ECA: Merry Market at New Bahru 🎄",
-      "image": "https://cdn5.telesco.pe/file/GOA5WHynFYCJW2LjHg-EnZKdvB6DtoQIhRRzQUCeZTLDAxX9lPbtwuSYXMcnQTQfphxjH4OE7c6nfCSFHBN81NEakxwuRveR5t8LZYBAkNeLpioD85oOwz_qb4T-RbuyW2fJy0hdcoR3Eqy9r-nGgZO9WLVpQWCQhwadn9RGNNWDwgeBvMRruR-rG07brGMQA2mkhxi6V_dpXNCnysWxb71lz7OOMAboYoEJahpixt0Yd8F2EyONocjMDX43MhJHbTPGwIFE4b_oFNT5JH7b8Jc6sKztUvDvPvue7uWJxJcSsEZf7z4gRkLbZ6OS0-gqfGgI1hEg7Z_ZB01PsqVzLQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/q8Cq7TqD_5KFIXXmTR_hQXn7RG_MknvqPSOZXsMl7voFMcWbN_087OHEyj1zyyFb11C8KjaTumxGtcukj2wqa8Z3cIOoUl6oyp_Sd4CfTjlWkt7opZQlhSowTqc5CnlRC4AJayGle4es4RgvQI7GVHWukiqwBfXcDP1TgflQ5bEksr5Yn4NmYC0dc46PQMeOVXw8ahU8mNwrcxBkhO63N75sx_FQoQpLzqEkSezmfNA50vMlvr74aT5iU_F62mizVsrc7n3orNammXzB4lggfjp6KZBy1UxFOMtluSWpMxUhgIacpxPOgl8zAvEMeiHJn5N64mNoCm8EVrLFonmT9A.jpg",
       "bullets": [
         "➡️ Design-led festive fair ft. 18+ local & regional makers across lifestyle, fashion, handmade crafts & more",
         "➡️ + vinyl listening room, interactive photo trails, guided gallery tour & more"
@@ -1559,7 +1581,7 @@
       "source": "@goodlobang",
       "category": "General",
       "title": "🌯 Guzman y Gomez 🌯",
-      "image": "https://cdn5.telesco.pe/file/I7uv0zptVmKP7CncSf02afEo5YDZAxdjVJJ4odgQjvyX-yomx3d7StTpqxbj5UDCLOMTk4YC_LKFABkeJd4vI1G4Gsc5Y51xSgMHQWZbvH7XLyhIdQ7csLrzApvG1bSnGhEvGTbsO5DFnzqXmRBBSQn33OrPPiswpdm0WIc6Tnw_jt28ckS4b-lkQ7Dum1K4o-s8KaFsrXKNrEtiJz6nk2XXnpH0cV-NhnPKOZIsFTQfMlg62n_hr9hA4YI5KiefvyPr7CA8pZCPGtsNGzlkpDgjhO8RaKa8JhzBz8pHa84im5VecdYV71QyMI0bG_MRooWhR_Ke0jFCiox-InOShg.jpg",
+      "image": "https://cdn5.telesco.pe/file/k7Oa18H3BjmvdiRh3_kkO0ZImkVBRfhFAp7KHl3AJ8zoj22BMqkDbVrQcp8PAyxgaD8NoEGWY0lFIUnqB1YDT0qzewS7fVq5mU8s1skhsBsMO5vxJAAtolJXYGTPdMi9zh9IN2fXo5wHUTvOMg6PYrnJM6XgA_Ugy-yLfYpHfZIlfivjJuObuMHDRfvmJpfdYG0NqZsFDUpbONVHgTth4FV7ZRdKwk1dT6csr2uBnigTUKR-WgJgpC1y_Xo5GGU9IxtNm1JvntLaknWwYb-1EiBVO4jyL7JtKc7F8rCbEloiQWXrIgl24F_8ujwmPNNcmf5rcIV432P6RwxgK_QRvg.jpg",
       "bullets": [
         "➡️ FREE Double Protein for Regular & Mini mains",
         "💃 Order via GYG app to enjoy promo",
@@ -1578,7 +1600,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Discover the world between Humans & Nature at ArtScience Museum 🐝",
-      "image": "https://cdn5.telesco.pe/file/BjUWk2Ko20E5Un6JF2Nts9nsC544T0Yok7LKqvm9CehwLqpNsrRMY0ZQuUCP0hF9doyvROpd8lC_Z5IPd4-Mj3Y5z1fwIW6-746Eb4fsbQAnRyRzNwAyApKoMZNxN5CLGvOvzp8C9_Lgs5oJKaTrgkUS-UFqRa_tHPdx-fo_3bj8-QH-IdOsNYcbgJI6hwsyrYlO1qL-yZuW-Gb3jPWfcmkXt9kTE8idIf8YDYtznv6TIYc8SDhCKNetPWtJK6jaHlH9lf75ON_x1-EC-QD2-3tlf_ZxehBN3gy5qt-OSOxhqdden41AcNYL6RHfF8jlEWCor7gxMAbdfHfwdGYj6A.jpg",
+      "image": "https://cdn5.telesco.pe/file/LOpWdb5CYBTRa2PIx63DDSUPHJnshwdn8YIKrAgZDSsrBNC7v7fwrfoELeX0vcf6zreVCaDrq3SDgwADvh50JNjS4p2HIPIhX5Sz232lMJrhx5bcGENYkPXdmLqOpCPkl8TneAC6n7NTXh_fVNk4_CR4Tc_0BM55gCQuQTyFMy7suA3TAOtfwlFxoWlVJAMTgzw8pTVGwEBBcMoxB1y7fyDfIsae3RtNt5WEi-F68eIY4kSetRIXNeTxCF9KaTC-4PjZhtKhexLor3dJ7BTH7tk7nO-9YrE4U3LQkkLvlHqgFhYhHRLxafO85FuCFTc7uCgEAXuTE0Dq-UnOZ2-A7w.jpg",
       "bullets": [
         "✨ Experience More than Human, an exhibition exploring the connections between people, plants & animals",
         "✨ Engage with the creative minds behind the exhibits that reimagine our relationship with the world around us",
@@ -1601,7 +1623,7 @@
       "source": "@good2gosg",
       "category": "Places2Go",
       "title": "AFA Singapore 2026 🎌",
-      "image": "https://cdn5.telesco.pe/file/rk4i4AKIy9IMzk31l8q-QB-hGaT4KcQiLyw9LjLG4oiKcatqklzqUl63y9ah02YC16Y0fLTThk9fyakPfH0ElRZtY0SX0UNEaqqKBIwZhBEdcqEPgpI2WrApGS7IZ-WcUaGKt7d5ayKe7GopoDkMy1ntY07KFJJHO2TeG1JLyO_BE85jM9af_6hLXlfJAX36ot0STTAWrtVrHIzC2sQr1DcT_qEIyYn8caUv3Ypoc1bj0wH0uv7VYrG7yW277wDjjC4syTDfpag68pFXVxXlOc6FILvKsHdWvpl_vfdQ6nfV4v2loWHY8jkGEneMRLK5c0JlZF-8AjL8zO7lF8X3pg.jpg",
+      "image": "https://cdn5.telesco.pe/file/kU1K0zuXph64MZAZ9vGPd3rhmW_2_9FpP9tBcg1oRg4EfK-473KBi8LmXag1LaQPhuYF2WjHfGqcF84Wn3Pc5QI2FkYK5bIjOhJWs9hIFiyUt4yuB9bK89LgMK26c256uUwQfMTZp-J4qAOw8pNDFb2M_gQgu-HAQjCRf_Jxza3xnbxDyIvADkfm2zN_BQz4DNYAx88dTi2lUpf5OICagWsXN2pR3OVdTY9WYz_f8EjZybLCp1d2q7Wz-INbtsYQJH_ri8YporJM0rUad6RNJmYpqiT9WMtBcwmjdaltf7QKH1_YVJ5WIC1EZftQEWB0Cx1u8YiRHQq8FWdDpOSl8A.jpg",
       "bullets": [
         "➡️ Southeast Asia's biggest Japanese pop culture celebration returns",
         "➡️ Ft. 100+ artists, a 7m Goku inflatable, themed displays by Toei Animation, TOHO, Crunchyroll & more",
@@ -1620,7 +1642,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free Entry to Joo Chiat Street Party 🎉",
-      "image": "https://cdn5.telesco.pe/file/Ui4wVmPhDG3G2lCEAuqNVT-nBm6txZIxBrC0yT9w-iKKkKp1hFR82QuIdJ1aAfhFv9uJrYsbtWNnYd2etBBly2BWuItpNii2BCB1DOmU7peJ1JjzXuLtC6CZgWCSjXhTj0fJsrv2jGNEa0BI4MUTdxvwfiVQFPIw2ZuEodX30mX3Z5hpeuiPmUJRTsbaFyVImBAr73WmMSwj6-D7AQRT9tP_U1ATTLZylHd_5DyJHqXZF7JdwNeaaP2cVCr5WFej7qil0fmdFWbxhT-vnqnT_-_ZAKnzOoCVtnyLeqnghzWqsrUcyhyA4GmZfo5dGUtgzxIJj23wRXUa6SA0wYUjGA.jpg",
+      "image": "https://cdn5.telesco.pe/file/RFBQuU0i31Ychh3P683AuE1iLzauA3i5oeyySpxVnqb7YtOhECOpbkRx0vpW2Kgs4LCDXSUrpf4dcVjhJxMNHje_MqJyCHUnKUboIKBDE6kkqd_XXx8O8gkOg5JABBasmZCFK1XdZ8lPc_DGgmRVfx8UuJkJzCcgmU4GmpcZk2rfqPmzE1GE3-Lqp_zmiGNeRagrUqLBemH5gIPGuqw5Eed57wPz4gS-eAKG2Y2jEx8X7m3SW4BpRfuCaC-olR6gIRTflXsg_TKb6KtojdBYhgTxTvYJfC-4n4LJr43vZJV-mBa85bA70ZPmGBjUc_9cGrIzQ8qrtw61nXZJmNwHmA.jpg",
       "bullets": [
         "➡️ Neighbourhood street party ft. Belgian Waffle & Nonya Mee Siam live stations",
         "➡️ + Games, family-friendly activities & more",
@@ -1639,7 +1661,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Ongoing Free Exhibitions in SG 🎊",
-      "image": "https://cdn5.telesco.pe/file/WtVU3qdth4vXXfbLK4XrumGPPdUrgpOFNg9C3O6CcRWU8fQt9LJ-WdX3xS0J9lzf5sKOyFV50JHNcz0AlpVnNHCm9RitarOvFscf0GceDRuajLK2cu7IMUxXoOWzFAD8rePKzKwB6QJfCzbevsdeDkWbPTtGJPpkJLSljM9tQ9LZkLAaV5q4PYkkXtVQgnnUQA3HVSfD_vTi1UyVM2zXEYhdsOeIj1ZqSBB4AlcdiafKzaSxk0OkYzoRZO1bFZ8O4EMF6QnotwfXVw9JU9AsQLdKxAJjcqAKe4VA8m3oQ1KRMhnfgooboll7QDaJnQp269XTzCFFU-x4iVzc8BBz9A.jpg",
+      "image": "https://cdn5.telesco.pe/file/p8VK5ZvuPoJ7FA98edwaTG7uE1N2-xUeSOZPsgw_XbLm7UWZmwNzNAVGQWUnvocywSnfXAJGMXwLGm2LeyxP9qG02W2TLpy26K_uuQHORREJ-mFl4Bnl3e7_tAnfWuvRbQY3GTIGY59oqc1caFKcxnW2Jo0tYcOxRxCUIlCLWnpt85JZltpcRHRqfUymCX7tfo2__eReeiWYzTr6N3bFMxu1S6d1zQkmLznB-8CfDqWDEQhJWtaAQ7I73Z4f3VeD58Q6sc7__lOXy6YLfSBjUotJdg__ZMqhAxqkWJAz5yFOgNEoJ0IosERJ3O2GMt4BAN8k0AY67DJ4Pzt4pzhb0A.jpg",
       "bullets": [
         "✨ Enjoy free admission to these cultural & art exhibitions:",
         "1️⃣ Till 22 Nov: Atomic Daydream",
@@ -1662,7 +1684,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Free entry to Santai: In Progress 🎭",
-      "image": "https://cdn5.telesco.pe/file/PJGbTqrHrQXZ8lEXPtpYfubiRA5s7dGMCloyVHI2Z2RmH1i6R4eVTi0ZASoYVSUY5RjusfxOYNjrRUZaxZBEm8-5s55-IMsNWw-qxPaPzfis8dxuzJOok5-nvrnOkVAR_QEh5OkJqnE-jfi7JWl59CQLfz16n7E3Z9n2-fe6s2Olh7kPZA3O8urYwczm7v_hDZ9TzAzZDbNuSYyHTRFWTUgUpI6Kf7N-PVZ8BW3eDL71h8Y1xzxmkxLnGqdvQ6kGNdXq2iRT_Z1WBTR4wXeBmgjSmmzeZ2kh68INb6TyWHRMI4HjtWVcHi5xANND1_jHwS2_MUhw3jQI-cnjYyQ6Ng.jpg",
+      "image": "https://cdn5.telesco.pe/file/NqpXDDZIIWUupsf5cpoKJNNCyv-85GxyPz5g3EFtF_OnaWqDMiEfVgXz5IvGOm3-1hZNMSmRC9XwInAXwmDI1YFsJehgrI6j7PXfF4JH8B3sYsw-vVodS3i7r6bNb644Z9fbjz0So9s4pw1qS1YzYbdTWh0M6eYLVo0ted-YpGsvfSYt2FlGRi1diz5QoLDtpAlPSb1AZ4iSO0L5VV6AenfZCxEHyCLrMryVuRxorawtIHcAVHxSmN35ceTw7rJ080bgjmzzUeiU6-HJC-D40XfKJrvrq3Vqg0g_XbxCctUNMA3g8ThgokjEXnftTfMxIC1cixLcULi9DuAX_9DHVg.jpg",
       "bullets": [
         "✨ Discover a creative gathering of independent makers featuring live performances & hands-on activities",
         "✨ Browse a market with original artworks, prints, jewellery & more",
@@ -1684,7 +1706,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Christmas Snowfall & Festive Fair at Chinatown Point 🎄",
-      "image": "https://cdn5.telesco.pe/file/dhBbkp_Y83NsHNBVtYL5e4v9vsOeC-KPmfgEzadxFRvMzi3cWSlod21WY8aFmHt_ud6IE4ou9QLyij7M-GdxdoqDptQyYrxSIVNilVp5_b9OPBzaDrIrrS7NNSwwJhDMBXK4dRFTNpabohlHCJUQaCWQpMw0g3copNzfOT6e3S6A05QCMhMvURTUBraoFRXnq0RKIMcNg08WZ2qwP0cO80_qyNch8QSIlwpRkt7vDEd1aL2cWbpW8d79F52JaTEaAujawp5U37i8rPMJgMipNxFfQQbjmiQe8O0DTEHh0CtFsXL-mJTiMZhkkINBza2ZSoe6tF-9qGZQPUBmzrEesQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/g-jwSotdzfoDCu8JgtAL__ZcB6FNAyFIzwjimi5FbH7gOcDj5MqF7C4LGSJQcbqTlktnPfQsbXyB-fAGTBbzXK50eNYjGKHk4FJr74YxdYwwks1NdEvZslhUbqjhTXg6yF3MCR207gLRRQj3-p2m5doji8VtBCiJw_1gJ7hwp3WAcus_ygXwy6RwIt8unGcU2V7d4yWTZmf8PwQy5LuL4KIXm4h4EAuSzVKO1RmbFOCmNWJYJG0k9ZOdDcPfpX0smM5gsKYMiKzUX1tn3Gt3w37Y5GDqKmQe3zS2FS6bd_4ZTSlQQk_2yKO6LnuaH_El-XHV-HFLTMcLp37rApoffQ.jpg",
       "bullets": [
         "✨ Catch snowfalls drift from a stunning 10-metre-tall Christmas tree on selected days including Christmas Eve & Christmas Day",
         "✨ Sing along to Festive & C-pop favourites with live performances by Jeff & Friends",
@@ -1706,7 +1728,7 @@
       "source": "@sgweekend",
       "category": "General",
       "title": "Things To Do This Weekend (20 - 22 Nov) 📝",
-      "image": "https://cdn5.telesco.pe/file/W4KX7MKXyoENMTsUADi3jG2qYOr_1ADoFA_5o76iJwceywm_o_hMCEtQiELatZ5iL7kjfVNuEko84_lv3vc_L35ogLp5qBYKHfZZPXhPDCVF8ow9SiOo7FykCjtmoPgbaDnI6-qsHxGfvhU9zIuxtEF_8frWZVmRtVy3lYrJF8KGBELvPLz_XzqhPFgFxXp8i3KWr2SpD2AZNc6AzMgTU6udk19W3zJrxt-a8lF4sgfyTlMH8MK1Y22rjdAT4KgGLbUvWpLQzIJoFCgYfD3V9mqOvjlxxH8BzJDSJl1_cYApyuXTeS_5RxqvSD-yAWb-8wG9imeqLxovtACB2vI2pg.jpg",
+      "image": "https://cdn5.telesco.pe/file/usRDqhxeqtwKDri5k10Ap-0Aa4LrBaRddcYjpAU5B6vhkP5RC9FWm1OiWcARe8-uBfJxDPFTbnM42cHHrfbirO0F0E8aJfR_cELmdnktZRZk9qQvXCh1HvPACqJGrsw8V3pn0XGSgr1SnSD5ug9PVIGB6u1gDTbUpxwsKAM8n5KPMlX44i9flWmEXcjyCZ0fJQcAAQa0tQWpx07dWR7iPHYmCY6GvDt-bO_KrnotSju5fDin-L3hSuffkGEBmBmkZ2IVs_KsEN7Ob_y1c3iqueAP2t87EKEOFyDvniZxUOGCR3YrzeJaw1bY8P4NxaRjFkVmxBkwnx6on34g63OICw.jpg",
       "bullets": [
         "✨ 1-for-1 China's Famous Coconut Drinks",
         "✨ Visit Boutiques Fair Gifting Edition",
@@ -1729,7 +1751,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Singapore Comic Con 2026 🦹🏻",
-      "image": "https://cdn5.telesco.pe/file/NQ4V-v96ihWcq6sFHG2Iatwg52AUCbrR0eyHm5qja_AnDRSC-U6MImFkDEtnUjVD3Vvj_tNyUKK6A_FhEIU0tz6_NImzvmwgGefaux3i80IQew6w0grdOTvYHni5KRvBs8weLk8F_VMEVAvTsBeAK-sdqhxYbwIOFr3dXgHjpa-wtr7R7gtNmU5HYNPSqe_Qtpksa4cb8RzTeSGwkRJaPZtkhe-pKAwbQJHWnIXBrGSoe-YJA51CrCMZUXnDBr5gptlYfNophRakcukYwbH3Lp5EeBBxH_8MCcsrgAxTEU9CDXbmHbQzy_yo2SBPo0h4hDGMi_HorQQEmyNl8SBFGQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/PCiF9IudtYBJ5A1StCZy-ixq6R2_-dYSJxlR96wMkofCPcS4w0aLsxUYkHR4MVCf-6RYRrUPCbe9l3JvMCrQZ8_luZa3z4G8keT1gbs9TaNWA5XPRckzynJzFzOIlr-J4AvfvEkSV6pB_j284dVsz7Msk4bbqnoEJiI7p8ccamg5mZo9_TYsBh_gIJC3eU058h3KK6bFkZUdpojZw8cZkOOR8wqUYBabRRah8XbeNao4VimsJw5GuRIZyyOsdSyoyIsuij-LK-zORj2JMJhcZs9uYJN0FrBaKb1d_EdA2_F5iFKYGpxNjN8wZtrI9m15ulkxX4t9XYds_JvL5OKqqg.jpg",
       "bullets": [
         "➡️ Ultimate pop culture convention ft. comics, anime, gaming & more",
         "➡️ Incl. celebrity meet & greets (Uji Kiyotaka & Negishi Takuya), creator panels, tabletop gaming & more",
@@ -1745,31 +1767,10 @@
       "posted_at": "2026-11-20T05:31:45+00:00"
     },
     {
-      "source": "@sgweekend",
-      "category": "General",
-      "title": "Spend your weekend with free trip down memory lane 📺",
-      "image": "https://cdn5.telesco.pe/file/l8V9ZEKgMPlZsBLUOVBcTveoDuC7uGx-iJpLWdbZj6d5dw0B9jy1lPAalreIjC0QUgRuKdoYzIdcprGsqdriDu2A9NUztcRaw1exxSOA195RfocZ0ZNieVwYTCh5GShjdNTRs58vq8Dcuiek1-nz7KtyIfgD3BZLFiXj8CxOW6LQGqt0tJW36XwA3_DvxzH1-7Ni4kkC4a300S-0cIH36CohcahKyLrbO03WDBCUjzcIEgIS45Ek9Gy-U3MfTSzCUbeMx4nA2iTPC_4CmmrkgxuIKWrdi2UlnIfgSsGvcHQBeMCfjfKjHdjUocvNU3amE5xnpgmwArNqpb4ezvzubw.jpg",
-      "bullets": [
-        "✨ Explore A Walk Through Time, an interactive exhibition that takes visitors through generations of technology",
-        "✨ Step into nostalgic living room setup & rediscover familiar gadgets from the past like radios, CRT TVs & more",
-        "✨ Discover how technology has evolved into the AI era while creating new memories with your loved ones",
-        "📅 23 - 29 Nov",
-        "Find out more: tco.sg/sdagadgetszsgwp"
-      ],
-      "date": "",
-      "time": "",
-      "location": "Downtown East",
-      "is_free": true,
-      "is_weekend": true,
-      "post_url": "https://t.me/sgweekend/3884",
-      "external_link": "",
-      "posted_at": "2026-11-20T04:01:04+00:00"
-    },
-    {
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free Entry to Home Team Festival 2026 🚒",
-      "image": "https://cdn5.telesco.pe/file/UKjyK3KzAAocJKqnZ9hW1avM0w4aJlynOfDvu1lov-9mW832sEeCqCzGcWnMqgexFsM7qsLOiEiwsae2Q42hWa-klMgr3x1BW2sAX4FDejoicSD_dxtMAc6cFjdZ0VBYBKP8ZofUMFaLsWV8NkIKstOg9FA4FNDQTBmEvfk4muXlXVZyVNeLpJmMOVWDyQGVwXZm486OHgjSi0s13ARGESvJtTm2O-XrNt5TJpcGHgcNA6rgBpEn_Ga-2H6KbCntFAQix_V4V4fMkVPIz3HV357GnMsDUVk9LuAaBzQLQEgdlQbOMBqKLmsWX-olIFMXXw4foxcVN5zT0FHGT5RyOg.jpg",
+      "image": "https://cdn5.telesco.pe/file/ANCb09AtTGABzWiA44GMFErCm3bj_bKSDU9eOCU4gSIqsFZDgxkAMJkpgmnE8DFzPlG9AE5GoxoFJrm4M_dLx14kKYXQCJCDnP-Bv1NS25hdOjbv4xysS_GnQ2mgbp44GOs6Mz6ybGbCy_9VoOZi1r0UaDGlA79yZnkaYQrf0_q1rc8fCMu0_SZvkI78n3E0Exyr7QAHHsqHgkTAAVkdN5yQsYyNMrzAW4Uwa_xOUHsYhVbM1cchvXAYxh7aSyNv2kyxnGU6XKosgo8CZZAulBidz6p5J5kwkIvP95t73isEU9nkGctF8qgUmj0oiVfVG9mPkV7PYH_BUJzcIchCfA.jpg",
       "bullets": [
         "➡️ Get up close with Home Team officers across 4 thematic zones, live ops demos, next-gen tech & more",
         "➡️ Complete the Virtual Mission to redeem a limited-edition Home Team keycap keychain",
@@ -1788,7 +1789,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free Entry to Almost December Christmas Market 🎄",
-      "image": "https://cdn5.telesco.pe/file/B1fVKBzjwB_fnbdDc5xY2B3oPdhmExY6_f8cGhjHDi9khQK4HLkFohfJKq6uaFvaHonJM0RTFsaVVBQq_cema6AWlosPViCBvXR8K-e6fy4_JXI-dboz5VpsfmhqkNDBWq8-19m7ZpdFFpuH9NdZOBpX4zbnuEv25-CV-BUqnqIwaq1uROFkDS7kotU8Gkdtnks6xd45j61FAuOQalPadcsRpTC6QX_l6_7ROlR2jg8OLxk1OibAuHwtInmdILk6E7NJzdnLQKygxm9vQgigBBDpqprA1GZpr-yP0JPlL0EA_5nVCU8SyKUcT06Jcliy0atkT-eKMisO1V5xEhBzuw.jpg",
+      "image": "https://cdn5.telesco.pe/file/sntekyTnup5a9wGHEObvWetO_PBUjXkXP4m4lXEDROePVp0lZw8zm_n_O6sditU9fUI78-9PM_qV4A0Sb8u9EZHvD8UcO2QDfl0aOnnzaYqBZACiQgmNEfu-2HZtBckdfrGiRD-bdhwTNcHfMMXlCcrCNW0yFIQmfNJGVZrbDAuZzjHQsx6JRnE67ZHAo6qUNviajLaFdmXXCe_01Fc0fUR4yOiPM1OQXaGYWJNDwGsicD8mgxz3mYvW9E9Syke8QPF5Lod0d7a-pze4GNLy_0jfc7BgMqVtmQS0Wn4SUfHD-iNrnPH-rFBbwZ5jKq-bQw6BfeTGCqiGZHT43vK5Yw.jpg",
       "bullets": [
         "➡️ Ft. unique gifts & festive finds from 25 local lifestyle, home, food & wellness brands",
         "➡️ + Creative workshops incl. Christmas wreath-making, pressed flower art frames & suncatchers & more"
@@ -1806,7 +1807,7 @@
       "source": "@good2gosg",
       "category": "Things2Do",
       "title": "Free Entry to The Model Car Show 🛞",
-      "image": "https://cdn5.telesco.pe/file/N-KlFCWXLHXZMoU_CKtB5EjtDYx7BZnCWgRBvT9fQid1TKIAKfCI23Vm6P-AhSBQmvWK6Mqdg6Bcn4PiTMRaM_VAt0BpURuGHdX9iw-5WnTaP6-MhDTKZQ1M15kVD9B6SqhkVF8RHghQ5IQax_ghGd5b3GxvvFzN1_owz1tCL87bQF5lhVtjwsqjrF3TPhiJXqHrBkAfndGARtlZg9X9lrfotL1RXlJNKOb1FaoDKwhSuMRq-0yI5UHb6qvbRkfdX5U70jU7RUm8UmJJW06XA_dSOQuNllgzu8-mTdmHDUz9BHbqO0T1q5DW4ihBZqjnKr2L8HXEQeEpjVtWfsnTXA.jpg",
+      "image": "https://cdn5.telesco.pe/file/V1Xhv17iVBJ-17gFdJ87Izbcrw_2kjPSFaH-vLgNpMWV9tbHFyqxvvN41vfghKxTpGwpxzAdVfPoFjWbdq6XvKobUEsRj_JfGgirF2nvvH-UvfZbXNRR6nDv5F_z8CoVTge7lXKDKdfIoKUzWNQr1m0QCBR0wgOU3Wcb2DwMsGl1FRjLrNUSPOXmz13eR4aM1o5_AYwb7FID744aMbQBWNPyGbVDYQoERrERndjsWTtBHkmDBZmfL2l_Q8dRPOQr82bwGcvhoTOqUbH0IRCvMR1gnkivTuwiSj4PP-a3Y1nZMwBe3zRKPWoif9DR5RJov2QR112A4RpHw0Q_aWRY6g.jpg",
       "bullets": [
         "➡️ Premier car model collectible event with diecast displays, RC cars, sim racing & more",
         "➡️ Ft. 50+ brands & vendors, Tamiya competitions, sim racing time attacks & more"
@@ -1869,7 +1870,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "COE Sept  2022 2nd Bidding",
-      "image": "https://cdn5.telesco.pe/file/rx_bUbkyNRi5l4YH2gWjYu3GmH4KEGCJCUqEDficsk4u_l41wpMdyxRGJBtBhnrgPTsoRYQUbtBQwOlZ5tzLgaTzNcHqSWomLmBvkIPi7kccVleFvfddrvos4mezyzcQn1HP4DAEIdU4QB9toLpgi_EtKWxxDZm10XkPDEZSSoagEyglPU90ygtGMCp_qPB63nLBC2-qU5CX_nojrhE-GeAvT3jvvejEJvfB3D0Y6g6GaFC1rLfvJxJsc-SdcYZZEl7u-ASAFi2t8arAmchDUolmqXHZT7DYIXtEx9GEu-N2wzKum-gBlVz_MjEXRuSgiaG-GDaRdXNqVun1gZsqtg.jpg",
+      "image": "https://cdn5.telesco.pe/file/CeZwdo5zj_ZgiBHylc3bM2FkcjfDnhyB1pv8-BuIitnfddS_HHnknL8Z3R6ZqHY5dZ1xPIrSumS2NvcmloDMJc9B0fHVoDORCGsRm7IrAvnMu7P6AbEVdtxvW4iTxpZQz82Lr65goxTDscZi9N5tkkXC8bfQnTqXf4epjOiiwFqSlvuKFWvbR7nE4i4I7POuoReQ3bSEreBRvv6oAy3PZn4bAljVlIZrAj1GX-jfrOtCVB8TD3MS7JZpwyRZiFxKlTx6kOK6z0Dd9eErx4fbPYc31vDtMBpiKJjY0tSd1PoaKR4ap27LArVEdPXITgnFW7Dqd0hN1-kxt9ap8XU83A.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1899,7 +1900,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Singapore Athletics to watch for Asian Games https://www.thewackyduo.com/2023/09/singapore-athletics-to-watch-in-asian-games-hangzhou-2023.html",
-      "image": "https://cdn5.telesco.pe/file/PNnR-sqftuNwjcyrRWmihs2IPNnwwSsUp7vn1hTefNjKrLpgxQjKrDBBUioUzuNXjb9AR89kCuZ15cnOG1LNjT4AldsEnhRt9fMf3Bj_5YHbQ9ha-HaP8xhHGXr3APbkdIgfVXVQcvnoOMDFn6V7YwZPdIi5zx0iPDz0PCzdWbWBzZPvRHBjBGkdXAvefmxZp7NQuVVjiKkGTFGwPokyvXVLbCG8_sDzUToXI7rEs9RqAjCrfEz3n7TMq7NdkcocMoNg7dvjmLbzjY9tkh4RM2MSN4fayClctKzoa_bZcGMJ71-jbfCo9h3jTn_PRcOmn7T9AJ0FmwphIiE8cXlP4g.jpg",
+      "image": "https://cdn5.telesco.pe/file/OXA3pbO3xnaZGkjjKY1uIWoc-Kglr2Pwkcux7fyG8on1a6QcCF_DhIfEEd1fmiDLkO_UJNW88cKpGYe9Qz1A59YSPj_n4HwgiNyY9kfUGIHZlPF9cRK0mlQAdJxTpzFZ6mKWwOR4YZK9cBEwl6m6SjtT7lKtggLHlnzv4rm6CGyP1nS4GadB3IK5-m1IqBJIQAvrJQ3bquxidLmWwORHduzUCDpLXg38a_ivlFYJZdGqYStYCTs-3fSOTIfKyakT-b2Gg9AGAkaIzpg1q7S8XVvPOTL7jy4SW0CeGfrIrX4OPurwCooSrxWzMCqC3wvnUpa3Y77V9zVwsFd2OERFxg.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1914,7 +1915,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "McDonald's deals this week https://www.thewackyduo.com/2023/09/mcdonalds-deals-for-this-week-18-22-sep.html",
-      "image": "https://cdn5.telesco.pe/file/rcL2TvheYnZY4NNyAtkBVdjO8zFztwND5FAezucJz2Rk67WpAvjsGy1ZZ0oNINIcLVt_J1f8Y76nFiI5yD8Af-HaXE-STwn07qd1RHEnveo9hGSvE8y9KcAMopzVXBrHi3vT7BQWeAVOICfCzLRqccCl6L1j0tJZ-GrP5DEK5mZeKfl3ezoV0187XXl3hDIjfT_mgUVyMUBJVme2b2HGQitRHpxNN8IJRN5KjcpVgRtk1iRYIbR6PBiX4wvMHONu1EQG0DzJaqzcOPseyD_Y6TgY8pf_yOmvIa9yr93asidGYMFQIE-LO-hURS7mPBePyPFc4UCxH8zCHEs1a_bNhA.jpg",
+      "image": "https://cdn5.telesco.pe/file/Q7p28i_qmPuInF3c4D72YeLvnI9xLnD3n-GhLIvzSY1ahz60g9eTHtaFnP2BwiADCjeF8KB5VVaCDob9odSNUTdPqyd7S52GhzBJfEV0pM-XyeI5kzvmtavOlfm_S1C0XF7l2o5s2heISf9rYeCriZ-p04YzPp0Aoiz0QiHu52nHO-2U45ewtCzPz78B1pB5SsgxlOnzEAzO43Z1jSQUxYhXX4eigvcQkxMAiqTogX5Qr9lUAh6WHmEl4U3n8x4qr6Q_lrWA1QpS2hzR8PvN7u_ms82fOtJ6SQPT75NUHWQgyc-IqM8hm_I_vR7T6T4bBge71ze24eZZbpbtvK6NuA.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1929,7 +1930,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "iPhone 15 prices singaproe https://www.thewackyduo.com/2023/09/iphone-15-prices-singapore.html",
-      "image": "https://cdn5.telesco.pe/file/mVg154dD906PA_u4zHOBggbR-0JX1GRBsA_-0hrfUiQ89NAXhh216Nww8Y8LMHwMEHDRvP38-mvDm6ygOWNoFs4hi3FRQvcWA5X3rlXveXwbfMss3u4hWHKo-gTwVseay1we8PSV9yljD-vyvbaFnZLVQejcxktrP5tpWGcA-4GC0h8M4QaMBCKxiRXVxtdEpEIo1eNmpWh02fDzqfYWlTvLqsabw2aZ57M466jLVbLKVF1TaFcjnpABtBQ_--e7ZGxagutyH7xmMJlvmAc7vizuJe6CS9o3XmKKZweuuPHuyDSANNlMiuhf8AYdAjnZoI8ppL5vLU5rVy7nkNySTw.jpg",
+      "image": "https://cdn5.telesco.pe/file/c4aZjXBJm27qk6ZWk577OeLREbCI9PIUVGyVjToESPkMjqndwixhzz1yZ2M01L4LEciBQ-821pPQMM6qQm29EkXPxOUOnyg8P5zWAQLTiFUmGLDJ-PiQylrkXOAcKfhStRQj-LN225-7owh_lPW4acMoTb1RewdGUX9BqKJ7f9urGIx8frqSIJbSvDxsDggowogJYuUc9AuEbwJjmRKGTRgdJsILjz9FzzMH6GKzgBkFhld8xJIlL41Q4VY-rtJdoQL5erMT_Q1jBBQKEYbT8qlSgI8RgAdiFf7zxhAVDvFHPNIm4Ruq49Hj2DAYItKRhJJohMP4VB7BXUU1bhVlfQ.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1944,7 +1945,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "SQ Promo Fares for 2023/2024 https://www.thewackyduo.com/2023/09/sia-promo-fares-2023-2024-from-168.html",
-      "image": "https://cdn5.telesco.pe/file/fmru1TqrcpStBsEaBLvfXFL8ATO2f0qnFY6gornEKsFRFg2tomKRdUrkEPs_pKgbtgw_YBH_q9sEz_c8mdba3GGTs2t9KmKOzCY61E3IqxeCQ_pHp7DF2wRUZQTZvdNXWg6utXVmADTcYjd1Hmal2Rexvc7ZYeYVBNXWe581lN4gBvCp-VRqU02XJs6ymaLv1KE8TuSo6d5iU_4k0IuvJ39WCk08IpCfqxHSlfSa5SgHDyLIGeFp0VNbenHSInJrN8UaOUp9Tqe2L9igt2P341Nc8-GImU6jHyw42bHIf2wXreDTi8Wpx2y5JjSWKWAYqkMtc3JUWXHettGJlMfacQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/kMPlfnJ-3jzVLuJRGNEJF5_vNnPrZoWYg2oj_YXjU4O_AcpdIh2SNkv02u_lPsi5Kd4WmQrH1-94aPyCg3_9akn4MZcQlscCkLSbMTU6MAva4jYc-z3vSVl5CBX-gDVxP_U_hTzBnDoU8Gi_m7ZSMnu4viaMuYy8somManMrb-_NqyO8KcMyybDXPRsDGHLIACURXu_uYZqVBre_9wBCsTMvgzPj-667EbKE_AyOUFCFjXU9AbTpk0uyiSZmI40RHAc1iUrk2TJqSlf9Uggk7BNwBCbFqUmOHxsyMwfv8snjR-iZBUdNMXjs_c28WdVJXh3a96KKUykJnJjYnvajhQ.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1959,7 +1960,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Mid Autumn Festival @ Gardens By the Bay . All lanterns guide. https://www.thewackyduo.com/2023/09/mid-autumn-festival-2023-lanterns.html",
-      "image": "https://cdn5.telesco.pe/file/ecGBEgC-y3k5TlC8etcmd7mBbe0phOGSi2Zjf2cqZUba9S133wU_yzoRbgJXXDH9b75Eq0DNlkwcnrCszOZ7BamnpxbModfqxK1bm-XSL30krO4pzufwzulMoBiA3-RYJUvn2p0XpKcpBRtZxKUiUt46ROYZiGHsGBKRZgAPmYY59uaEw_rbIoR_ty3rMRRBiGAnMzcfeFHGEcb7A_mUqrNOYz6azw8saZtS0TSktvQ_HOCFpo0eiuOA3ed7Dye90ow0UnePFRlQVvYdznqcFpl604DC5_ZbYmo1YddMn6tWVe-6zm6PpgiD_YunBDm_Q8z6tU-UKl-kZda71VRgpg.jpg",
+      "image": "https://cdn5.telesco.pe/file/Sgg2D4oWi6lH3f6R7Djf6hF1xZvpIyIILOT8HKigMXpmm1yiQoLQihxw4Frvjmr7y7yaeDyXB37yMCRzIAPqX_padsVMv8JucvmZxExc_ycykRQ5lHFosjxN3WPJ-y_OR_4nnaAYFVuPTqKZLQQCWi-8eAZh89xSWiojzeQV3dxy56LUZ0Mvp_Uf4XzFYJXu_rMlxy5nYEgG4KJ9dzWz8NGCHsBdLTkqnY9_B3U9rFGWMLnzvM-6tYVnDFfCe4J4gz6Oi9lkytwTYCV2PPBthmPX4yMAW9U8TgXvdHXHMg3RDd7aMb47wR6bjeYdT8PxtPTdZt7b6BhdMu8EFZezkQ.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1974,7 +1975,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Gang : The Awaken Warrior Exhibit https://www.thewackyduo.com/2023/09/gang-awakened-warrior-paragon.html",
-      "image": "https://cdn5.telesco.pe/file/GnOQETn8EmUoPA15NdAj1OXFibOCVqTfrA86OOInXLxnSMRxJZiyVL96bkCbVQ9gZLcUxjii0-khsy9qYp4sYgOswQ7PY_bFf5jldVrCzc7f1T9ZS_-lqqFYIWyGk9latD_7kqF-czytiZhwV0UpW_7GWFdtCsuzRQR8YYXXhXIbC4LwOINFEmENF8vff6RXik5azbQsOdLPmGrg4tMP_Gjfy_0QWF_BxV343MOD_q3PGgsFp2ImfEmYm2m2QI9isJB94r__ZhwWmYRSMwFy6skXE3_OC5fB-YDHMq9ep7kuVS-WelDFL65Ea4p1MxKYcSMyUcfUVYdGIU4zJ1dZUw.jpg",
+      "image": "https://cdn5.telesco.pe/file/Qd8nASkqYc2_SHq2-EL8E4mGMOBM4krxMBqRb3ycvzu-OGTFNs_aXwL5kOBB25CfeAaKlLC6wYauBfJYEb_f9XTO15cFmU-vhoSUNl9YxMgEjjlW-2tni8dM95BJwFN7kKNY8yLSTOuNzODsSakOU8caYheLJIuhklYZQoyMtmaxKRVdzr0ad5WApfoLM0x8Ksd0tUjrbG3_Z98CnRD9s7sez5qooyJcVynKi_LXYxZVqZ6-wjWAhlstzh6ATIe4ORLczdYUV045088Ba2RApnKEHBBCSC2DIIyQOy5jaSHxvgFsHxxG0j45jIaomIkM3KA2ESNC64V-7iIuJSOEQg.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -1989,7 +1990,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Yellow Ribbon Bakery Mooncakes https://www.thewackyduo.com/2023/09/yellow-ribbon-bakery-mooncake.html",
-      "image": "https://cdn5.telesco.pe/file/OV7f8KBOAW5nmzSo04GRvC1bHK423SwEy7m9Tjesk7pkoQ2-1nfHesM5Nr8IiD64fNGI5222kgYyXxUt9s3vqxqVRwfTfWFOO8BG7dUeNBVGsEjjf2l-iJBIPwYfveV-p7xTS4HcbY7u7sRkPtI08XTidUsiktrPW5JtVdlrqe4OY6J-FHx3E7-RRdZx_wPfyCn_Gt17t0tloXZ3117D_4c_ljuje6jWMDW4XJfkTPyTbkbyyRkq482qzEFvkd1VADfpLZ565YpiRV7_Xf2UNg8qTvdbL0VJk3reJulkPPL8dLwrwDdYItdcVpvtYTDbdLVnVrKBHTbGzW09j1woyw.jpg",
+      "image": "https://cdn5.telesco.pe/file/kRW0Hft69boh_Tbe_9vLxRM19JvDXDYy3zExwsNCvSBw7m7zPZflX8bfWrPB7HXuMgamt1rC0w-MsmNM5zPpEkhuFZAI_iymip9lSk4b5hebgE5ugWLzQJk5B3vjnagGcJ6EivEmgwqS-va0HLvo6_glq34lc9TDA3Z5ImDEa7-YAv2rjkpKP6pjmNLvwa2wGSjlc-JAp3_tyuYTvKIadHdOndKK7AYrVIAmm4eKwwB--YgVG2o6w5UzVsKkHbFgI4u5scg00JY8R22qEUV_SzvUkrU3m4_96YItCatAQQpKAl5Hw-YQKHtW1GhNjBVrapeWxS0aDF-FMID0jkvNsg.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2004,7 +2005,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Comic Con prelude this weekend at City Square Mall https://www.thewackyduo.com/2023/09/singapore-comic-con-prelude-2023.html",
-      "image": "https://cdn5.telesco.pe/file/RA3Ilg5pLcvPm0Ez9q6DZFNh44_4CBFJjGyXUANXWHj8vZwvikPbtJHu-U0YTHkPt_RPQuOIeL-ezYbatnlhL_KrbbLPehW4afeubaJaxNQCu26vgYSc4Ou_GgJCthjfbFCX9dxOoWtjXtv8uwjCGXk9YVO4E26KGyXMX1vTWlL4daKVxeLJ21Ce1AwHEMZ3S7aRHffxndZlUh1vJxLzNEF8OdBgRQgAjLcDZekNZpJ5D__r25_SazfUNw1ZwtP3aFc5aJ2vBn3UJkw_fSgODDHh4dEm2zTS2e554B4DHMRVb03ujeuzeQb0t6kM0ykxfRK6_RmWcxb9vVilXbEM3g.jpg",
+      "image": "https://cdn5.telesco.pe/file/p9aIGUocs8LwHTmYslNlvmKSHl_ddZ1She2_sWD8dGNh2Y_gDf0aR1AwUPZnp7s5peDTrRYZ_gYBhoKz2yZyocqMVIkPQWyqeebIBozEW3pb7A75dRozPWOVHvO9DBoT-ySrqRxb3F779d86ft9WB4CPlRjXuQhDao5jez4ZlWjXAyfMP7YYxADZF4kuFLxm-RtJWteQ_stmqiiIVHC-_6YV7EXyQR9kYNK6FB38jA_nIvMM5e7pVfcyDzIRZ0VHOOjU0ul3nIRg3a4KwtIkk45Fz4Q4VcDR0q9w_LmCo4FcUqwHR7IJLwwe7jzWx4haV8yygt76rTsw2EWy5z15uw.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2019,7 +2020,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "F1 road closure 2023 https://www.thewackyduo.com/2023/09/f1-road-closure-formula-1-singapore.html",
-      "image": "https://cdn5.telesco.pe/file/QAl-jKXvuA95t9Jf1i2C9gxBPWbZLmFmALnvskapfcaXjLuXomICbEeFWf2O_40FbHTzJHj4ielxqPuZnQPJR0itF_dSYf4XyXknkLXpSLeEFyZhZ4DwPGWjB9NbSc0xVIqdlsIMxBgqisvEdfvhC3oIVDqTkvL6HNl5ZouVIktHibD7DWb61XbDsrxnMIXzcmJQyeDOoAuRkftggTadKS5wS5Wp6mhyXiqm-1LCS1I-8LkiOGy6vtzUHU6namZSUDzrepsuNl7fQcL80Ro3ctDjHvHjRxuH3nL_WvDfC9qfXC-537Uu-jggzDqnj1v5OPjtSZxmsPGjF8ukBQQaJA.jpg",
+      "image": "https://cdn5.telesco.pe/file/UzfLZnNVFXNL9Q7n50YYz84ucdYC2seby21-DR00fmS3gOxXJNjATRZ5g6pE7q9QLzbQnH3kAR2lM8nRxzab57_d8xU9_Z_rQuqJTQwmWWLAW0rXcPr606u0B1zvz81wuq4pSGrGmO7gKX9CCn2GIMebeHZKcJbtp_t7eQSrztWAjXU1WtU6dlTK8TruRMdn0KDeJY-PWG_1hu-MGeh0_KuCbXbJb4LM0dPSt0rkoauceR0x6Wn3BPGcfu1aPKDzDK7uCQcwYE5Kk-_islheyyF8qOUKQKNRu8jo1eZZ-2DfZpByCVjSqk9wf2k7Wvuy7rQH6sMmC1K9Xg-G5sd6Gg.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2034,7 +2035,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Casetify X Chainsaw Man Collab https://www.thewackyduo.com/2023/09/casetify-x-chainsaw-man-review.html",
-      "image": "https://cdn5.telesco.pe/file/WnvgGyF3knxNjfm1SzZkoLBFfgr5_WBqKs7SXGx74xEfEOvninF3guggYkza8o9xZE6ce5Pz5j-fDeq3oY0-lUz_z6S0NSlTqK02zaEnsgcQdjbsVFERrRq5LNsISYhSiyJQr2gHwMnhSPxFfNsQgdv5CuCFTEs0zCn6SpHVxx3MHDDmzTJVsA_9yn1Rk63sEAiJgDTw9Gq7TdWK7MdG9STFu4Royb5K1gcxDMjHXaY7E3FQAu0MyVXd0M_Wv6vYSqmxUGrObUXKbgEKM3xJgiOz5nAGyP3WiramQ0b4v4wtSPHlhUvof_ftJ8RRHmOV1RBtvXCXCEjprlTHnOlHuA.jpg",
+      "image": "https://cdn5.telesco.pe/file/GYMTEQsSowLrEvG4_JWTDu6lJ99LCBVQM3Ia42lXZWfdyUQjWSN_ZGqzTsBwWlUog3ZFp6Y9S0iStSJmdzlHQSYe1WGaHZI9zMsTcX1flfjKlVMnYYKT_tvImhkhQ-TWyS-NHQULtWF9TkJ2NY4QWBcDFRosA-gY3FE6DFhLdCzzKfj_lQqcUfESIdQeP4snoOjwSioH3z_q2CJFxZ86Gzv0khrELNqxirze3mGx8HSAKxXIz_JOPAOAHWklYt6m1v084IpTCkBGxipOR-qkJw4Lgpm2DztbG9_k-LgeeVqrsgk2TBLAst9TfxftXPdeiXO-GwND56ZbOuLqf4qMRA.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2049,7 +2050,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Ikea Swedish Restaurant September Promo  https://www.thewackyduo.com/2023/09/ikea-swedish-restaurant-september-promo.html",
-      "image": "https://cdn5.telesco.pe/file/b92IdtlNwzse2T8l62ZaVmKWmO1FK7ObmUFTXcwNFd4o5qelx3DF2UKgWDdlNrY6GYjACORHdsil9AzTfpEbiID299jONQyoDEzMIOOr-lMhBwEk4MM8LhEWrWPxUIluBaIGm0kQOXz_VfGbia3L4Rm5-285kDNC8MJUJMy2tShLt93w0aUzmAHl4X6zQ4hZKmKcyX4sPKizlBAXulkaBDv-1P2oo9StInyUZBSGT-uuIfePCX2oY0uPntIZHJ2EaTYC8JA5lpoFaZTxbEOu3Wb9Lc8dtxLWpkyvlYlJzvjYdtfOC6jjQ3HtArVc8pDHZmoz-1mIJGDCS9Qhj4b6RQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/tkgPEy1TiKCpmCQG5DvY8_1Rlv3Bs3FZAfZrDV4tA1zNQxxGTyMCN0ZsLl5Pevxp0EI6IzGISyrI7aSKOghgyFcB1J0t5eA00i3RnrHVZ5Uu05sZTOcptYJkUQWwNWAjSBhMQVcRWJJ5CoEBYy53iqbp60VUQrEC2dk_CMch78bMwo-WN_sN1SMvnn8FFUm9yCw5K1kyZMjwVFOh_B6mfJK9SwLA2eH_I90hDl61oGUDZ8cu-EG-1JEKBPP8npUp51WiYb68zb6aNb5BaF0aNyjcLLyV1x1uJ0ckKvhbcbK_Ciyc7brG4WCSPBmbUmoIo-_hibaKVofA2xPHhWYeBQ.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2064,7 +2065,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "POSB Run for kids early bird ends 31st Aug https://www.thewackyduo.com/2023/08/posb-passion-run-for-kids-2023.html",
-      "image": "https://cdn5.telesco.pe/file/ma8xVkWMi5IG6b7ZFvQMf3iqgNrIosLWADENpdDGmUo4ycOgUN-f8M_2bMtADmF7pOZGWqUdas9-9eOs350cqCeH8KnaEa8-ksNSxfXChSDA1jfdNwn4rnraTq4sONqOU-GpIgkG3qr2--DlSZ6UH--QEXOE15SI9Di65u_eO89I0D79pg4aNqc5Hvr336VUYlHjluN3G3lZ4wfToYv0ft0jIa1B8jQD1T_L-qHh6O3NKQToGvOfkQECeMn1CTBkgH0dvihusloKZknSmt5LEaQKbqIYb9IjZj6IF3AWMZvtvsS6y8DT5wJW64CSVK_NIegcnpJoAqOzKYM9ulQeVA.jpg",
+      "image": "https://cdn5.telesco.pe/file/beZ1bLxNQ6K08XqL5IZYVtD0xupAiD6hKzhM8o9f4hf6XHLnub2KR0cKRzQFM7PlTLFaMteqHOpZ3jaQgkMKt6luxsp2k56euhihVBLvIM5HVL8qNMxyB8ujT37yHYmdjFewqs7Lpu5v93EVHQYH8ZbkbkDNgeO09tZtrNVfxhjPUnTZ2JCz3IwvgW-yMV9FtaGWblR2E3hbSL_s7a4OrezQLbfcGP-gW9H1EvRVbiBRSrY1er5QlzlaR7VS1b3RHDB6N2EWZel5KBxChsW4FGg7YV0iz4cOUHwpMV34mL3ufQKdqPL-2oSuVrGNnXZGcJR78X5ERwU47OSvqH3hKA.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2079,7 +2080,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "September school holiday activities for kids https://www.thewackyduo.com/2023/08/september-school-holiday-activities-for-kids-2023-Singapore.html",
-      "image": "https://cdn5.telesco.pe/file/OXWsBTA2FSc3wqz6IpRJreTdB4w7nXAtAaQ_TBXtFPAnDUd8dWDhweUP32_o_6ktclphF7PrBns1a4-yDMfpu9_1_ZfytOpCcg2n-kP4flcJO_ta0AjeHhcW0jNNbia9-t6bJuqu82nPDh21CWo2pNu5iAFeUtAplmwX9BV0WJZjScQy8mHY1w6yEkD3ZiYIGUZoYtuiT8AOV47XjLkROE7wm88JCWiE50oLNPe7PdPltkZIRXRDxE9tm0eYdMS67q7XNtRcDt_oJMK9IQDLly33jT9nZ-fGhB_genpqb4RfB0ir0GvsVUamLbsiyNSWFX0Q5yoCRsAJGVQp7rxnDg.jpg",
+      "image": "https://cdn5.telesco.pe/file/E88bjmifvX2XriHpKfLmns6FfsBAkbBSOmPL-DcWSLRDcKLBLw4rO9_Dr6fMW8Hq1mUr6OBs3NYMIEKUxmYMr9_6oErzosPcw2RA8RBf54i7GF1JD4HICczNHHqafDg_iYFt7punjv-dOeYi3kbVtAvmPunrEJHIvMDZ1haplue1f8H6urvXWILtYRIUkO4JD1XwPR4SR0Pw3luQ1NnhaOMaM8SJtBKZsW9MmH8MKcp4fTJmJCvwz31gIqeT0_k-i5aNEUBLv2nEtNyinpvCCzo_gG9E0eUf8Wz2uloFC5ZmwE_yGtdOMjwkJX9vKv9IjfK8-lPZTXryb9txmezcCA.jpg",
       "bullets": [],
       "date": "",
       "time": "",
@@ -2109,7 +2110,7 @@
       "source": "@thewackyduo",
       "category": "General",
       "title": "Guide to Presidential Election https://www.thewackyduo.com/2023/08/mcdonalds-happy-meal-toys-august-september.html",
-      "image": "https://cdn5.telesco.pe/file/WRWLPkwxHvNa1w__RxPWEmEfoYrXsy32i_NyojAqiMRiEhO7XB_NJtvtUIMrPFJtvgQX458adDYG3mynLANTeIxfrqeZdglGtqqQqQN5Qn0WeGJztWGE0kb2i7ylV6wnV4nTTVemA1GgNiBAKt-OGgc3xXbY3jNdCtVLTg8rJyeo31oQiqAWKj5_Q3RjhWUGT8EjmN3Q9gbTN0d37ymcmgAfBFXsejhX5KKpDjPpHsI_ML01Ez41N0Ed-S8GmQzYDSUuu2kkhHpg1JATvtXrAkFI8-gIIbjsh5Xsu7poX8k1cEF9yAr3DvS6QbOP6vZKsAqVlw7M9OO9-0dq6SSnUQ.jpg",
+      "image": "https://cdn5.telesco.pe/file/EvXR2inhyAiUQ4Frwf2wZ_0VUGug91pG8C11C8tlHPQ_VDeCpF7RRHJielQaZ3MhM1X0JojhS0wnjskaD8GNr9AlI43TQHTxXnxl4S4BX7M-39K578RouMQZrhBcUNXnfQxsKHyjPSzTFvTSTaCZMUyVa7oureGTeVW2N9copGYZezbYmlNXGBvHBbpg9R5dyeGlkdaCgXCKwXbD5wSWxRY83dgGSowjVOG1HyLQYwSamcJzXd7AEY6nmOqdqzunZRWBrwkfcIX3lZWl-HkuszQuh325Yc7VIoUOOtkeZeZxgQSdiRmexNudOGVMmZwpZ_N3QiM-sbFMTTr73YjRRw.jpg",
       "bullets": [],
       "date": "",
       "time": "",
